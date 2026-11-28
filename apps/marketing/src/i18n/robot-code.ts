@@ -37,6 +37,12 @@ export const copy = {
     "소스에서 빌드",
     "T3 Code의 비공식 포크입니다. 독립적으로 유지되며 T3 Tools, Inc.와 제휴 관계가 없습니다.",
   ],
+  pl: [
+    "Przestrzeń do pracy nad robotyką z agentami programistycznymi.",
+    "Uruchamiaj procesy projektu, przeglądaj nagrania Rerun i dziel się obserwacjami na czacie.",
+    "Zbuduj z kodu źródłowego",
+    "Nieoficjalny fork T3 Code, utrzymywany niezależnie i niezwiązany z T3 Tools, Inc.",
+  ],
   "pt-BR": [
     "Um espaço para desenvolver robótica com agentes de programação.",
     "Execute processos do projeto, examine gravações do Rerun e leve suas observações para a conversa.",
