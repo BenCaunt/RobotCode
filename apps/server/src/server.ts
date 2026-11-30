@@ -910,7 +910,7 @@ const layerCommandReadiness = HttpRouter.middleware(
   { global: true },
 );
 
-const layerMakeRoutes = Layer.mergeAll(
+const layerRouteServices = Layer.mergeAll(
   Layer.mergeAll(
     HttpApiBuilder.layer(EnvironmentHttpApi).pipe(
       Layer.provide(AuthHttp.layer),
@@ -999,6 +999,9 @@ const layerMakeRoutes = Layer.mergeAll(
   Layer.provide(ProviderMaintenanceRunner.layer),
   Layer.provide(RobotRegistry.layerManaged.pipe(Layer.provideMerge(ManagedJobs.layer))),
   Layer.provide(RoboticsAnnotationService.layer.pipe(Layer.provide(RoboticsEvidence.layer))),
+);
+
+const layerMakeRoutes = layerRouteServices.pipe(
   Layer.provide(layerCommandReadiness),
   Layer.provide(ServerHttp.layerBrowserApiCors),
   Layer.provide(ServerHttp.layerHttpCompression),
