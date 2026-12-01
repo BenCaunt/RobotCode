@@ -5217,6 +5217,7 @@
   "e7f9e31365849b9f": "Este proveedor no permite revertir el historial de conversación. Inicia un hilo nuevo.",
   "31db4cf2474ef2a6": "Vuelve a conectar {environment} antes de revertir puntos de control.",
   "f7d2db726b3a9316": "Interrumpe el turno actual antes de revertir puntos de control.",
+  "4c31c24e9cbabe31": "Bifurcación de {title}",
   "91688a74a7e860d1": "No se pudo bifurcar esta respuesta.",
   "831fba9edc1a8f8c": "Se creó la bifurcación, pero los datos de su hilo no llegaron a este cliente. Vuelve a conectar y prueba a abrirla desde la barra lateral.",
   "8e1c73b331981bf5": "Los límites de uso no están disponibles para este proveedor",

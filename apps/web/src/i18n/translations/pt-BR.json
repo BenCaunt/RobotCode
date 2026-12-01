@@ -5217,6 +5217,7 @@
   "e7f9e31365849b9f": "Este provedor não permite reverter o histórico da conversa. Inicie uma nova thread.",
   "31db4cf2474ef2a6": "Reconecte {environment} antes de reverter checkpoints.",
   "f7d2db726b3a9316": "Interrompa o turno atual antes de reverter checkpoints.",
+  "4c31c24e9cbabe31": "Fork de {title}",
   "91688a74a7e860d1": "Falha ao criar um fork desta resposta.",
   "831fba9edc1a8f8c": "O fork foi criado, mas os dados da thread não chegaram a este cliente. Reconecte e tente abri-la pela barra lateral.",
   "8e1c73b331981bf5": "Os limites de uso não estão disponíveis para este provedor",

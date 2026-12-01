@@ -5219,6 +5219,7 @@
   "e7f9e31365849b9f": "This provider does not support reverting conversation history. Start a new thread instead.",
   "31db4cf2474ef2a6": "Reconnect {environment} before reverting checkpoints.",
   "f7d2db726b3a9316": "Interrupt the current turn before reverting checkpoints.",
+  "4c31c24e9cbabe31": "{title} fork",
   "91688a74a7e860d1": "Failed to fork this response.",
   "831fba9edc1a8f8c": "The fork was created, but its thread data did not reach this client. Reconnect and try opening it from the sidebar.",
   "8e1c73b331981bf5": "Usage limits are unavailable for this provider",

@@ -5220,6 +5220,7 @@
   "e7f9e31365849b9f": "Dieser Anbieter unterstützt das Zurücksetzen des Gesprächsverlaufs nicht. Starte stattdessen einen neuen Thread.",
   "31db4cf2474ef2a6": "Verbinde {environment} neu, bevor du Checkpoints zurücksetzt.",
   "f7d2db726b3a9316": "Unterbrich die aktuelle Runde, bevor du Checkpoints zurücksetzt.",
+  "4c31c24e9cbabe31": "Fork von {title}",
   "91688a74a7e860d1": "Diese Antwort konnte nicht geforkt werden.",
   "831fba9edc1a8f8c": "Der Fork wurde erstellt, aber seine Thread-Daten haben diesen Client nicht erreicht. Verbinde dich neu und versuche, ihn über die Seitenleiste zu öffnen.",
   "8e1c73b331981bf5": "Nutzungslimits sind für diesen Anbieter nicht verfügbar",
