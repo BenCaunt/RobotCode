@@ -302,6 +302,16 @@ it("verifies the recording and pauses Rerun at a linked citation after retry", a
   const router = replayRouter();
   await page.viewport(960, 720);
   const applied = Promise.withResolvers<WebViewer>();
+  const start = WebViewer.prototype.start;
+  // Headless Chromium uses a software GPU. WebGL keeps cold renderer startup within the test budget.
+  using _start = vi.spyOn(WebViewer.prototype, "start").mockImplementation(function (
+    this: WebViewer,
+    rrd,
+    parent,
+    options,
+  ) {
+    return start.call(this, rrd, parent, { ...options, renderBackend: "webgl" });
+  });
   const setTime = WebViewer.prototype.setTime;
   using seek = vi.spyOn(WebViewer.prototype, "setTime").mockImplementation(async function (
     this: WebViewer,
