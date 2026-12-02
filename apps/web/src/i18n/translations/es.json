@@ -10242,7 +10242,7 @@
   "2a38ecc77815d9a8": "Los agentes esperan una y otra vez mientras el sistema libera memoria.",
   "b4d3e3d43fd03323": "Disco",
   "76e2fbdd0af19a6b": [["free"], " libres"],
-  "b1f5101e4ce5006d": "Donde T3 Code guarda sus datos y worktrees",
+  "4c761c2fde463348": "Donde Robot Code guarda sus datos y worktrees",
   "8ab1235557b08956": "Elige qué mostrar",
   "f3e7ef7251a8e6f4": "Añadido al cuadro de mensaje",
   "14f9582ca9470f21": "La tarea está en el cuadro de mensaje. Revísala y envíala.",
@@ -20927,10 +20927,10 @@
   "20de429f218cecde": [["name"], " está sobrecargado"],
   "cc68f10e6c5a1150": "Los agentes esperan una y otra vez mientras el sistema libera memoria, así que pueden dejar de responder. Detener el agente más grande ayuda al resto.",
   "86bfd4007360f1b2": "Los agentes fallan cuando el disco se llena. Elimina los worktrees que ya no necesites.",
-  "54088d2b7b56b87b": [
+  "cf602f16d38ff926": [
     "Quedan ",
     ["free"],
-    " donde T3 Code guarda sus datos y worktrees. Los agentes fallan cuando se llena. Elimina los worktrees que ya no necesites."
+    " donde Robot Code guarda sus datos y worktrees. Los agentes fallan cuando se llena. Elimina los worktrees que ya no necesites."
   ],
   "79c1175191d93fb9": "El trabajo espera una CPU libre la mayor parte del tiempo, así que los agentes y las compilaciones van lentos.",
   "a6932d527b6e3772": "El trabajo espera la mayor parte del tiempo a lecturas y escrituras del disco, así que los agentes van lentos.",

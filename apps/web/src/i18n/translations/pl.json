@@ -11217,7 +11217,7 @@
   "2a38ecc77815d9a8": "Agenci ciągle czekają, aż system zwolni pamięć.",
   "b4d3e3d43fd03323": "Dysk",
   "76e2fbdd0af19a6b": ["Wolne: ", ["free"]],
-  "b1f5101e4ce5006d": "Miejsce, w którym T3 Code trzyma dane i worktree",
+  "4c761c2fde463348": "Miejsce, w którym Robot Code trzyma dane i worktree",
   "8ab1235557b08956": "Wybierz, co pokazywać",
   "f3e7ef7251a8e6f4": "Dodano do kompozytora",
   "14f9582ca9470f21": "Zadanie jest w kompozytorze. Przejrzyj je i wyślij.",
@@ -22451,10 +22451,10 @@
   "20de429f218cecde": [["name"], " jest przeciążona"],
   "cc68f10e6c5a1150": "Agenci ciągle czekają, aż system zwolni pamięć, więc mogą przestać odpowiadać. Zatrzymanie największego agenta pomoże pozostałym.",
   "86bfd4007360f1b2": "Gdy dysk się zapełni, agenci przestaną działać. Usuń niepotrzebne worktree.",
-  "54088d2b7b56b87b": [
+  "cf602f16d38ff926": [
     "Zostało ",
     ["free"],
-    " tam, gdzie T3 Code trzyma dane i worktree. Gdy miejsce się skończy, agenci przestaną działać. Usuń niepotrzebne worktree."
+    " tam, gdzie Robot Code trzyma dane i worktree. Gdy miejsce się skończy, agenci przestaną działać. Usuń niepotrzebne worktree."
   ],
   "79c1175191d93fb9": "Praca przez większość czasu czeka na wolny procesor, więc agenci i kompilacje działają wolno.",
   "a6932d527b6e3772": "Praca przez większość czasu czeka na odczyty i zapisy dysku, więc agenci działają wolno.",

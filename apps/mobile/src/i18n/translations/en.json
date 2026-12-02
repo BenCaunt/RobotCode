@@ -7344,9 +7344,9 @@
   "20de429f218cecde": [["name"], " is overloaded"],
   "cc68f10e6c5a1150": "Agents keep waiting while the system frees up memory, so they may stop responding. Stopping the largest agent helps the rest.",
   "86bfd4007360f1b2": "Agents fail once the disk is full. Remove worktrees you no longer need.",
-  "54088d2b7b56b87b": [
+  "cf602f16d38ff926": [
     ["free"],
-    " left where T3 Code keeps its data and worktrees. Agents fail once it is full. Remove worktrees you no longer need."
+    " left where Robot Code keeps its data and worktrees. Agents fail once it is full. Remove worktrees you no longer need."
   ],
   "79c1175191d93fb9": "Work waits for a free CPU most of the time, so agents and builds run slowly.",
   "a6932d527b6e3772": "Work waits on disk reads and writes most of the time, so agents run slowly.",
@@ -11766,7 +11766,7 @@
   ],
   "1f8486f9b5a75976": "Could not save usage access",
   "411d9136c9e0dae3": "Show agent usage?",
-  "b8621dc367f22530": "T3 Code reads these from each agent, system-wide. Pick which agents to allow.",
+  "1df9faa0fab28463": "Robot Code reads these from each agent, system-wide. Pick which agents to allow.",
   "16d1331d666983ae": "You can change this for each agent in web or desktop Settings → Providers.",
   "20b2af0ee024aed5": [["environment"], " · ", ["detail"]],
   "a4620bf76d66be52": "Allow",
