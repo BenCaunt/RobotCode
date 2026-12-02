@@ -56,7 +56,7 @@ export function EvaluationsPage() {
     <SidebarInset className="h-dvh min-h-0 overflow-hidden">
       <WorkspacePageHeader electron={isElectron} className="border-b">
         <ChartLineIcon aria-hidden className="size-4 text-muted-foreground" />
-        <h1 className="text-sm font-medium">{gt("Evaluations")}</h1>
+        <h1 className="text-sm font-medium">{gt`Evaluations`}</h1>
       </WorkspacePageHeader>
       <div className="min-h-0 flex-1 overflow-y-auto">
         <WorkspacePageContainer>
@@ -71,8 +71,8 @@ export function EvaluationsPage() {
                   });
               }}
             >
-              <SelectTrigger aria-label={gt("Select a project")} className="max-w-full self-start">
-                <SelectValue placeholder={gt("Select a project")}>
+              <SelectTrigger aria-label={gt`Select a project`} className="max-w-full self-start">
+                <SelectValue placeholder={gt`Select a project`}>
                   {selected && selected.title + " · " + selected.host}
                 </SelectValue>
               </SelectTrigger>
@@ -94,7 +94,7 @@ export function EvaluationsPage() {
               />
             ) : (
               <>
-                <nav aria-label={gt("Evaluations")} className="flex flex-wrap gap-1 border-b pb-2">
+                <nav aria-label={gt`Evaluations`} className="flex flex-wrap gap-1 border-b pb-2">
                   <Button
                     size="sm"
                     variant={search.view ? "ghost" : "outline"}
@@ -107,7 +107,7 @@ export function EvaluationsPage() {
                       />
                     }
                   >
-                    {gt("Experiment history")}
+                    {gt`Experiment history`}
                   </Button>
                   <Button
                     size="sm"
@@ -120,7 +120,7 @@ export function EvaluationsPage() {
                       />
                     }
                   >
-                    {gt("All results")}
+                    {gt`All results`}
                   </Button>
                 </nav>
                 {search.view === "results" ? (
@@ -131,7 +131,7 @@ export function EvaluationsPage() {
               </>
             )
           ) : (
-            <p>{gt("This project is unavailable or cannot be read.")}</p>
+            <p>{gt`This project is unavailable or cannot be read.`}</p>
           )}
         </WorkspacePageContainer>
       </div>
@@ -150,27 +150,25 @@ function EvaluationList({ environmentId, cwd, project }: ProjectTarget) {
   return (
     <>
       <div className="flex items-center justify-between gap-3">
-        <h2 className="text-2xl font-semibold tracking-tight">{gt("Evaluation results")}</h2>
+        <h2 className="text-2xl font-semibold tracking-tight">{gt`Evaluation results`}</h2>
         <Button variant="outline" size="sm" onClick={refresh}>
-          {gt("Refresh")}
+          {gt`Refresh`}
         </Button>
       </div>
       <Input
         type="search"
-        aria-label={gt("Find a result")}
-        placeholder={gt("Find by name, category, or ID")}
+        aria-label={gt`Find a result`}
+        placeholder={gt`Find by name, category, or ID`}
         value={query}
         onChange={(event) => setQuery(event.target.value)}
       />
-      {answer._tag === "Initial" && <p role="status">{gt("Loading…")}</p>}
-      {answer._tag === "Failure" && <p role="alert">{gt("Could not load evaluation results.")}</p>}
+      {answer._tag === "Initial" && <p role="status">{gt`Loading…`}</p>}
+      {answer._tag === "Failure" && <p role="alert">{gt`Could not load evaluation results.`}</p>}
       {answer._tag === "Success" && !groups.length && (
         <div className="rounded-lg border border-dashed p-6 text-sm text-muted-foreground">
           {query.trim()
-            ? gt("No matching results.")
-            : gt("Publish your first result from the project folder with {command}.", {
-                command: "t3 evaluation publish manifest.json",
-              })}
+            ? gt`No matching results.`
+            : gt`Publish your first result from the project folder with ${{ command: "t3 evaluation publish manifest.json" }}.`}
         </div>
       )}
       {groups.map(({ category, results }) => (
@@ -220,13 +218,13 @@ function EvaluationDetail({ environmentId, cwd, project, id }: ProjectTarget & {
         className="inline-flex items-center gap-2 self-start text-sm text-muted-foreground hover:text-foreground"
       >
         <ArrowLeftIcon className="size-4" />
-        {view ? gt("All results") : gt("Experiment history")}
+        {view ? gt`All results` : gt`Experiment history`}
       </Link>
       {report ? (
         <>
           <header>
             <p className="mb-1 text-sm text-muted-foreground">
-              {report.category} · {report.mode === "physical" ? gt("Physical") : gt("Simulation")}
+              {report.category} · {report.mode === "physical" ? gt`Physical` : gt`Simulation`}
             </p>
             <div className="flex flex-wrap items-start justify-between gap-3">
               <h2 className="min-w-0 flex-1 text-2xl font-semibold tracking-tight">
@@ -238,7 +236,7 @@ function EvaluationDetail({ environmentId, cwd, project, id }: ProjectTarget & {
               <code className="break-all text-xs">{id}</code>
               <Button variant="ghost" size="sm" onClick={() => copyToClipboard(id)}>
                 <CopyIcon />
-                {isCopied ? gt("Copied") : gt("Copy ID")}
+                {isCopied ? gt`Copied` : gt`Copy ID`}
               </Button>
             </div>
             {copyError && <p role="alert">{copyError}</p>}
@@ -257,7 +255,7 @@ function EvaluationDetail({ environmentId, cwd, project, id }: ProjectTarget & {
                     alt={alt}
                   />
                 ) : (
-                  <span>{alt || gt("Image unavailable")}</span>
+                  <span>{alt || gt`Image unavailable`}</span>
                 );
               }}
               renderContextReference={({ kind, contextId, label }) =>
@@ -290,19 +288,19 @@ function EvaluationDetail({ environmentId, cwd, project, id }: ProjectTarget & {
             report={report}
           />
           <section className="space-y-3 border-t pt-5">
-            <h3 className="font-semibold">{gt("Provenance")}</h3>
+            <h3 className="font-semibold">{gt`Provenance`}</h3>
             <dl className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-5 gap-y-2 text-sm">
-              <dt>{gt("Recorded")}</dt>
+              <dt>{gt`Recorded`}</dt>
               <dd>
                 <time dateTime={report.recordedAt}>{report.recordedAt}</time>
               </dd>
-              <dt>{gt("Revision")}</dt>
+              <dt>{gt`Revision`}</dt>
               <dd className="break-all font-mono">{report.revision}</dd>
-              <dt>{gt("Setup")}</dt>
+              <dt>{gt`Setup`}</dt>
               <dd className="whitespace-pre-wrap break-words">{report.setup}</dd>
               {report.baseline && (
                 <>
-                  <dt>{gt("Baseline")}</dt>
+                  <dt>{gt`Baseline`}</dt>
                   <dd>
                     <Link
                       className="break-all underline"
@@ -314,7 +312,7 @@ function EvaluationDetail({ environmentId, cwd, project, id }: ProjectTarget & {
                   </dd>
                 </>
               )}
-              <dt>{gt("Evidence")}</dt>
+              <dt>{gt`Evidence`}</dt>
               <dd className="space-y-2">
                 {report.evidence.map((item) => (
                   <div key={item.path}>
@@ -329,15 +327,15 @@ function EvaluationDetail({ environmentId, cwd, project, id }: ProjectTarget & {
           </section>
         </>
       ) : answer._tag === "Initial" ? (
-        <p role="status">{gt("Loading…")}</p>
+        <p role="status">{gt`Loading…`}</p>
       ) : (
         <div className="space-y-3">
           <p role="alert">
             {answer._tag === "Failure"
-              ? gt("Could not load evaluation results.")
-              : gt("This result is missing or its contents no longer match its ID.")}
+              ? gt`Could not load evaluation results.`
+              : gt`This result is missing or its contents no longer match its ID.`}
           </p>
-          <Button onClick={refresh}>{gt("Retry")}</Button>
+          <Button onClick={refresh}>{gt`Retry`}</Button>
         </div>
       )}
     </>

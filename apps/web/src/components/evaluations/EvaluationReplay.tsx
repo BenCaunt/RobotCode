@@ -41,14 +41,14 @@ export function EvaluationReplay({
   return (
     <section id="replay-evidence" className="min-w-0 space-y-3 border-t pt-5">
       <div className="flex items-center justify-between gap-3">
-        <h3 className="font-semibold">{gt("Replay evidence")}</h3>
+        <h3 className="font-semibold">{gt`Replay evidence`}</h3>
         {selected && (
           <Link
             className="text-xs underline"
             to="/evaluations"
             search={{ project, view, result: id }}
           >
-            {gt("Close recording")}
+            {gt`Close recording`}
           </Link>
         )}
       </div>
@@ -83,7 +83,7 @@ export function EvaluationReplay({
             ))}
         </div>
       ))}
-      {replay && !selected && <p role="alert">{gt("Recording position unavailable.")}</p>}
+      {replay && !selected && <p role="alert">{gt`Recording position unavailable.`}</p>}
       {selected && (
         <ReplayAsset
           key={selected.path + selected.sha256}
@@ -126,7 +126,7 @@ function ReplayAsset({
   if (failed || asset._tag === "Failure")
     return (
       <div role="alert">
-        {gt("Unable to load Rerun recording.")} <Button onClick={retryOpen}>{gt("Retry")}</Button>
+        {gt`Unable to load Rerun recording.`} <Button onClick={retryOpen}>{gt`Retry`}</Button>
       </div>
     );
   return url ? (
@@ -139,7 +139,7 @@ function ReplayAsset({
       onRetry={retryOpen}
     />
   ) : (
-    <p role="status">{gt("Loading…")}</p>
+    <p role="status">{gt`Loading…`}</p>
   );
 }
 
@@ -241,26 +241,26 @@ function ReplayViewer({
           className="flex flex-wrap items-center gap-3 rounded-md border p-3 text-sm"
         >
           {status === "mismatch"
-            ? gt("This recording differs from the published evidence.")
-            : gt("Unable to load Rerun recording.")}
+            ? gt`This recording differs from the published evidence.`
+            : gt`Unable to load Rerun recording.`}
           <Button variant="outline" size="sm" onClick={onRetry}>
-            {gt("Retry")}
+            {gt`Retry`}
           </Button>
         </div>
       ) : null}
       {status === "verify" || status === "loading" ? (
         <p role="status" className="text-sm text-muted-foreground">
-          {status === "verify" ? gt("Verifying recording…") : gt("Loading…")}
+          {status === "verify" ? gt`Verifying recording…` : gt`Loading…`}
         </p>
       ) : null}
       {status === "ready" && (
         <p className="flex items-center gap-2 text-xs text-muted-foreground" role="status">
-          <CheckIcon aria-hidden className="size-3.5" /> {gt("Verified recording")}
+          <CheckIcon aria-hidden className="size-3.5" /> {gt`Verified recording`}
           <code>{digest.slice(0, 12)}</code>
         </p>
       )}
       {citation && seekError?.citation === citation && seekError.request === seekRequest && (
-        <p role="alert">{gt("Recording position unavailable.")}</p>
+        <p role="alert">{gt`Recording position unavailable.`}</p>
       )}
       <div
         ref={host}

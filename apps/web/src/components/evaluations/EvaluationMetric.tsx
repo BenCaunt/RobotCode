@@ -12,9 +12,9 @@ export function EvaluationMetric({ metric }: { metric: EvaluationPrimaryMetric }
       </dd>
       {metric.baselineValue !== undefined && (
         <>
-          <dt className="sr-only">{gt("Baseline")}</dt>
+          <dt className="sr-only">{gt`Baseline`}</dt>
           <dd className="break-words text-xs text-muted-foreground">
-            {gt("Baseline")} · {formatEvaluationMetric(metric, metric.baselineValue)}
+            {gt`Baseline`} · {formatEvaluationMetric(metric, metric.baselineValue)}
           </dd>
         </>
       )}

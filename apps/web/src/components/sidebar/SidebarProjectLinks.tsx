@@ -19,8 +19,8 @@ export function SidebarProjectLinks({
     <SidebarMenu aria-label={projectLabel}>
       {(
         [
-          { to: "/robotics", label: gt("Robotics"), Icon: BotIcon },
-          { to: "/evaluations", label: gt("Evaluations"), Icon: ChartNoAxesColumnIcon },
+          { to: "/robotics", label: gt`Robotics`, Icon: BotIcon },
+          { to: "/evaluations", label: gt`Evaluations`, Icon: ChartNoAxesColumnIcon },
         ] as const
       ).map(({ to, label, Icon }) => (
         <SidebarMenuItem key={to}>

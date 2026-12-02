@@ -41,13 +41,13 @@ export function RoboticsRouteScreen({
   return (
     <View className="flex-1 bg-screen">
       <AppBar
-        title={gt("Robotics")}
+        title={gt`Robotics`}
         onBack={() => navigation.goBack()}
         menus={
           choices.length > 1 || (!selected && choices.length > 0)
             ? [
                 {
-                  title: gt("Project"),
+                  title: gt`Project`,
                   icon: "folder",
                   items: choices.map((entry) => ({
                     id: entry.key,
@@ -85,8 +85,8 @@ export function RoboticsRouteScreen({
           ) : (
             <AppText>
               {choices.length
-                ? gt("This project is no longer available.")
-                : gt("No projects with robotics access are available.")}
+                ? gt`This project is no longer available.`
+                : gt`No projects with robotics access are available.`}
             </AppText>
           )}
         </ScreenScrollView>

@@ -16,7 +16,7 @@ export function RobotLiveView(props: {
   const [attempt, setAttempt] = useState(0);
   return (
     <section
-      aria-label={gt("Live view of {robot}", { robot: props.robot.displayName })}
+      aria-label={gt`Live view of ${{ robot: props.robot.displayName }}`}
       className="overflow-hidden rounded-xl border bg-card"
     >
       <div className="flex flex-wrap items-center justify-between gap-2 border-b px-4 py-2.5">
@@ -53,14 +53,11 @@ function LiveStream({ url }: { readonly url: string }) {
         >
           <p className="text-sm">
             {state === "failed"
-              ? gt("Could not open the live stream.")
-              : gt("Waiting for the live stream…")}
+              ? gt`Could not open the live stream.`
+              : gt`Waiting for the live stream…`}
           </p>
           <p className="max-w-md text-xs text-muted-foreground">
-            {gt(
-              "The robot's bridge must be running and serve Rerun {version} at an address this device can reach.",
-              { version: RERUN_VIEWER_VERSION },
-            )}
+            {gt`The robot's bridge must be running and serve Rerun ${{ version: RERUN_VIEWER_VERSION }} at an address this device can reach.`}
           </p>
         </div>
       )}

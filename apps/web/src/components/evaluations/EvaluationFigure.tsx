@@ -57,12 +57,12 @@ export function EvaluationFigure({
   if (asset._tag === "Failure" || (verified && verified.source === source && !verified.url))
     return (
       <span role="alert">
-        {gt("Image unavailable")} · {alt || file.path}
+        {gt`Image unavailable`} · {alt || file.path}
       </span>
     );
   return verified?.url && verified.source === source ? (
     <img src={verified.url} alt={alt} className="h-auto max-w-full rounded-md" />
   ) : (
-    <span role="status">{gt("Loading…")}</span>
+    <span role="status">{gt`Loading…`}</span>
   );
 }

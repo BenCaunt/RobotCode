@@ -73,11 +73,11 @@ function HistoryBranch({
         <div className="min-w-0 flex-1">
           <p className="break-words text-sm font-medium">{run.title}</p>
           <p className="mt-0.5 break-words text-xs text-muted-foreground">
-            {run.category} · {run.mode === "physical" ? gt("Physical") : gt("Simulation")} ·{" "}
+            {run.category} · {run.mode === "physical" ? gt`Physical` : gt`Simulation`} ·{" "}
             <time dateTime={run.recordedAt}>{run.recordedAt.slice(0, 10)}</time>
           </p>
           {!depth && run.baseline && (
-            <p className="text-xs text-muted-foreground">{gt("Baseline unavailable")}</p>
+            <p className="text-xs text-muted-foreground">{gt`Baseline unavailable`}</p>
           )}
         </div>
         {run.primaryMetric && <EvaluationMetric metric={run.primaryMetric} />}
@@ -119,25 +119,25 @@ export function ExperimentHistory({
   return (
     <>
       <div className="flex items-center justify-between gap-3">
-        <h2 className="text-2xl font-semibold tracking-tight">{gt("Experiment history")}</h2>
+        <h2 className="text-2xl font-semibold tracking-tight">{gt`Experiment history`}</h2>
         <Button variant="outline" size="sm" onClick={refresh}>
-          {gt("Refresh")}
+          {gt`Refresh`}
         </Button>
       </div>
       <Input
         type="search"
-        aria-label={gt("Find a result")}
-        placeholder={gt("Find by name, category, or ID")}
+        aria-label={gt`Find a result`}
+        placeholder={gt`Find by name, category, or ID`}
         value={query}
         onChange={(event) => setQuery(event.target.value)}
       />
-      {answer._tag === "Initial" && <p role="status">{gt("Loading…")}</p>}
-      {answer._tag === "Failure" && <p role="alert">{gt("Could not load evaluation results.")}</p>}
+      {answer._tag === "Initial" && <p role="status">{gt`Loading…`}</p>}
+      {answer._tag === "Failure" && <p role="alert">{gt`Could not load evaluation results.`}</p>}
       {answer._tag === "Success" && (
         <>
           {(answer.value.truncated || answer.value.unavailable > 0) && (
             <p role="status" className="text-sm text-muted-foreground">
-              {gt("Some results could not be included in this history.")}
+              {gt`Some results could not be included in this history.`}
             </p>
           )}
           {roots.length > 0 ? (
@@ -155,10 +155,8 @@ export function ExperimentHistory({
           ) : (
             <p className="rounded-lg border border-dashed p-6 text-sm text-muted-foreground">
               {query.trim() || answer.value.unavailable || answer.value.truncated
-                ? gt("No matching results.")
-                : gt("Publish your first result from the project folder with {command}.", {
-                    command: "t3 evaluation publish manifest.json",
-                  })}
+                ? gt`No matching results.`
+                : gt`Publish your first result from the project folder with ${{ command: "t3 evaluation publish manifest.json" }}.`}
             </p>
           )}
         </>

@@ -43,12 +43,10 @@ export function ProjectRoboticsPanel(props: Target & { readonly environmentLabel
   if (!available || (!readJobs && !readRobots)) return null;
 
   return (
-    <SettingsSection
-      title={gt("Robotics · {environment}", { environment: props.environmentLabel })}
-    >
+    <SettingsSection title={gt`Robotics · ${{ environment: props.environmentLabel }}`}>
       <div className="flex flex-col items-start gap-4 p-3">
         <Button variant="outline" size="sm" aria-expanded={open} onClick={() => setOpen(!open)}>
-          {open ? gt("Hide robotics panel") : gt("Open robotics panel")}
+          {open ? gt`Hide robotics panel` : gt`Open robotics panel`}
         </Button>
         {open && readRobots && <RobotSessions {...props} />}
         {open && readJobs && <Processes {...props} />}
@@ -141,7 +139,7 @@ function RobotSessions({
     setPending(true);
     setError(null);
     const reportError = (cause: unknown) =>
-      setError(errorDisplayMessage(cause, resolveMessage) ?? gt("Could not update robot session."));
+      setError(errorDisplayMessage(cause, resolveMessage) ?? gt`Could not update robot session.`);
     try {
       const response = await (action === "connect" ? connect : cancel)({
         environmentId,
@@ -184,9 +182,7 @@ function RobotSessions({
       )}
       {result._tag === "Success" && result.value.length === 0 && (
         <p className="text-xs text-muted-foreground">
-          {gt("Register robots in {file} on the environment host.", {
-            file: "robotics/registrations.json",
-          })}
+          {gt`Register robots in ${{ file: "robotics/registrations.json" }} on the environment host.`}
         </p>
       )}
       {result._tag === "Success" &&
@@ -228,7 +224,7 @@ function RobotSessions({
                     disabled={pending}
                     onClick={() => void run(robot.robotId, canCancel ? "cancel" : "connect")}
                   >
-                    {canCancel ? gt("End session") : gt("Connect")}
+                    {canCancel ? gt`End session` : gt`Connect`}
                   </Button>
                 )}
               </div>
@@ -275,9 +271,7 @@ function Processes({ environmentId, projectId }: Target) {
     setPending(true);
     setError(null);
     const reportError = (cause: unknown) =>
-      setError(
-        errorDisplayMessage(cause, resolveMessage) ?? gt("Could not update managed process."),
-      );
+      setError(errorDisplayMessage(cause, resolveMessage) ?? gt`Could not update managed process.`);
     try {
       const response =
         action === "ensure"
@@ -316,12 +310,12 @@ function Processes({ environmentId, projectId }: Target) {
       <div className="flex items-center justify-between gap-2">
         <h3 className="flex items-center gap-2 text-sm font-semibold">
           <TerminalIcon aria-hidden className="size-4 text-muted-foreground" />
-          {archived ? gt("Archived runs") : <T>Processes</T>}
+          {archived ? gt`Archived runs` : <T>Processes</T>}
         </h3>
         <div className="flex flex-wrap gap-1">
           {(archived || (jobs._tag === "Success" && jobs.value.hasArchived)) && (
             <Button variant="outline" size="sm" onClick={toggleArchive}>
-              {archived ? gt("Current runs") : gt("Archived runs")}
+              {archived ? gt`Current runs` : gt`Archived runs`}
             </Button>
           )}
           <Button variant="ghost" size="sm" onClick={refresh}>
@@ -349,16 +343,14 @@ function Processes({ environmentId, projectId }: Target) {
               disabled={pending}
               onClick={() => void run("ensure", definition.definitionId)}
             >
-              {gt("Ensure {name} is running", { name: definition.label })}
+              {gt`Ensure ${{ name: definition.label }} is running`}
             </Button>
           ))}
         </div>
       )}
       {!archived && definitions._tag === "Success" && definitions.value.length === 0 && (
         <p className="text-xs text-muted-foreground">
-          {gt("Define approved processes in {file} on the environment host.", {
-            file: "robotics/jobs.json",
-          })}
+          {gt`Define approved processes in ${{ file: "robotics/jobs.json" }} on the environment host.`}
         </p>
       )}
       {jobs._tag === "Initial" && (
@@ -373,7 +365,7 @@ function Processes({ environmentId, projectId }: Target) {
       )}
       {jobs._tag === "Success" && groups.size === 0 && (
         <p className="text-sm text-muted-foreground">
-          {archived ? gt("No archived runs.") : <T>No managed processes for this project.</T>}
+          {archived ? gt`No archived runs.` : <T>No managed processes for this project.</T>}
         </p>
       )}
       {[...groups].map(([key, group]) => (
@@ -390,7 +382,7 @@ function Processes({ environmentId, projectId }: Target) {
                   </p>
                   {job.startedAt && (
                     <p className="text-xs text-muted-foreground">
-                      {gt("Started {time}", { time: new Date(job.startedAt).toLocaleString() })}
+                      {gt`Started ${{ time: new Date(job.startedAt).toLocaleString() }}`}
                     </p>
                   )}
                   {job.resourceClaims.length > 0 && (
@@ -400,7 +392,7 @@ function Processes({ environmentId, projectId }: Target) {
                   )}
                   {job.threadId && (
                     <p className="break-all text-xs text-muted-foreground">
-                      {gt("Conversation {id}", { id: job.threadId })}
+                      {gt`Conversation ${{ id: job.threadId }}`}
                     </p>
                   )}
                 </div>

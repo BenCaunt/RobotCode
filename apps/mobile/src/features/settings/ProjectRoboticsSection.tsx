@@ -64,13 +64,11 @@ export function ProjectRoboticsSection(
     );
 
   return (
-    <SettingsSection
-      title={gt("Robotics · {environment}", { environment: props.environmentLabel })}
-    >
+    <SettingsSection title={gt`Robotics · ${{ environment: props.environmentLabel }}`}>
       <View className="gap-4 p-3">
         <Button
           size="compact"
-          label={open ? gt("Hide robotics panel") : gt("Open robotics panel")}
+          label={open ? gt`Hide robotics panel` : gt`Open robotics panel`}
           onPress={() => setOpen(!open)}
         />
         {open && readRobots && <RobotSessions {...props} />}
@@ -96,7 +94,7 @@ function RobotSessions({ environmentId, projectId }: Target) {
     setPending(true);
     setError(null);
     const reportError = (cause: unknown) =>
-      setError(errorDisplayMessage(cause, resolveMessage) ?? gt("Could not update robot session."));
+      setError(errorDisplayMessage(cause, resolveMessage) ?? gt`Could not update robot session.`);
     await Promise.resolve()
       .then(() =>
         (action === "connect" ? connect : cancel)({
@@ -134,9 +132,7 @@ function RobotSessions({ environmentId, projectId }: Target) {
       )}
       {result._tag === "Success" && result.value.length === 0 && (
         <Text className="text-foreground-muted">
-          {gt("Register robots in {file} on the environment host.", {
-            file: "robotics/registrations.json",
-          })}
+          {gt`Register robots in ${{ file: "robotics/registrations.json" }} on the environment host.`}
         </Text>
       )}
       {result._tag === "Success" &&
@@ -163,7 +159,7 @@ function RobotSessions({ environmentId, projectId }: Target) {
               {allowed && (
                 <Button
                   size="compact"
-                  label={canCancel ? gt("End session") : gt("Connect")}
+                  label={canCancel ? gt`End session` : gt`Connect`}
                   disabled={pending}
                   onPress={() => void run(robot.robotId, canCancel ? "cancel" : "connect")}
                 />
@@ -211,9 +207,7 @@ function Processes({ environmentId, projectId }: Target) {
     setPending(true);
     setError(null);
     const reportError = (cause: unknown) =>
-      setError(
-        errorDisplayMessage(cause, resolveMessage) ?? gt("Could not update managed process."),
-      );
+      setError(errorDisplayMessage(cause, resolveMessage) ?? gt`Could not update managed process.`);
     await Promise.resolve()
       .then(() =>
         action === "ensure"
@@ -240,18 +234,16 @@ function Processes({ environmentId, projectId }: Target) {
   return (
     <View className="gap-2">
       <View className="flex-row flex-wrap items-center justify-between gap-2">
-        <Text className="font-t3-semibold">
-          {archived ? gt("Archived runs") : <T>Processes</T>}
-        </Text>
+        <Text className="font-t3-semibold">{archived ? gt`Archived runs` : <T>Processes</T>}</Text>
         <View className="flex-row flex-wrap gap-1">
           {(archived || (jobs._tag === "Success" && jobs.value.hasArchived)) && (
             <Button
               size="compact"
-              label={archived ? gt("Current runs") : gt("Archived runs")}
+              label={archived ? gt`Current runs` : gt`Archived runs`}
               onPress={toggleArchive}
             />
           )}
-          <Button size="compact" tone="text" label={gt("Refresh")} onPress={refresh} />
+          <Button size="compact" tone="text" label={gt`Refresh`} onPress={refresh} />
         </View>
       </View>
       {error && <Text accessibilityLiveRegion="polite">{error}</Text>}
@@ -267,16 +259,14 @@ function Processes({ environmentId, projectId }: Target) {
           <Button
             key={definition.definitionId}
             size="compact"
-            label={gt("Ensure {name} is running", { name: definition.label })}
+            label={gt`Ensure ${{ name: definition.label }} is running`}
             disabled={pending}
             onPress={() => void run("ensure", definition.definitionId)}
           />
         ))}
       {!archived && definitions._tag === "Success" && definitions.value.length === 0 && (
         <Text className="text-foreground-muted">
-          {gt("Define approved processes in {file} on the environment host.", {
-            file: "robotics/jobs.json",
-          })}
+          {gt`Define approved processes in ${{ file: "robotics/jobs.json" }} on the environment host.`}
         </Text>
       )}
       {jobs._tag === "Initial" && (
@@ -291,7 +281,7 @@ function Processes({ environmentId, projectId }: Target) {
       )}
       {jobs._tag === "Success" && jobs.value.jobs.length === 0 && (
         <Text className="text-foreground-muted">
-          {archived ? gt("No archived runs.") : <T>No managed processes for this project.</T>}
+          {archived ? gt`No archived runs.` : <T>No managed processes for this project.</T>}
         </Text>
       )}
       {jobs._tag === "Success" &&
@@ -305,7 +295,7 @@ function Processes({ environmentId, projectId }: Target) {
             </Text>
             {job.startedAt && (
               <Text className="text-foreground-muted">
-                {gt("Started {time}", { time: new Date(job.startedAt).toLocaleString() })}
+                {gt`Started ${{ time: new Date(job.startedAt).toLocaleString() }}`}
               </Text>
             )}
             {job.resourceClaims.length > 0 && (
@@ -313,19 +303,19 @@ function Processes({ environmentId, projectId }: Target) {
             )}
             {job.threadId && (
               <Text className="text-foreground-muted">
-                {gt("Conversation {id}", { id: job.threadId })}
+                {gt`Conversation ${{ id: job.threadId }}`}
               </Text>
             )}
             <View className="flex-row flex-wrap gap-2">
               <Button
                 size="compact"
-                label={openLogs === job.jobId ? gt("Hide logs") : gt("Logs")}
+                label={openLogs === job.jobId ? gt`Hide logs` : gt`Logs`}
                 onPress={() => setOpenLogs(openLogs === job.jobId ? null : job.jobId)}
               />
               {!archived && allowed && job.state === "running" && (
                 <Button
                   size="compact"
-                  label={gt("Stop")}
+                  label={gt`Stop`}
                   disabled={pending}
                   onPress={() => void run("stop", job.jobId)}
                 />
@@ -333,7 +323,7 @@ function Processes({ environmentId, projectId }: Target) {
               {!archived && allowed && ["running", "stopped", "failed"].includes(job.state) && (
                 <Button
                   size="compact"
-                  label={gt("Restart")}
+                  label={gt`Restart`}
                   disabled={pending}
                   onPress={() => void run("restart", job.jobId)}
                 />
@@ -346,10 +336,10 @@ function Processes({ environmentId, projectId }: Target) {
         ))}
       <View className="flex-row gap-2">
         {before !== null && (
-          <Button size="compact" tone="text" label={gt("Newest")} onPress={() => setBefore(null)} />
+          <Button size="compact" tone="text" label={gt`Newest`} onPress={() => setBefore(null)} />
         )}
         {next !== null && (
-          <Button size="compact" tone="text" label={gt("Older")} onPress={() => setBefore(next)} />
+          <Button size="compact" tone="text" label={gt`Older`} onPress={() => setBefore(next)} />
         )}
       </View>
     </View>

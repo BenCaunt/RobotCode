@@ -62,7 +62,7 @@ export function WorkspaceRerunPreview(props: {
 
   if (retrying || asset._tag === "Loading") return <FileSurfaceLoading />;
   if (asset._tag === "Failure") {
-    return <FileSurfaceFailure message={gt("Unable to load Rerun recording.")} onRetry={retry} />;
+    return <FileSurfaceFailure message={gt`Unable to load Rerun recording.`} onRetry={retry} />;
   }
   return (
     <RerunPreview
@@ -214,12 +214,12 @@ function RerunPreview(props: {
       return;
     }
     resetAnnotation();
-    toastManager.add({ type: "success", title: gt("Added to chat") });
+    toastManager.add({ type: "success", title: gt`Added to chat` });
   }
 
   if (state === "failed") {
     return (
-      <FileSurfaceFailure message={gt("Unable to load Rerun recording.")} onRetry={props.onRetry} />
+      <FileSurfaceFailure message={gt`Unable to load Rerun recording.`} onRetry={props.onRetry} />
     );
   }
   if (state === "closed") {
@@ -259,8 +259,8 @@ function RerunPreview(props: {
           </code>
           <Textarea
             size="sm"
-            aria-label={gt("Recording comment")}
-            placeholder={gt("Recording comment")}
+            aria-label={gt`Recording comment`}
+            placeholder={gt`Recording comment`}
             value={comment}
             maxLength={MAX_COMMENT_LENGTH}
             readOnly={saving || saved !== undefined}
@@ -277,7 +277,7 @@ function RerunPreview(props: {
               <T>Cancel</T>
             </Button>
             <Button type="submit" size="xs" disabled={saving || comment.trim().length === 0}>
-              {saving ? gt("Saving…") : <T>Add to chat</T>}
+              {saving ? gt`Saving…` : <T>Add to chat</T>}
             </Button>
           </div>
         </form>
@@ -285,12 +285,12 @@ function RerunPreview(props: {
       {annotationError ? (
         <p role="alert" className="shrink-0 border-b px-2 py-1 text-xs text-destructive">
           {annotationError === "capture"
-            ? gt("Unable to capture the recording position.")
+            ? gt`Unable to capture the recording position.`
             : annotationError === "size"
-              ? gt("The recording selection is too large to add to chat.")
+              ? gt`The recording selection is too large to add to chat.`
               : annotationError === "save"
-                ? gt("Could not save the comment")
-                : gt("The chat isn't ready to accept input right now.")}
+                ? gt`Could not save the comment`
+                : gt`The chat isn't ready to accept input right now.`}
         </p>
       ) : null}
       <RerunCanvas sourceUrl={source.url} onState={setState} viewerRef={viewerRef} />

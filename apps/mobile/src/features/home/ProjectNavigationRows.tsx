@@ -34,7 +34,7 @@ export function ProjectNavigationRows({
     <View>
       <ListActionRow
         icon="chevron.left"
-        label={gt("All projects")}
+        label={gt`All projects`}
         detail={selected.title}
         onPress={() => onProjectChange(null)}
       />
@@ -50,13 +50,13 @@ export function ProjectNavigationRows({
           return (
             <View key={project}>
               <ListActionRow
-                label={gt("Robotics")}
+                label={gt`Robotics`}
                 description={detail}
                 icon="robot"
                 onPress={() => selectDetail({ name: "Robotics", params: { project } })}
               />
               <ListActionRow
-                label={gt("Evaluations")}
+                label={gt`Evaluations`}
                 description={detail}
                 icon="chart.bar.xaxis"
                 onPress={() => selectDetail({ name: "Evaluations", params: { project } })}

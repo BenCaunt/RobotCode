@@ -24,8 +24,8 @@ export function SidebarLocalBuildNotice() {
       toastManager.add(
         stackedThreadToast({
           type: "error",
-          title: gt("Could not relaunch"),
-          description: thrownErrorMessage(error, m) ?? gt("An unexpected error occurred."),
+          title: gt`Could not relaunch`,
+          description: thrownErrorMessage(error, m) ?? gt`An unexpected error occurred.`,
         }),
       );
     }
@@ -39,16 +39,16 @@ export function SidebarLocalBuildNotice() {
         <T>New build ready</T>
       </AlertTitle>
       <AlertDescription>
-        {gt("Built {time}. Relaunch to use it.", {
+        {gt`Built ${{
           time: new Date(build.builtAt).toLocaleTimeString([], {
             hour: "numeric",
             minute: "2-digit",
           }),
-        })}
+        }}. Relaunch to use it.`}
       </AlertDescription>
       <AlertAction>
         <Button size="xs" disabled={relaunching} onClick={() => void relaunch()}>
-          {relaunching ? gt("Relaunching…") : gt("Relaunch")}
+          {relaunching ? gt`Relaunching…` : gt`Relaunch`}
         </Button>
       </AlertAction>
     </Alert>

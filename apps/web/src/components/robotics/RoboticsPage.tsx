@@ -45,7 +45,7 @@ export function RoboticsPage() {
     <SidebarInset className="h-dvh min-h-0 overflow-hidden">
       <WorkspacePageHeader electron={isElectron} className="border-b">
         <BotIcon aria-hidden className="size-4 text-muted-foreground" />
-        <h1 className="text-sm font-medium">{gt("Robotics")}</h1>
+        <h1 className="text-sm font-medium">{gt`Robotics`}</h1>
       </WorkspacePageHeader>
       <div className="min-h-0 flex-1 overflow-y-auto">
         <WorkspacePageContainer width={viewing === undefined ? "readable" : "expanded"}>
@@ -69,8 +69,8 @@ export function RoboticsPage() {
                     void navigate({ to: "/robotics", search: { project: value } });
                 }}
               >
-                <SelectTrigger aria-label={gt("Select a project")}>
-                  <SelectValue placeholder={gt("Select a project")}>{selected?.title}</SelectValue>
+                <SelectTrigger aria-label={gt`Select a project`}>
+                  <SelectValue placeholder={gt`Select a project`}>{selected?.title}</SelectValue>
                 </SelectTrigger>
                 <SelectPopup>
                   {projects.map((member) => (
@@ -98,8 +98,8 @@ export function RoboticsPage() {
           ) : (
             <p className="text-sm text-muted-foreground">
               {selectedKey && projects.length
-                ? gt("This project is no longer available.")
-                : gt("No projects with robotics access are available.")}
+                ? gt`This project is no longer available.`
+                : gt`No projects with robotics access are available.`}
             </p>
           )}
         </WorkspacePageContainer>

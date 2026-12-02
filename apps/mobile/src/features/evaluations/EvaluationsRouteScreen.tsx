@@ -53,13 +53,13 @@ export function EvaluationsRouteScreen({
   return (
     <View className="flex-1 bg-screen">
       <AppBar
-        title={gt("Evaluations")}
+        title={gt`Evaluations`}
         onBack={() => navigation.goBack()}
         menus={
           projects.length
             ? [
                 {
-                  title: gt("Project"),
+                  title: gt`Project`,
                   icon: "folder",
                   items: projects.map((p) => ({
                     id: p.key,
@@ -76,7 +76,7 @@ export function EvaluationsRouteScreen({
       />
       <ScreenContent surface="screen">
         {!selected ? (
-          <AppText className="p-5">{gt("This project is unavailable or cannot be read.")}</AppText>
+          <AppText className="p-5">{gt`This project is unavailable or cannot be read.`}</AppText>
         ) : params?.result !== undefined ? (
           <Detail
             key={selected.key + "/" + params.result}
@@ -116,25 +116,23 @@ function Results({ environmentId, cwd, title, open }: Target & { title: string }
     >
       <View className="flex-row items-center justify-between gap-3">
         <AppText className="flex-1 font-t3-semibold text-xl">{title}</AppText>
-        <Button size="compact" label={gt("Refresh")} onPress={refresh} />
+        <Button size="compact" label={gt`Refresh`} onPress={refresh} />
       </View>
       <AppTextInput
-        accessibilityLabel={gt("Find a result")}
-        placeholder={gt("Find by name, category, or ID")}
+        accessibilityLabel={gt`Find a result`}
+        placeholder={gt`Find by name, category, or ID`}
         value={query}
         onChangeText={setQuery}
         autoCapitalize="none"
         autoCorrect={false}
       />
-      {result._tag === "Initial" && <AppText>{gt("Loading…")}</AppText>}
-      {result._tag === "Failure" && <AppText>{gt("Could not load evaluation results.")}</AppText>}
+      {result._tag === "Initial" && <AppText>{gt`Loading…`}</AppText>}
+      {result._tag === "Failure" && <AppText>{gt`Could not load evaluation results.`}</AppText>}
       {result._tag === "Success" && !groups.length && (
         <AppText>
           {query.trim()
-            ? gt("No matching results.")
-            : gt("Publish your first result from the project folder with {command}.", {
-                command: "t3 evaluation publish manifest.json",
-              })}
+            ? gt`No matching results.`
+            : gt`Publish your first result from the project folder with ${{ command: "t3 evaluation publish manifest.json" }}.`}
         </AppText>
       )}
       {groups.map(({ category, results }) => (
@@ -191,19 +189,19 @@ function Detail({
       <View className="gap-3 p-5">
         <AppText>
           {result._tag === "Initial"
-            ? gt("Loading…")
+            ? gt`Loading…`
             : result._tag === "Failure"
-              ? gt("Could not load evaluation results.")
-              : gt("This result is missing or its contents no longer match its ID.")}
+              ? gt`Could not load evaluation results.`
+              : gt`This result is missing or its contents no longer match its ID.`}
         </AppText>
-        <Button label={gt("Retry")} onPress={refresh} />
+        <Button label={gt`Retry`} onPress={refresh} />
       </View>
     );
   return (
     <View className="flex-1">
       <View className="gap-2 px-5 py-3">
         <AppText className="text-foreground-muted">
-          {report.category} · {report.mode === "physical" ? gt("Physical") : gt("Simulation")}
+          {report.category} · {report.mode === "physical" ? gt`Physical` : gt`Simulation`}
         </AppText>
         <AppText className="font-t3-semibold text-xl">{report.title}</AppText>
         <AppText selectable className="font-mono text-xs">
@@ -212,13 +210,13 @@ function Detail({
         <View className="flex-row flex-wrap gap-2">
           <Button
             size="compact"
-            label={tab === "provenance" ? gt("Summary") : gt("Provenance")}
+            label={tab === "provenance" ? gt`Summary` : gt`Provenance`}
             onPress={() => setTab(tab === "provenance" ? "summary" : "provenance")}
           />
           {report.evidence.some((file) => isRerunRecordingPath(file.path)) && (
             <Button
               size="compact"
-              label={tab === "replay" ? gt("Summary") : gt("Replay evidence")}
+              label={tab === "replay" ? gt`Summary` : gt`Replay evidence`}
               onPress={() => setTab(tab === "replay" ? "summary" : "replay")}
             />
           )}
@@ -226,7 +224,7 @@ function Detail({
       </View>
       {tab === "replay" ? (
         <ScreenScrollView contentContainerClassName="gap-3 px-5 py-4">
-          <AppText className="font-t3-semibold">{gt("Open in Browser")}</AppText>
+          <AppText className="font-t3-semibold">{gt`Open in Browser`}</AppText>
           {report.evidence
             .filter((file) => isRerunRecordingPath(file.path))
             .map((file) => (
@@ -244,24 +242,24 @@ function Detail({
                   ))}
               </View>
             ))}
-          {linkFailed && <AppText>{gt("Could not open link")}</AppText>}
+          {linkFailed && <AppText>{gt`Could not open link`}</AppText>}
         </ScreenScrollView>
       ) : tab === "provenance" ? (
         <ScreenScrollView contentContainerClassName="gap-3 px-5 py-4">
-          <AppText className="font-t3-semibold">{gt("Recorded")}</AppText>
+          <AppText className="font-t3-semibold">{gt`Recorded`}</AppText>
           <AppText selectable>{report.recordedAt}</AppText>
-          <AppText className="font-t3-semibold">{gt("Revision")}</AppText>
+          <AppText className="font-t3-semibold">{gt`Revision`}</AppText>
           <AppText selectable>{report.revision}</AppText>
-          <AppText className="font-t3-semibold">{gt("Setup")}</AppText>
+          <AppText className="font-t3-semibold">{gt`Setup`}</AppText>
           <AppText selectable>{report.setup}</AppText>
           {report.baseline && (
             <ListActionRow
-              label={gt("Baseline")}
+              label={gt`Baseline`}
               description={report.baseline}
               onPress={() => open(report.baseline!)}
             />
           )}
-          <AppText className="font-t3-semibold">{gt("Evidence")}</AppText>
+          <AppText className="font-t3-semibold">{gt`Evidence`}</AppText>
           {report.evidence.map((item) => (
             <View key={item.path}>
               <AppText selectable>{item.path}</AppText>
