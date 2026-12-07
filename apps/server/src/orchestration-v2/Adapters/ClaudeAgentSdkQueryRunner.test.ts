@@ -427,10 +427,12 @@ describe.skipIf(HostProcess.Platform.defaultValue() === "win32")("Claude CLI pro
   // re-parented, in the dead shell's group, before a poll records it.
   it.effect("stops a job the CLI detached before a poll saw it when the session closes", () =>
     Effect.gen(function* () {
+      // macOS does not expose the launch environment of protected system binaries such as sleep.
+      const node = `'${process.execPath.replaceAll("'", `'"'"'`)}'`;
       const cli = fakeClaudeCli(
         [
           'dir=$(dirname "$0")',
-          `perl -e 'setpgrp(0, 0); exec @ARGV' sh -c 'sleep 600 > "$1/alive" & echo $! > "$1/leftover.pid"' sh "$dir"`,
+          `perl -e 'setpgrp(0, 0); exec @ARGV' sh -c '"$2" -e "setTimeout(() => {}, 600_000)" > "$1/alive" & echo $! > "$1/leftover.pid"' sh "$dir" ${node}`,
           "cat > /dev/null",
         ].join("\n"),
       );
