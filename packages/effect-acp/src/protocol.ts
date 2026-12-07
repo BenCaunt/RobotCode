@@ -957,6 +957,13 @@ export const makeAcpPatchedProtocol = Effect.fn("makeAcpPatchedProtocol")(functi
       updated.delete(acknowledgement);
       return { ...state, outstandingAcknowledgements: updated };
     }).pipe(Effect.andThen(Deferred.succeed(acknowledgement, undefined)), Effect.asVoid);
+  const failOutgoingTransport = (fallback: AcpError.AcpError) =>
+    preferProcessExit(fallback).pipe(
+      Effect.flatMap((error) =>
+        failOutgoingWrites(error).pipe(Effect.andThen(handleTermination(Effect.succeed(error)))),
+      ),
+    );
+
   yield* Stream.fromQueue(outgoing).pipe(
     Stream.flatMap((write) => {
       const acknowledgement = write.acknowledgement;
@@ -970,19 +977,14 @@ export const makeAcpPatchedProtocol = Effect.fn("makeAcpPatchedProtocol")(functi
     Effect.onExit((exit) =>
       Exit.match(exit, {
         onFailure: (cause) => {
+          const interrupted = Cause.hasInterruptsOnly(cause);
           const error = new AcpError.AcpTransportError({
-            detail: Cause.hasInterruptsOnly(cause)
+            detail: interrupted
               ? "The ACP output writer was interrupted while closing"
               : "Failed to write an outgoing ACP message",
             cause,
           });
-          return failOutgoingWrites(error).pipe(
-            Effect.andThen(
-              Cause.hasInterruptsOnly(cause)
-                ? Effect.void
-                : handleTermination(preferProcessExit(error)),
-            ),
-          );
+          return interrupted ? failOutgoingWrites(error) : failOutgoingTransport(error);
         },
         onSuccess: () =>
           Ref.get(outgoingWriterState).pipe(
@@ -994,9 +996,7 @@ export const makeAcpPatchedProtocol = Effect.fn("makeAcpPatchedProtocol")(functi
                       detail: "ACP output writer ended before the protocol closed",
                       cause: "Output writer ended",
                     });
-                    return failOutgoingWrites(error).pipe(
-                      Effect.andThen(handleTermination(preferProcessExit(error))),
-                    );
+                    return failOutgoingTransport(error);
                   })();
               return handled.pipe(
                 Effect.andThen(
