@@ -27,10 +27,11 @@ runs:
         for i in "${!live[@]}"; do printf '%s\tpriority:%s\n' "${live[i]}" "$((i + 1))"; done \
           | sudo tee /etc/apt/blacksmith-ubuntu-mirrors.txt > /dev/null
 
-        # APT's mirror transport retries each file against the next server.
+        # GitHub-hosted runners already point Ubuntu sources at their own mirror list.
         sudo find /etc/apt -maxdepth 2 -type f \( -name '*.list' -o -name '*.sources' \) \
           -exec sed -i -E \
-          's#https?://(([^/]+\.)?archive|security)\.ubuntu\.com/ubuntu/?#mirror+file:/etc/apt/blacksmith-ubuntu-mirrors.txt#g' {} +
+          -e 's#mirror\+file:/etc/apt/apt-mirrors\.txt#mirror+file:/etc/apt/blacksmith-ubuntu-mirrors.txt#g' \
+          -e 's#https?://(([^/]+\.)?archive|security)\.ubuntu\.com/ubuntu/?#mirror+file:/etc/apt/blacksmith-ubuntu-mirrors.txt#g' {} +
 
         # Move on to a fallback before an unreachable server exhausts the job. apt tries every
         # file on a stalled server first and waits this long for each one.
