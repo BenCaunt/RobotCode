@@ -23,6 +23,7 @@ export class RoboticsEvidenceError extends Schema.TaggedError<
   RoboticsEvidenceError,
   { readonly brand: unique symbol }
 >()("RoboticsEvidenceError", {
+  cause: Schema.optionalKey(Schema.Defect()),
   category: Schema.Literals([
     "invalid",
     "missing",
@@ -84,7 +85,7 @@ function readInput<S extends Schema.Constraint & { readonly DecodingServices: ne
   value: S["Type"],
 ) {
   return Schema.decodeUnknownEffect(schema, { onExcessProperty: "error" })(value).pipe(
-    Effect.mapError(() => new RoboticsEvidenceError({ category: "invalid" })),
+    Effect.mapError((cause) => new RoboticsEvidenceError({ category: "invalid", cause })),
   );
 }
 
@@ -176,7 +177,7 @@ const make = Effect.gen(function* () {
     hash: string,
   ) {
     const json = yield* encode(record).pipe(
-      Effect.mapError(() => new RoboticsEvidenceError({ category: "limit-exceeded" })),
+      Effect.mapError((cause) => new RoboticsEvidenceError({ category: "limit-exceeded", cause })),
     );
     yield* sql`
       INSERT INTO robotics_evidence_records
@@ -189,7 +190,7 @@ const make = Effect.gen(function* () {
 
   const save = Effect.fn("RoboticsEvidence.save")(function* <T extends Record>(record: T) {
     const json = yield* encode(record).pipe(
-      Effect.mapError(() => new RoboticsEvidenceError({ category: "limit-exceeded" })),
+      Effect.mapError((cause) => new RoboticsEvidenceError({ category: "limit-exceeded", cause })),
     );
     const rows = yield* sql`
       UPDATE robotics_evidence_records

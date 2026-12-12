@@ -1,4 +1,4 @@
-// @effect-diagnostics-next-line nodeBuiltinImport:off -- The swap helper must outlive this process, which a scoped ChildProcess cannot.
+// oxlint-disable-next-line effecttsgo/node-builtin-import -- The swap helper must outlive this process, which a scoped ChildProcess cannot.
 import * as NodeChildProcess from "node:child_process";
 
 import type { DesktopLocalBuildState } from "@t3tools/contracts";

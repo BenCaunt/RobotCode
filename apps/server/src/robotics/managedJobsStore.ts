@@ -1,4 +1,3 @@
-// @effect-diagnostics nodeBuiltinImport:off -- SQLite operations are synchronous inside each registry transaction.
 import * as NodeSqlite from "node:sqlite";
 import * as DateTime from "effect/DateTime";
 import * as Schema from "effect/Schema";

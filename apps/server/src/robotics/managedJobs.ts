@@ -1,4 +1,4 @@
-// @effect-diagnostics nodeBuiltinImport:off -- state and process identity are inspected synchronously before releasing the launch gate.
+// oxlint-disable effecttsgo/node-builtin-import -- state and process identity are inspected synchronously before releasing the launch gate.
 import * as NodeCrypto from "node:crypto";
 import * as NodeFS from "node:fs";
 import * as NodePath from "node:path";

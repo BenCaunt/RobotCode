@@ -1,4 +1,4 @@
-// @effect-diagnostics-next-line nodeBuiltinImport:off -- Hash recordings incrementally without buffering the complete file.
+// oxlint-disable-next-line effecttsgo/node-builtin-import -- Hash recordings incrementally without buffering the complete file.
 import * as NodeCrypto from "node:crypto";
 import {
   EvaluationManifest,

@@ -52,6 +52,15 @@ const decodeCreate = Schema.decodeUnknownEffect(RoboticsAnnotationCreateInput, {
 const decodeRecord = Schema.decodeUnknownEffect(RoboticsAnnotation);
 const decodeList = Schema.decodeUnknownEffect(RoboticsAnnotationList);
 
+function annotationError(category: RoboticsAnnotationRpcError["category"], cause: unknown) {
+  // Keep the original failure on the server while the RPC schema sends only its category.
+  return Object.defineProperty(new RoboticsAnnotationRpcError({ category }), "cause", {
+    value: cause,
+    configurable: true,
+    writable: true,
+  });
+}
+
 const toView = Effect.fn("RoboticsAnnotationService.toView")(function* (
   record: typeof EvidenceModel.EvidenceRecord.Type,
 ) {
@@ -68,7 +77,7 @@ const toView = Effect.fn("RoboticsAnnotationService.toView")(function* (
     comment: record.comment,
     status: record.status,
     createdAtMs: record.createdAtMs,
-  }).pipe(Effect.mapError(() => new RoboticsAnnotationRpcError({ category: "unavailable" })));
+  }).pipe(Effect.mapError((cause) => annotationError("unavailable", cause)));
 });
 
 const evidenceError = (
@@ -81,12 +90,12 @@ const evidenceError = (
         case "conflict":
         case "recording-changed":
         case "invalid":
-          return new RoboticsAnnotationRpcError({ category: error.category });
+          return annotationError(error.category, error);
         default:
-          return new RoboticsAnnotationRpcError({ category: "unavailable" });
+          return annotationError("unavailable", error);
       }
     case "RoboticsEvidenceStorageError":
-      return new RoboticsAnnotationRpcError({ category: "unavailable" });
+      return annotationError("unavailable", error);
   }
 };
 
@@ -110,7 +119,9 @@ const make = Effect.gen(function* () {
       relativePath: path.relative(workspaceRoot, filePath),
     }).pipe(
       Effect.provideContext(workspaceContext),
-      Effect.mapError(() => new RoboticsEvidence.RoboticsEvidenceError({ category: "missing" })),
+      Effect.mapError(
+        (cause) => new RoboticsEvidence.RoboticsEvidenceError({ category: "missing", cause }),
+      ),
     );
     if (!canonical || !isRerunRecordingPath(canonical)) {
       return yield* new RoboticsEvidence.RoboticsEvidenceError({ category: "missing" });
@@ -118,7 +129,9 @@ const make = Effect.gen(function* () {
     const latest = yield* openMediaFile(canonical).pipe(
       Effect.map((file) => (file === null ? null : mediaFileRevision(file.info))),
       Effect.scoped,
-      Effect.mapError(() => new RoboticsEvidence.RoboticsEvidenceError({ category: "missing" })),
+      Effect.mapError(
+        (cause) => new RoboticsEvidence.RoboticsEvidenceError({ category: "missing", cause }),
+      ),
     );
     if (latest !== version) {
       return yield* new RoboticsEvidence.RoboticsEvidenceError({ category: "recording-changed" });
@@ -130,7 +143,7 @@ const make = Effect.gen(function* () {
   )(function* (request, actorId) {
     const { projectId, threadId, idempotencyKey, recording, comment, ...cursor } =
       yield* decodeCreate(request).pipe(
-        Effect.mapError(() => new RoboticsAnnotationRpcError({ category: "invalid" })),
+        Effect.mapError((cause) => annotationError("invalid", cause)),
       );
     if (
       !path.isAbsolute(recording.path) ||
@@ -141,14 +154,14 @@ const make = Effect.gen(function* () {
     }
     const project = yield* projects
       .getById(projectId)
-      .pipe(Effect.mapError(() => new RoboticsAnnotationRpcError({ category: "unavailable" })));
+      .pipe(Effect.mapError((cause) => annotationError("unavailable", cause)));
     if (Option.isNone(project))
       return yield* new RoboticsAnnotationRpcError({ category: "missing" });
     const roots = [path.resolve(project.value.workspaceRoot)];
     if (threadId !== undefined) {
       const thread = yield* threads
         .getThreadShell(threadId)
-        .pipe(Effect.mapError(() => new RoboticsAnnotationRpcError({ category: "missing" })));
+        .pipe(Effect.mapError((cause) => annotationError("missing", cause)));
       if (thread === null || thread.projectId !== projectId)
         return yield* new RoboticsAnnotationRpcError({ category: "missing" });
       if (thread.worktreePath) roots.unshift(path.resolve(thread.worktreePath));
@@ -158,11 +171,11 @@ const make = Effect.gen(function* () {
     if (workspaceRoot === undefined)
       return yield* new RoboticsAnnotationRpcError({ category: "missing" });
     const key = yield* encodeRecordingKey([projectId, absolute, recording.recordingId]).pipe(
-      Effect.mapError(() => new RoboticsAnnotationRpcError({ category: "invalid" })),
+      Effect.mapError((cause) => annotationError("invalid", cause)),
     );
     const hash = yield* digester.digest(Digest.sha256, new TextEncoder().encode(key)).pipe(
       Effect.map(Hex.encode),
-      Effect.mapError(() => new RoboticsAnnotationRpcError({ category: "unavailable" })),
+      Effect.mapError((cause) => annotationError("unavailable", cause)),
     );
     const created = yield* evidence
       .addAnnotation(
@@ -201,7 +214,7 @@ const make = Effect.gen(function* () {
         .pipe(Effect.mapError(evidenceError));
       const items = yield* Effect.forEach(result.items, toView);
       return yield* decodeList({ items, nextCursor: result.nextCursor }).pipe(
-        Effect.mapError(() => new RoboticsAnnotationRpcError({ category: "unavailable" })),
+        Effect.mapError((cause) => annotationError("unavailable", cause)),
       );
     }),
   });

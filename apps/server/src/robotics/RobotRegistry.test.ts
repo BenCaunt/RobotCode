@@ -1,5 +1,4 @@
-// The loopback fixture records paths sent by the production HTTP client.
-// @effect-diagnostics nodeBuiltinImport:off
+// oxlint-disable-next-line effecttsgo/node-builtin-import -- The loopback fixture records paths sent by the production HTTP client.
 import * as NodeHttp from "node:http";
 import * as NodeCrypto from "@effect/platform-node/NodeCrypto";
 import * as NodeServices from "@effect/platform-node/NodeServices";
