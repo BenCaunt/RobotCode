@@ -55,6 +55,12 @@ export const copy = {
     "Собрать из исходного кода",
     "Неофициальный форк T3 Code. Разрабатывается независимо и не связан с T3 Tools, Inc.",
   ],
+  sv: [
+    "En arbetsyta för robotutveckling med kodagenter.",
+    "Kör projektprocesser, granska Rerun-inspelningar och dela dina observationer i chatten.",
+    "Bygg från källkoden",
+    "Inofficiell förgrening av T3 Code. Underhålls oberoende och har ingen koppling till T3 Tools, Inc.",
+  ],
   "zh-Hans": [
     "与编程智能体一起开发机器人的工作空间。",
     "运行项目进程，检查 Rerun 录制文件，并在对话中分享观察结果。",
