@@ -883,6 +883,7 @@ it.layer(NodeServices.layer)("AgentSessionScanner", (it) => {
       () =>
         Effect.gen(function* () {
           const path = yield* Path.Path;
+          const fileSystem = yield* FileSystem.FileSystem;
           const nowMs = Date.parse("2026-08-24T12:00:00.000Z");
           yield* TestClock.setTime(nowMs);
           const claudeHomePath = yield* makeTempDir("t3code-claude-home-");
@@ -937,7 +938,7 @@ it.layer(NodeServices.layer)("AgentSessionScanner", (it) => {
           const input = { claudeHomePath, codexHomePath };
           const { candidates } = yield* runScan(input);
           expect(candidates.map(({ path, threadCount }) => ({ path, threadCount }))).toEqual([
-            { path: repo, threadCount: 2 },
+            { path: yield* fileSystem.realPath(repo), threadCount: 2 },
           ]);
           const outcomes = yield* runRecentThreadOutcomes({ ...input, workspaceRoot: repo });
           expect(
