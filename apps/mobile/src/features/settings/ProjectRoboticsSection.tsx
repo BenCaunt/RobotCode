@@ -22,7 +22,6 @@ import { View } from "react-native";
 import { AppText as Text } from "../../components/ui/AppText";
 import { Button } from "../../components/ui/Button";
 import { connectionAtomRuntime } from "../../connection/runtime";
-import { m as resolveMessage } from "../../i18n/messages";
 import { uuidv4 } from "../../lib/uuid";
 import { useEnvironmentServerConfig } from "../../state/entities";
 import { useEnvironmentScope } from "../../state/session";
@@ -94,7 +93,7 @@ function RobotSessions({ environmentId, projectId }: Target) {
     setPending(true);
     setError(null);
     const reportError = (cause: unknown) =>
-      setError(errorDisplayMessage(cause, resolveMessage) ?? gt`Could not update robot session.`);
+      setError(errorDisplayMessage(cause, m) ?? gt`Could not update robot session.`);
     await Promise.resolve()
       .then(() =>
         (action === "connect" ? connect : cancel)({
@@ -207,7 +206,7 @@ function Processes({ environmentId, projectId }: Target) {
     setPending(true);
     setError(null);
     const reportError = (cause: unknown) =>
-      setError(errorDisplayMessage(cause, resolveMessage) ?? gt`Could not update managed process.`);
+      setError(errorDisplayMessage(cause, m) ?? gt`Could not update managed process.`);
     await Promise.resolve()
       .then(() =>
         action === "ensure"

@@ -361,9 +361,20 @@ const checkChanged = Effect.fn("checkChanged")(function* (input: {
   );
 
   const { ref, base } = yield* comparisonBase(root, input.ref);
+  // Reference repos are read-only and can have more paths than a formatter invocation can accept.
+  const checkPathsFilter = ["--", ":(exclude).repos/**"] as const;
   // --no-renames lists a rename as its old and new path, as CI does.
-  const changedFiles = gitPaths(root, "diff", ["--name-only", "--no-renames", base, "--"]);
-  const untrackedFiles = gitPaths(root, "ls-files", ["--others", "--exclude-standard"]);
+  const changedFiles = gitPaths(root, "diff", [
+    "--name-only",
+    "--no-renames",
+    base,
+    ...checkPathsFilter,
+  ]);
+  const untrackedFiles = gitPaths(root, "ls-files", [
+    "--others",
+    "--exclude-standard",
+    ...checkPathsFilter,
+  ]);
   const listChangedFiles = Effect.gen(function* () {
     return [...new Set([...(yield* changedFiles), ...(yield* untrackedFiles)])].sort();
   });
@@ -402,7 +413,7 @@ const checkChanged = Effect.fn("checkChanged")(function* (input: {
       "--no-ext-diff",
       "--no-textconv",
       base,
-      "--",
+      ...checkPathsFilter,
     ]);
     // Raw bytes of changed files too: .gitattributes normalizes line endings in
     // the diff, but the formatter reads the file as it is on disk.

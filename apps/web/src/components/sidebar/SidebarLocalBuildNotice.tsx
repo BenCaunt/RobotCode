@@ -1,9 +1,8 @@
 import { thrownErrorMessage } from "@t3tools/client-runtime/errors";
-import { T, useGT } from "gt-react";
+import { T, useGT, useMessages } from "gt-react";
 import { RefreshCwIcon } from "lucide-react";
 import { useState } from "react";
 
-import { m } from "../../i18n/messages";
 import { useLocalBuild } from "../../state/localBuild";
 import { Alert, AlertAction, AlertDescription, AlertTitle } from "../ui/alert";
 import { Button } from "../ui/button";
@@ -11,6 +10,7 @@ import { stackedThreadToast, toastManager } from "../ui/toast";
 
 export function SidebarLocalBuildNotice() {
   const gt = useGT();
+  const m = useMessages();
   const build = useLocalBuild();
   const [relaunching, setRelaunching] = useState(false);
   if (build === null) return null;

@@ -21,7 +21,6 @@ import { BotIcon, TerminalIcon } from "lucide-react";
 import { useState } from "react";
 
 import { connectionAtomRuntime } from "../../connection/runtime";
-import { m as resolveMessage } from "../../i18n/messages";
 import { randomUUID } from "../../lib/utils";
 import { useServerConfigs } from "../../state/entities";
 import { useEnvironmentScope } from "../../state/session";
@@ -139,7 +138,7 @@ function RobotSessions({
     setPending(true);
     setError(null);
     const reportError = (cause: unknown) =>
-      setError(errorDisplayMessage(cause, resolveMessage) ?? gt`Could not update robot session.`);
+      setError(errorDisplayMessage(cause, m) ?? gt`Could not update robot session.`);
     try {
       const response = await (action === "connect" ? connect : cancel)({
         environmentId,
@@ -271,7 +270,7 @@ function Processes({ environmentId, projectId }: Target) {
     setPending(true);
     setError(null);
     const reportError = (cause: unknown) =>
-      setError(errorDisplayMessage(cause, resolveMessage) ?? gt`Could not update managed process.`);
+      setError(errorDisplayMessage(cause, m) ?? gt`Could not update managed process.`);
     try {
       const response =
         action === "ensure"
