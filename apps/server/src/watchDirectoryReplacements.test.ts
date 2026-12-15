@@ -58,17 +58,17 @@ it.effect.each(["linked", "plain"] as const)(
       const path = yield* Path.Path;
       const firstIdentity = yield* fs.stat(yield* fs.makeTempDirectoryScoped());
       const secondIdentity = yield* fs.stat(yield* fs.makeTempDirectoryScoped());
-      silent.root = path.resolve("/silent-watch", "backoff", kind);
-      silent.links.clear();
-      silent.missing.clear();
-      const entry = path.join(silent.root, "entry");
-      const target = path.join(silent.root, "target");
-      if (kind === "linked") silent.links.set(entry, target);
+      const root = path.resolve("/silent-watch", "backoff", kind);
+      const entry = path.join(root, "entry");
+      const target = path.join(root, "target");
+      const links = kind === "linked" ? new Map([[entry, target]]) : undefined;
+      const { backend } = makeSilentWatchBackend(links === undefined ? undefined : { links });
       let identity = firstIdentity;
       const events = yield* Queue.unbounded<"probe" | "refresh">();
 
       yield* watchDirectoryPath(entry, Stream.succeed(undefined), Effect.succeed(false)).pipe(
         Stream.runForEach(() => Queue.offer(events, "refresh")),
+        Effect.provideService(DirectoryWatchBackend, backend),
         Effect.provideService(
           FileSystem.FileSystem,
           FileSystem.FileSystem.of({

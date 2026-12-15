@@ -938,7 +938,7 @@ export function HomeScreen(props: HomeScreenProps) {
     navigationScopes.length > 0 && !hasSearchQuery ? (
       <ProjectNavigationRows
         scopes={navigationScopes}
-        selected={v2ScopedProjectGroup}
+        selected={scopedProjectGroup}
         environments={props.environments}
         onProjectChange={props.onProjectChange}
       />
