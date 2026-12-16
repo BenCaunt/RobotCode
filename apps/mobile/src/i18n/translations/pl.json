@@ -15457,6 +15457,8 @@
     ["title"],
     "”."
   ],
+  "1d39176684bf17b3": "Nie udało się wstawić instrukcji umiejętności. Wybierz kompletny, czytelny lokalny plik umiejętności.",
+  "184a922d82984a2b": "Te instrukcje umiejętności sprawiłyby, że wiadomość byłaby zbyt długa do wysłania. Skróć wersję roboczą lub wybierz krótszą umiejętność.",
   "1aa156725690e7c8": [["organization"], " manages Robot Code updates."],
   "248d571dc3f699a3": [
     ["organization"],

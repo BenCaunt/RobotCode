@@ -14196,6 +14196,8 @@
     ["title"],
     "”."
   ],
+  "1d39176684bf17b3": "Det gick inte att infoga färdighetens instruktioner. Välj en fullständig, läsbar lokal färdighetsfil.",
+  "184a922d82984a2b": "Färdighetens instruktioner skulle göra meddelandet för långt att skicka. Korta ner utkastet eller välj en kortare färdighet.",
   "1aa156725690e7c8": [["organization"], " hanterar uppdateringar av Robot Code."],
   "248d571dc3f699a3": [
     ["organization"],

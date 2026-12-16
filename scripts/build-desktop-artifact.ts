@@ -3003,7 +3003,9 @@ export const createBuildConfig = Effect.fn("createBuildConfig")(function* (
         NSCalendarsWriteOnlyAccessUsageDescription:
           "Commands you run in Robot Code may need to add events to your calendars.",
         NSScreenCaptureUsageDescription:
-          "Robot Code captures the active window when you use the window capture shortcut.",
+          "Robot Code uses screen access for window snapshots and to start chat minimap audio sync. Sync stops video immediately.",
+        NSAudioCaptureUsageDescription:
+          "The chat minimap reacts to system audio, including calls and alerts. Audio stays on this Mac and is never saved.",
         NSCameraUsageDescription:
           "Robot Code lets commands run by terminals and coding agents use the camera.",
         NSMicrophoneUsageDescription:
