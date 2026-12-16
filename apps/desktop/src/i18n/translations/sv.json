@@ -188,21 +188,30 @@
   "6a74d310d83b5d77": "Robot Code använder Windows-backend för den här starten och försöker med WSL igen nästa gång appen startar.",
   "25ad4ea12d8122a8": "Faller tillbaka på Windows-backend så att Robot Code kan öppnas. Aktivera WSL-backend igen i Inställningar > Delning och åtkomst när WSL-distributionen är åtgärdad.",
   "cb412561950a3809": "En annan Robot Code-server, till exempel bakgrundstjänsten, använder den här datakatalogen, eller så är en äldre bakgrundstjänst konfigurerad för den. Stoppa den servern eller prova `t3 update`. Om den äldre startaren inte kan uppdatera kör du `t3 service uninstall` och installerar eventuellt om med `t3 service install` från ett aktuellt CLI. Använd `npx t3@latest` om `t3` saknas eller är inaktuellt, och skicka med `--base-dir` med tjänstens T3-hemkatalog till varje kommando. Öppna sedan Robot Code igen. Du kan också ange en separat T3CODE_HOME och parkoppla med servern som körs.",
-  "34d55a7df79c4ee9": [
-    "Robot Codes bakgrundstjänst använder den här T3-hemkatalogen (PID ",
+  "751acb6a07f27d97": [
+    "Another Robot Code server, such as the background service, is using this data directory, or an older background service is set up for it. Stop that server or try `t3 update`. If the older launcher cannot update, run `t3 service uninstall` and optionally reinstall with `t3 service install` from a current CLI. Use `npx t3@latest` if `t3` is missing or outdated, and pass `",
+    ["flag"],
+    "` to each command. Then reopen Robot Code. You can also set a separate T3CODE_HOME and pair with the running server."
+  ],
+  "edd728fe7860e6e6": [
+    "The Robot Code background service is using this T3 home (PID ",
     ["pid"],
     ", port ",
     ["port"],
     ", version ",
     ["version"],
-    "). Stoppa den med `t3 service uninstall`, med `--base-dir` satt till den här T3-hemkatalogen, och öppna Robot Code igen. Du kan också ange en separat T3CODE_HOME och parkoppla med servern som körs."
+    "). Stop it with `",
+    ["command"],
+    "` and reopen Robot Code. You can also set a separate T3CODE_HOME and pair with the running server."
   ],
-  "f7c97ff6aaa1bc7a": [
-    "Robot Codes bakgrundstjänst använder den här T3-hemkatalogen (PID ",
+  "6078fbdbd41a2ff5": [
+    "The Robot Code background service is using this T3 home (PID ",
     ["pid"],
     ", port ",
     ["port"],
-    "). Stoppa den med `t3 service uninstall`, med `--base-dir` satt till den här T3-hemkatalogen, och öppna Robot Code igen. Du kan också ange en separat T3CODE_HOME och parkoppla med servern som körs."
+    "). Stop it with `",
+    ["command"],
+    "` and reopen Robot Code. You can also set a separate T3CODE_HOME and pair with the running server."
   ],
   "60723dcd15c57e6d": [
     "En annan Robot Code-server (till exempel `t3 serve` eller en som startats över SSH) använder den här T3-hemkatalogen (PID ",

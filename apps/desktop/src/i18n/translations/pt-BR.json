@@ -187,21 +187,30 @@
   "6a74d310d83b5d77": "O Robot Code vai usar o backend do Windows nesta execução e tentar o WSL de novo na próxima vez que o app iniciar.",
   "25ad4ea12d8122a8": "Usando o backend do Windows para que o Robot Code possa abrir. Reative o backend do WSL em Configurações > Compartilhamento e acesso quando a distro do WSL for corrigida.",
   "cb412561950a3809": "Outro servidor do Robot Code, como o serviço em segundo plano, está usando este diretório de dados, ou um serviço em segundo plano mais antigo está configurado para ele. Pare esse servidor ou tente `t3 update`. Se o inicializador mais antigo não conseguir atualizar, execute `t3 service uninstall` e, se quiser, reinstale com `t3 service install` a partir de uma CLI atual. Use `npx t3@latest` se o `t3` estiver ausente ou desatualizado e passe `--base-dir` com o T3 home do serviço em cada comando. Depois, reabra o Robot Code. Você também pode definir um T3CODE_HOME separado e parear com o servidor em execução.",
-  "34d55a7df79c4ee9": [
-    "O serviço em segundo plano do Robot Code está usando este T3 home (PID ",
-    ["pid"],
-    ", porta ",
-    ["port"],
-    ", versão ",
-    ["version"],
-    "). Pare-o com `t3 service uninstall`, passando `--base-dir` com este T3 home, e reabra o Robot Code. Você também pode definir um T3CODE_HOME separado e parear com o servidor em execução."
+  "751acb6a07f27d97": [
+    "Another Robot Code server, such as the background service, is using this data directory, or an older background service is set up for it. Stop that server or try `t3 update`. If the older launcher cannot update, run `t3 service uninstall` and optionally reinstall with `t3 service install` from a current CLI. Use `npx t3@latest` if `t3` is missing or outdated, and pass `",
+    ["flag"],
+    "` to each command. Then reopen Robot Code. You can also set a separate T3CODE_HOME and pair with the running server."
   ],
-  "f7c97ff6aaa1bc7a": [
-    "O serviço em segundo plano do Robot Code está usando este T3 home (PID ",
+  "edd728fe7860e6e6": [
+    "The Robot Code background service is using this T3 home (PID ",
     ["pid"],
-    ", porta ",
+    ", port ",
     ["port"],
-    "). Pare-o com `t3 service uninstall`, passando `--base-dir` com este T3 home, e reabra o Robot Code. Você também pode definir um T3CODE_HOME separado e parear com o servidor em execução."
+    ", version ",
+    ["version"],
+    "). Stop it with `",
+    ["command"],
+    "` and reopen Robot Code. You can also set a separate T3CODE_HOME and pair with the running server."
+  ],
+  "6078fbdbd41a2ff5": [
+    "The Robot Code background service is using this T3 home (PID ",
+    ["pid"],
+    ", port ",
+    ["port"],
+    "). Stop it with `",
+    ["command"],
+    "` and reopen Robot Code. You can also set a separate T3CODE_HOME and pair with the running server."
   ],
   "60723dcd15c57e6d": [
     "Outro servidor do Robot Code (por exemplo, `t3 serve` ou um iniciado por SSH) está usando este T3 home (PID ",
