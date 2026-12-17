@@ -23,6 +23,11 @@
   "ece7c59acc26a52f": "Deltas werden aufgelöst",
   "72ff7998c0bc5796": "Dateien werden ausgecheckt",
   "f999afca00c8768e": "Stockt",
+  "1aa156725690e7c8": [["organization"], " verwaltet die Updates von Robot Code."],
+  "248d571dc3f699a3": [
+    ["organization"],
+    " verwaltet die Updates von Robot Code. Nur stabile Versionen können installiert werden."
+  ],
   "78f24f0bffc911e5": [["organization"], " beschränkt Threads auf „Beaufsichtigt“."],
   "3d01047596ba4f86": [
     ["organization"],
@@ -70,6 +75,7 @@
   "173fdc5b4643db9d": "Auf diesem Rechner nicht installiert.",
   "844111bf06abda7b": "Benötigt Zugriff auf den Schlüsselbund, um die Cookies zu lesen.",
   "5200d1e06ba2b6af": "Kein Verschlüsselungsschlüssel in deinem Schlüsselbund. Melde dich einmal in diesem Browser an und versuche es dann erneut.",
+  "5b9ad7442be646ea": "Gib Robot Code in Systemeinstellungen → Datenschutz & Sicherheit den Festplattenvollzugriff und versuche es dann erneut.",
   "0014fd338f658c7e": "Beende zuerst den Browser, damit seine Cookie-Datenbank gelesen werden kann.",
   "a9c9b92f663fa340": "Der Import aus diesem Browser ist auf dieser Plattform nicht möglich.",
   "d8429a8868b599d8": "Auf den System-Schlüsselbund konnte nicht zugegriffen werden. Stelle sicher, dass der Schlüsselbund deines Desktops läuft und entsperrt ist, und versuche es dann erneut.",
@@ -2713,7 +2719,16 @@
   "fa8574804caba656": ["Schläft bei ", ["step"]],
   "2f83677044ff3a39": ["Wartet auf ", ["pool"]],
   "9857884318f5d36c": ["Führt ", ["run"], " aus"],
-  "b587ba15d20394a8": [["count"], " Ausführungen laufen"],
+  "9be4e622660e62f6": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " Ausführung läuft"],
+        "other": [["count"], " Ausführungen laufen"]
+      }
+    ]
+  ],
   "6826ad7049c1da32": "Wartet",
   "3f4c4394275ba960": ["Wartet auf ", ["step"]],
   "96e261ec462ae465": "Abgeschlossen",
@@ -2737,15 +2752,27 @@
     ["host"],
     " zu verbinden."
   ],
+  "ddbc84accf09c801": [
+    "Dieser Client benötigt einen neueren Server. Aktualisiere Robot Code auf ",
+    ["host"],
+    ", um dich zu verbinden."
+  ],
   "061db4286660c980": "Dieses Gerät ist offline",
   "7ada273df5553bca": "Dieses Gerät lädt noch seine T3-Connect-Anmeldung",
   "bc1e9f13486ec3a5": [["host"], " wartet darauf, dass jemand dieses Gerät genehmigt"],
+  "80f77cb7391ae629": [["host"], " verwendet eine ältere Robot-Code-Version"],
   "1264a8595d7f54c0": "Die Uhr dieses Geräts geht falsch",
   "7f1fbbeca06af652": [["host"], " ist nicht mit deinem T3-Connect-Konto verknüpft"],
   "a74cb03733de05dd": "T3 Connect hat einen Fehler zurückgegeben",
   "9cb566bb725d2984": ["Der Tunnel von ", ["host"], " wird noch eingerichtet"],
   "57dea97fc7fb406f": ["T3 Connect ist für ", ["host"], " nicht aktiviert"],
   "ec84381209552a7a": ["Der Tunnel von ", ["host"], " ist offline"],
+  "dd8f2edad43ad244": [
+    "Der Tunnel funktioniert, aber Robot Code auf ",
+    ["host"],
+    " hat nicht geantwortet"
+  ],
+  "dee8242a7e378b1f": ["Robot Code auf ", ["host"], " hat eine unerwartete Antwort gesendet"],
   "1eaee247ae41504e": ["Die Tunneladresse von ", ["host"], " konnte nicht aufgelöst werden"],
   "e10f24b8aaffb6cc": ["Sichere Verbindung zum Tunnel von ", ["host"], " fehlgeschlagen"],
   "89afd6fd3f7e1da0": ["Der Tunnel von ", ["host"], " hat die Verbindung abgelehnt"],
@@ -2760,6 +2787,9 @@
     ["host"],
     " Einstellungen > Freigabe & Zugriff oder führe `t3 connect status` aus."
   ],
+  "28bf10276364e7bf": "Verbinde dieses Gerät mit dem Internet. Robot Code verbindet sich von selbst neu.",
+  "ec0b1684996f8cf2": "Warte einen Moment. Robot Code versucht es von selbst erneut.",
+  "b47390837ed33e57": "Wenn es weiter wartet, lade Robot Code auf diesem Gerät neu oder starte es neu.",
   "d8acbd125d2486c5": [
     "Öffne auf einem Gerät, das bereits mit ",
     ["host"],
@@ -2779,6 +2809,7 @@
     ["host"],
     " aus."
   ],
+  "4c1d8c5f69ca17ee": ["Aktualisiere Robot Code auf ", ["host"], "."],
   "1bac9f2b328d0f1a": [
     "Aktiviere automatisches Datum und Uhrzeit auf diesem Gerät und auf ",
     ["host"],
@@ -2790,13 +2821,18 @@
     ["host"],
     " Einstellungen > Freigabe & Zugriff und aktiviere T3 Connect."
   ],
+  "6d02590d5bf5f807": "Warte eine Minute. Robot Code versucht es von selbst erneut.",
+  "41ead0ede057c852": "Warte ein paar Minuten. Robot Code versucht es von selbst erneut.",
   "e3f82d69d5f4af68": "Wenn es weiter fehlschlägt, kopiere die Diagnosedaten und melde den Fehler.",
+  "a1d05ae2c00e06d0": ["Stelle sicher, dass ", ["host"], " wach ist und Robot Code darauf läuft."],
   "39eb7a38b5f05efa": [
     "Ein VPN oder Tailscale-Exit-Node auf ",
     ["host"],
     " kann den Tunnel blockieren (Port 7844). Deaktiviere ihn oder lass den Tunnel zu."
   ],
+  "e867fefdc5c1dfca": ["Öffne Robot Code auf ", ["host"], " oder starte es neu."],
   "9bf7e48e6694d2cf": ["Stelle sicher, dass ", ["host"], " wach und online ist."],
+  "0f387d8c781fd1e2": "Starte Robot Code auf diesem Gerät neu.",
   "a06bdd94d9a766d7": [
     "Wenn es weiter fehlschlägt, entferne ",
     ["host"],
@@ -2814,9 +2850,11 @@
     ["host"],
     "."
   ],
+  "4108842cca8afe6a": ["Stelle sicher, dass Robot Code auf ", ["host"], " läuft."],
   "908211dc25baaa25": "Versuche es erneut. Wenn es weiter fehlschlägt, kopiere die Diagnosedaten.",
   "d794ec1b0592d85a": "Dieses Gerät",
   "febd60fc49e52e52": ["Tunnel von ", ["host"]],
+  "ab002141af716a0a": ["Robot Code auf ", ["host"]],
   "19525502f7f9d83d": "Ursache",
   "142615b813f083e3": "HTTP-Status",
   "5097e97ca9105f0b": "Versuche",
@@ -2830,6 +2868,13 @@
   "1a0b465bc6ae14a6": [["host"], " hat auf keiner gespeicherten Route geantwortet."],
   "f5ab5f07f6647836": ["Verbindungsprofil ", ["connectionId"], " ist nicht verfügbar."],
   "1b71a62f4551088c": ["Zugangsdaten der Verbindung ", ["connectionId"], " sind nicht verfügbar."],
+  "cdad54610407986e": [
+    "Unter dieser Adresse läuft jetzt eine andere Robot Code-Installation (",
+    ["actual"],
+    ", nicht ",
+    ["expected"],
+    "). Entferne diese Verbindung und füge sie erneut hinzu."
+  ],
   "6a7eefcdebd51956": "Die Zugangsdaten der Umgebung sind ungültig.",
   "0a923bdf389555ac": "Die Zugangsdaten der Umgebung gewähren nicht den erforderlichen Zugriff.",
   "b554ce38015db36b": "Die Umgebung hat die Authentifizierungsanfrage abgelehnt.",
@@ -2851,6 +2896,7 @@
     ],
     ")."
   ],
+  "4771b203611ed675": ["Robot Code auf ", ["host"], " war zu beschäftigt, um zu antworten."],
   "8abbb805af80b2a5": "Die Kopplungsdaten sind ungültig.",
   "f0d1a3ad1f6a872f": [
     "Diese Adresse führt zu ",
@@ -2860,6 +2906,15 @@
   "9e0bfb0117e752dd": "Die URL der Umgebung ist ungültig.",
   "78b74c9039fcde9a": "Nur gespeicherte Bearer-Umgebungen können bearbeitet werden.",
   "3aebd53b885b54da": "Die gespeicherten Bearer-Zugangsdaten sind nicht verfügbar.",
+  "86d8bd8622189cd7": [
+    "Aktualisiere Robot Code auf ",
+    ["host"],
+    " manuell; es kann sich nicht selbst aktualisieren."
+  ],
+  "a579ef2327dc7855": [
+    ["host"],
+    " ist nicht mit einer kompatiblen Robot-Code-Version zurückgekommen."
+  ],
   "967e098b5f1cd486": "Verfügbar",
   "7ca97056e5a14fad": "Offline",
   "e5178e2feb17b236": "Verbinde...",
@@ -3017,6 +3072,7 @@
   "95690dfe04bff138": ["Im Relay ist ein interner Fehler aufgetreten (", ["reason"], ")."],
   "451052f59781a678": "Zeitüberschreitung des Relays vor Abschluss der Anfrage (HTTP 504). Versuche es in ein paar Minuten erneut. Wenn es weiter fehlschlägt, kopiere beim Melden die Trace-ID.",
   "cd1b7f7fe4209f60": ["Das Relay hat unerwartet HTTP ", ["status"], " zurückgegeben."],
+  "df88d5f148111465": "Eine Weile offline, daher wurde der T3-Connect-Tunnel entfernt. Starte Robot Code auf diesem Computer und aktualisiere es auf die neueste Version, um die Verbindung wiederherzustellen.",
   "2047a3b7ca77f365": "Der DPoP-Nachweisschlüssel des Relays konnte nicht geladen werden.",
   "9516251633488486": "Zeitüberschreitung beim Austausch des DPoP-Zugriffstokens des Relays.",
   "1860144bdea16f13": "Zeitüberschreitung beim Auflisten der Relay-Umgebungen.",
@@ -3411,6 +3467,8 @@
   "94e485621988ab44": ["Pfad: ", ["path"]],
   "ff56417bdb195448": ["Umgebung: ", ["environment"]],
   "d4c2ae84e841347e": ["Dadurch werden ", ["count"], " gruppierte Projekteinträge entfernt."],
+  "6b395775e978d95f": "Diese Threads und alle archivierten Threads werden aus Robot Code gelöscht. Anbietersitzungen bleiben erhalten.",
+  "6e48035c2acc3d79": "Alle archivierten Threads werden aus Robot Code gelöscht. Anbietersitzungen bleiben erhalten.",
   "bebcd316dae945d9": "Dadurch werden nur die Projekteinträge entfernt, nicht die Dateien auf der Festplatte.",
   "35dbd4fa0d95b57e": "Andere Einträge in diesem gruppierten Projekt sind nicht betroffen.",
   "0e54bead1984a4c7": "Diese Aktion kann nicht rückgängig gemacht werden.",
@@ -3671,6 +3729,7 @@
   "86fd5e56fce46f08": "Konfigurierter Hook",
   "983f531acc51c3c2": "Warum werde ich das gefragt?",
   "2f74dfe54d8347e3": "Vollzugriff überspringt Genehmigungen, aber eine Nachfrageregel in den Einstellungen des Agenten trifft auf diese Aktion zu, daher fragt er trotzdem. Entferne diese Regel oder schränke sie ein, um diese Nachfragen zu beenden.",
+  "3a3192b4f69b108a": "Vollzugriff überspringt Genehmigungen, aber der Agent hält trotzdem für einige eigene Sicherheitsprüfungen an, die keine Einstellung überspringen kann, etwa beim Löschen eines Pfads, den er nicht prüfen kann. Robot Code kann diese nicht abschalten. Prüfe also die Anfrage und genehmige sie, wenn sie deinen Erwartungen entspricht.",
   "1c7d050a23500052": [
     [
       "count",
@@ -3910,11 +3969,19 @@
   "9993eae2878cea04": "Kontext wird komprimiert",
   "652d49a870f94e28": ["Kontext komprimiert: ", ["before"], " → ", ["after"], " Tokens"],
   "16c02d4e869171fd": "Kontext komprimiert",
+  "5ef0f0c490befdec": ["Abgelehnt · ", ["label"]],
+  "dd7a0e610bf902ea": ["Gestoppt · ", ["label"]],
+  "9853fc48123a72bc": ["Fehlgeschlagen · ", ["label"]],
   "72161971be7a78f6": "Befehl läuft",
   "0ab0a23e9ef2d537": "Befehl fehlgeschlagen",
   "f1a5c9265c6696b0": "Befehl abgelehnt",
   "0e2fac3a29f00795": "Befehl gestoppt",
   "88a050751d858e0e": "Befehl ausgeführt",
+  "07376fb60aafbb40": ["Abgelehnt · ", ["path"]],
+  "fab434b13ad60559": ["Gestoppt · ", ["path"]],
+  "ab679a5ba95bf9b2": [["label"], " konnte nicht erstellt werden"],
+  "ff98175d9ea0ed3b": [["label"], " konnte nicht bearbeitet werden"],
+  "2c35be7a859941f0": [["label"], " wird erstellt"],
   "c86bded629290a45": [
     [
       "count",
@@ -3997,7 +4064,6 @@
     ]
   ],
   "55be5bf2ac6ed38e": [["first"], " und ", ["second"]],
-  "b3b574a4fc90cc14": [["items"], " und ", ["last"]],
   "645318050ff9cf71": "Gedanke",
   "fa44b4c161a9e427": ["Gedanke (×", ["count"], ")"],
   "db156f54150910d9": [
@@ -5752,7 +5818,15 @@
   "b6696b946a92478c": [["name"], " (Setup, beim Erledigen)"],
   "28876a1af0f91aaf": [["name"], " (Setup)"],
   "88cabe9d3d76aa3c": [["name"], " (beim Erledigen)"],
+  "bc5b735e33e137ad": [
+    "Dieser Prompt ist länger als ",
+    ["maxLength"],
+    " Zeichen, daher hat Robot Code ihn nicht geöffnet."
+  ],
+  "1cef64036372c24d": "Dieser Prompt enthielt nur unsichtbare Zeichen und ist daher möglicherweise schädlich. Robot Code hat ihn nicht geöffnet.",
+  "6ebc0052c1edcd4d": "Dieser Link verweist auf einen Pull Request, den Robot Code nicht lesen kann.",
   "7e2a2a42f64ae9aa": "Dieser Link enthält keinen Prompt.",
+  "1314cf9348f5b36e": "Dieser Link verweist auf ein Repository, das Robot Code nicht lesen kann.",
   "f6dd82054d2c8b75": [
     "Wenn du stoppst, sendet ",
     ["environment"],
@@ -6235,6 +6309,7 @@
   "6d29eb163aa86dc7": ["Läuft in ", ["duration"], " ab"],
   "33097b99f6ffff3b": "Die Datei ist auf diesem Computer nicht verfügbar.",
   "5e082ee6394012c0": "Datei kann nicht gezogen werden",
+  "2b72610cef09692c": "Versionskonflikt. Bringe Client und Server auf dieselbe Robot-Code-Version.",
   "5a9071da109c45cb": "Diese Design-Datei ist kein gültiges JSON.",
   "891e0ec4c7b45484": "VS-Code-Design",
   "a7bcc4ed3e4e3383": "Dieses VS-Code-Design hat keine Farbe „editor.background“, daher lässt sich keine Palette daraus erstellen.",
@@ -6309,6 +6384,13 @@
   "71ef516a6e88d519": "Der DPoP-Nachweisschlüssel konnte nicht geladen werden.",
   "3f9563182b529c14": "Der DPoP-Nachweis konnte nicht signiert werden.",
   "ff1dd4ea3170126c": "Die Verfügbarkeit des Relay-Clients konnte nicht geprüft werden.",
+  "eeba85d5cf87b718": [
+    "Robot Code kann den Relay-Client unter ",
+    ["platform"],
+    "-",
+    ["arch"],
+    " nicht automatisch installieren."
+  ],
   "d65253205c9f4a93": "Die Installation des Relay-Clients konnte nicht bestätigt werden.",
   "4a5bb477d80642f2": "Die Installation des Relay-Clients wurde abgebrochen.",
   "a5f4d16e788288fe": "Der Relay-Client konnte nicht installiert werden.",
@@ -6626,6 +6708,7 @@
   "a3bf0c85c10be78d": "Nebenchats können keine Nebenchats starten.",
   "809d0e3585ae77f9": "Subagenten-Threads können keine Nebenchats starten.",
   "2bf8fbd744403f7e": "Nebenchats sind noch nicht bereit. Versuche es gleich noch einmal.",
+  "6efa10a498781e43": "Aktualisiere den Robot-Code-Server dieser Umgebung, um Nebenchats zu nutzen.",
   "7ce4baaec52762dd": "Kehre zum Hauptfenster zurück, um einen Nebenchat zu starten.",
   "04c97ae61f290b83": "Nebenchats sind nach der ersten Nachricht verfügbar.",
   "48b6684ebd5e0190": "Verfügbar, sobald der Worktree des Threads eingerichtet ist.",
@@ -6692,6 +6775,7 @@
   "7ad1ff3a368cfe88": "Neuer Thread in...",
   "571ffaa4bc0b1432": "Neuer Thread ohne Projekt",
   "9a9813c9ac981d18": "Ein Issue einordnen",
+  "3e7e52a6fd5345b3": "Ein Agent untersucht ein Problem mit Robot Code und hilft beim Erstellen eines Issues",
   "f6386ab1adfc0f0a": "Im aktuellen Thread suchen",
   "0a11016604287688": "Auf der Seite im Browser suchen",
   "1e4799a24780496c": "Prompt-Link kopieren",
@@ -6708,6 +6792,9 @@
   "5e80a98bcdfca4b7": "WSL-Ordner öffnen",
   "62b66356b58cb841": "Pull Requests öffnen",
   "6e63446be265174c": "Issues öffnen",
+  "6bd3bb698ceb4425": "Robot Code in einer anderen App verwenden (MCP)",
+  "8bb7d82625a58927": "Robotik",
+  "36433db60206bc98": "Auswertungen",
   "c4a57796810f295b": "Workflows öffnen",
   "cb786d50180baabf": "Nutzung öffnen",
   "43bf8f748f083289": "Nächsten Arbeitsbereich fokussieren",
@@ -7022,6 +7109,7 @@
   "2c7dd1701c1e4878": "Der Anbieter hat Dateiinhalt ohne Diff aufgezeichnet.",
   "7af7238975f15a8f": "Code wird geladen...",
   "0b9f7b7a24d4faf3": ["Rechner, ", ["label"]],
+  "c41eab423006ca7b": "Robot-Code-Umgebung",
   "6f06b922ea9c03e7": "Rechner nicht in dieser App",
   "ad68fc61081a248e": "Cloud-VM",
   "4d1054ac404cc03d": "Linux/WSL",
@@ -7349,7 +7437,9 @@
   "809d74fd98dd8b0f": "Feature-Branch auschecken & fortfahren",
   "cfb1a85746fe42a4": "Stern wird vergeben…",
   "567b7f461cf778d0": "Danke für den Stern!",
+  "62cc2807001c756a": "Das hilft Robot Code wirklich beim Wachsen.",
   "3c5be802ccc64b05": "GitHub öffnen",
+  "32acfd3c02c0bb69": "Gefällt dir Robot Code?",
   "99020a2649fd8ba8": "Gib uns einen Stern auf GitHub und lass es uns wissen!",
   "0bd1b8f50cb4b363": "Stern auf GitHub",
   "a9c009ddc444e832": "Verwerfen",
@@ -7357,12 +7447,15 @@
   "ae659281075cedc6": "Kein Computer verbunden",
   "3ad17519c118edf8": "Schalte ihn wieder ein oder verbinde einen anderen Computer.",
   "1fa714c0c7855545": "Deine Agenten laufen auf deinem Computer.",
+  "234c2748cdbd5d08": "Deine Agenten laufen auf deinem Computer. Starte dort zuerst Robot Code.",
   "0e2f68b7c6915c72": "Umgebungen öffnen",
   "6b4bbecf3df324fa": "Anmeldung wiederholen",
   "83be7aade7ff6360": "Angemeldet",
   "ec21b232e0eacd4a": "Anmelden",
   "665d27df5960e6b2": "Warte auf deinen Computer…",
   "c65de112b48a66ed": "Kopplungslink hinzufügen",
+  "f4d30a902bbab70b": "Im Robot-Code-Checkout ausführen:",
+  "c8d3153ff8e72a06": "Robot Code aus dem Quellcode bauen",
   "ba27e7c4e7a7e907": "Tastenkürzel-Datei kann nicht geöffnet werden",
   "36c667ef3056f8c7": "Unbekannter Fehler beim Öffnen der Datei.",
   "72a2da9567734e5e": [
@@ -7678,6 +7771,7 @@
   "d71dae2d1974f886": ["Drücke ", ["shortcut"], " erneut zum Beenden"],
   "95edd468c7119d8f": "Ansicht konnte nicht wieder geöffnet werden",
   "158a785cabe10dda": "Arbeitsbereichspanel",
+  "be2af5efbacb6cff": "Browservorschauen sind nur in der Robot-Code-Desktop-App verfügbar.",
   "0391227db64b87f9": "Terminals sind nur aus einem Projekt-Thread verfügbar.",
   "102c7f0fb471514a": "Dateien sind nur verfügbar, wenn ein Projekt geöffnet ist.",
   "f50dec606ae09c8d": "Diffs sind nur für Server-Threads in Git-Repositorys verfügbar.",
@@ -7794,6 +7888,11 @@
   "a44c52a5872e5f6a": "Der Update-Befehl konnte nicht in die Zwischenablage kopiert werden.",
   "d301890d58e8e79d": "Die Zwischenablage-API ist beim Kopieren des Neustart-Befehls nicht verfügbar.",
   "2bf4d5fc40e2f0fa": "Der Neustart-Befehl konnte nicht in die Zwischenablage kopiert werden.",
+  "8f190ed00c9fd9dd": [
+    "Die Robot-Code-Desktop-Apps auf ",
+    ["servers"],
+    " aktualisieren? Sie werden auf diesen Rechnern geschlossen und neu gestartet."
+  ],
   "4b615738deb70c94": "Alle aktualisieren",
   "fcd997c4fbc229c5": "Update-Befehl kopiert",
   "8b21f11b7c0996f8": "Neustart-Befehl kopiert",
@@ -7812,6 +7911,11 @@
     "` und demselben Unterbefehl und denselben Optionen neu. Ein installierter t3-Befehl wird dadurch nicht aktualisiert."
   ],
   "bb3c0629dd10fa7b": "Update-Befehl konnte nicht kopiert werden",
+  "30a241e1c0f03c0d": [
+    "Die Robot-Code-Desktop-App aktualisieren, auf der ",
+    ["serverLabel"],
+    " läuft? Sie wird auf diesem Rechner geschlossen und neu gestartet."
+  ],
   "791034d8f578b489": "Update-Befehl kopieren",
   "e57d9acafee56822": "Neustart-Befehl kopieren",
   "bbcecf4812943489": "Aktualisieren",
@@ -8476,6 +8580,9 @@
   "d8b012879dd4aea8": ["Bildanhang, ", ["name"], ", ", ["size"]],
   "c8cd74c7315ff2e9": ["Nicht verfügbarer Kontext, ", ["label"]],
   "37f1cbba3275d771": "Diese Installation verwendet die richtige Architektur.",
+  "a3f3c6a1318e65c7": "Dieser Mac hat Apple Silicon, aber Robot Code läuft noch als Intel-Build unter Rosetta. Lade das verfügbare Update herunter, um zum nativen Apple-Silicon-Build zu wechseln.",
+  "3be619e39ba60599": "Dieser Mac hat Apple Silicon, aber Robot Code läuft noch als Intel-Build unter Rosetta. Starte neu, um den heruntergeladenen Apple-Silicon-Build zu installieren.",
+  "8b70ff8462c2ddee": "Dieser Mac hat Apple Silicon, aber Robot Code läuft noch als Intel-Build unter Rosetta. Das nächste App-Update ersetzt ihn durch den nativen Apple-Silicon-Build.",
   "58403ab5a809153d": [
     "Update ",
     ["version"],
@@ -8512,6 +8619,12 @@
   "da7dbb06eb0521bc": "Auf dem neuesten Stand",
   "1d45e88138b4a837": "Update bereit zum Herunterladen",
   "f44a122983fb1952": "Update bereit zum Installieren",
+  "65b627bb3441965a": [
+    "Update ",
+    ["version"],
+    " installieren und Robot Code neu starten?\n\nLaufende Aufgaben werden unterbrochen. Stelle sicher, dass du bereit bist, bevor du fortfährst."
+  ],
+  "c6bfaa76c87c5730": "Update installieren und Robot Code neu starten?\n\nLaufende Aufgaben werden unterbrochen. Stelle sicher, dass du bereit bist, bevor du fortfährst.",
   "592fa6b64e637926": "Automatische Updates sind in diesem Build nicht verfügbar.",
   "21f3082feec7a4a3": "Updates nicht verfügbar",
   "785d723afe13e35d": "Nach Updates suchen",
@@ -8642,6 +8755,18 @@
     "Dieser Host erreicht ",
     ["label"],
     ", einen anderen Rechner. Füge ihn stattdessen als eigene Umgebung hinzu."
+  ],
+  "aadddd859bcc0a56": [
+    ["label"],
+    " verwendet Robot Code ",
+    ["serverVersion"],
+    ", dieser Desktop aber ",
+    ["appVersion"],
+    ", und der Server konnte die Kopplung nicht annehmen. Starte den T3-Server auf ",
+    ["label"],
+    " neu, damit er ",
+    ["appVersion"],
+    " verwendet, und versuche es dann erneut."
   ],
   "c491de1edb2de01a": "Melde dich bei T3 Connect an, um diese Umgebung zu verbinden.",
   "1ffd2114f5398807": "Die T3-Connect-Sitzung ist nicht verfügbar.",
@@ -8837,6 +8962,7 @@
     ["error"],
     " Es erscheint in der Seitenleiste, sobald dieser Client aufgeholt hat."
   ],
+  "0a08b1fa4a151649": "Robot Code konnte das Projekt nicht hinzufügen.",
   "fb68ae7ea4686b5e": "Verbinde die ausgewählte Umgebung und versuche es erneut.",
   "12c17fc60b42a941": ["Verbinde ", ["environment"], " und versuche es erneut."],
   "03a98c96b3759e56": [["title"], " in der aktuellen Umgebung"],
@@ -8874,6 +9000,7 @@
     ["command"],
     " in einem Terminal auf diesem Rechner aus."
   ],
+  "3f540f1e101abce0": "Robot Code konnte keinen neuen Thread öffnen.",
   "6e01e12de3f3f856": "Dieser Rechner kann keine Threads ohne Projekt starten.",
   "2154e532c4f5d9e7": "Einordnung wird gestartet…",
   "73a5d7d37a9886ae": "Thread-Aktionen nicht verfügbar",
@@ -9103,6 +9230,7 @@
     " neu, um die Einstellungen zu ändern."
   ],
   "886648d451e3a22e": "Vorschau nur auf dem Desktop",
+  "687b2ba366f6cbee": "Öffne Robot Code in der Desktop-App, um die App-Vorschau zu nutzen.",
   "ea57f4b5a0a6b25f": [
     [
       "mode",
@@ -9273,6 +9401,16 @@
   ],
   "c54cc9c75db9dc58": "Genehmige nur eine Anmeldung, die du gerade selbst gestartet hast.",
   "e9f4b93c4ec30453": "Anmeldecode",
+  "a8c1fed4bef8bcca": [
+    "Hol dir einen über „Robot Code in einer anderen App verwenden (MCP)“, Einstellungen → Freigabe & Zugriff oder",
+    " ",
+    {
+      "t": "code",
+      "i": 1,
+      "c": "t3 auth pairing create"
+    },
+    " auf diesem Rechner."
+  ],
   "49e3cf16b3ac3e5f": "Zugriff",
   "9699d255b374e215": "Was es tun darf",
   "86f5769278f5fa4d": "Über das reine Lesen hinaus kann es Threads starten, Nachrichten senden und Threads stoppen, und keiner davon kann mit mehr als dem gewählten Modus laufen.",
@@ -9380,7 +9518,8 @@
   "d3287679a6193a80": "Läuft",
   "2188eee8f81b0f51": "Subagent öffnen",
   "b90e87f4b7125237": "Details",
-  "16dc67f5429d8bae": "Hintergrundarbeit",
+  "d95c0ec500affcbd": "Ausblenden",
+  "a3a757da09429992": "Hintergrundarbeit",
   "cd4d7b3556bc9fdf": "Das eingefügte Bild ist noch nicht vollständig kopiert. Füge es gleich noch einmal ein.",
   "3a630343c380cc91": "Terminal-Ausgabe kann nicht zu einer Antwort auf eine Frage hinzugefügt werden.",
   "f18898795b277134": "Beantworte oder verwirf zuerst die Frage und füge sie dann zum Chat hinzu.",
@@ -10112,9 +10251,6 @@
     " Tokens"
   ],
   "5e304d3afa0b58f1": "Durch Umlenken abgebrochen",
-  "4e3942af3dfcf2dc": "Minikarte mit Systemaudio synchronisieren",
-  "73b77a70fe8f8de2": "Die sichtbare Minikarte reagiert automatisch auf alle Töne dieses Geräts, einschließlich Anrufen und Hinweisen. Zum Start ist Bildschirmzugriff erforderlich. Die Videoaufnahme stoppt sofort. Audio bleibt auf diesem Gerät und wird nie gespeichert.",
-  "823d3d690f50920d": "Die Synchronisierung mit Systemaudio konnte nicht gestartet werden. Überprüfe die Zugriffsrechte für Bildschirm und Systemaudio.",
   "a060187e70ab99ff": "Neues Modell",
   "9c02cb24883723b8": "Neu",
   "6be60e9733a1cef6": "Aus Favoriten entfernen",
@@ -10345,10 +10481,13 @@
   "0a390286be34ef82": "Wird gespeichert",
   "aa48b4d278b7fae5": "Wird im Eingabefeld bearbeitet",
   "49414ffb9aed57ab": "Aus der Warteschlange entfernen",
+  "dd8f599c8289832c": "Von Robot Code gesendet",
   "ded43a280aed9f20": "Thread öffnen",
   "7635dd64bbbe10ec": "Automatisierung öffnen",
   "6f0e108a57a89d78": "Pull Requests nicht verfügbar",
+  "2391a8b0392842d7": "Aktualisiere den Robot-Code-Server dieser Umgebung, um Pull Requests zu durchsuchen.",
   "9d4dd7d1d3c2c1bf": "Issues nicht verfügbar",
+  "74a4f0913fefe1a1": "Aktualisiere den Robot-Code-Server dieser Umgebung, um Issues zu durchsuchen.",
   "d11234c744676a1e": [["label"], " anzeigen"],
   "993dcd04611f9571": "Sicher speichern",
   "c4e024a0269050de": ["Nebenchat „", ["title"], "“ löschen?"],
@@ -10518,7 +10657,6 @@
       }
     ]
   ],
-  "84abaaf04253aea5": "Die Arbeit wartet auf eine freie CPU oder auf die Festplatte, daher laufen Agents langsam.",
   "74e11fa4858279e7": "Arbeitsspeicher",
   "1c528b5b00db717f": [["available"], " verfügbar"],
   "2a38ecc77815d9a8": "Agents warten immer wieder, während das System Arbeitsspeicher freigibt.",
@@ -11108,6 +11246,7 @@
   "75cdbffdefbbae3a": "Ultrafast-Modus an",
   "79c3a186139f8c86": "Fast-Modus an",
   "a772b49a38a3db40": "Was ist schiefgelaufen?",
+  "a908e45dfd6e304b": "Der Agent liest hier die Logs und den Quellcode von Robot Code und fragt nach, bevor er eine Korrektur anwendet oder etwas veröffentlicht.",
   "b29e1856c4aab31f": "Dieser Rechner",
   "275a97b4af3c6482": "Befehl für ein Terminal kopieren",
   "e7588632064e0364": "Kopiert",
@@ -11354,6 +11493,8 @@
   "8adb8d5bf0dd8021": "Rechnerauslastung",
   "65ffeb57c792abf4": "Herkunft und Nebenchats",
   "be81ceabbb653b72": ["Bearbeitet ", ["label"]],
+  "0f8f5455c3cd666f": [["label"], " erstellt"],
+  "e33b2780c2056117": [["label"], " bearbeitet"],
   "42f51f3ddf0d05fa": ["Sucht im Web nach ", ["label"]],
   "d5e49858274cf431": ["Sucht nach ", ["label"]],
   "d68b45e475008816": [["text"], " Mehr im Thread."],
@@ -11462,6 +11603,7 @@
   "7622fc5f36567f48": "Eine Nebenfrage in einem neuen Nebenchat stellen",
   "fc03ea4f0b8998b7": "Wie /side",
   "cdba0f49a3696806": "Eine neue Sitzung starten; frühere Nachrichten bleiben sichtbar",
+  "da957b042123237f": "Sitzungsfortschritt und Agentenergebnisse zusammenfassen",
   "5b64e8bec77304dd": "Anbieterbefehl ausführen",
   "e9be2b28ba668425": [["scope"], "-Skill"],
   "574819fc38a37ad1": "Anbieter-Skill ausführen",
@@ -11663,6 +11805,7 @@
   "491887c4084c9d9a": "Server konnte nicht getrennt werden",
   "edf6969e56e3b571": "Trennen fehlgeschlagen.",
   "bc57fdef2cf44507": ["Server ", ["environment"]],
+  "54758cc74588262c": "Server",
   "d64269d2c1506700": "Threads dieses Servers ausblenden. Schalte ihn unter Umgebungen wieder ein.",
   "b06850d51cab5711": [["environment"], " wartet darauf, dieses Gerät zu genehmigen"],
   "a6528cf818473317": [["environment"], " verbindet sich neu"],
@@ -11711,6 +11854,7 @@
   "5f22769ea6e0ca23": "Mobile Clients",
   "e3fdf96d0915cc82": "Mobilgeräte, die Benachrichtigungen von deinen Umgebungen erhalten.",
   "fe4e834cd36123fe": "Keine mobilen Clients",
+  "fd336fc349cbaf6d": "Installiere Robot Code auf deinem Smartphone und melde dich bei T3 Connect an, um Push-Benachrichtigungen und Live-Aktivitäten zu erhalten.",
   "de111af2fe5653a6": "Mobile Clients konnten nicht geladen werden",
   "789f6d23627d33da": "T3-Connect-Einstellungen",
   "095fd3460c161958": "Es ist nicht mehr in deinem T3-Connect-Konto.",
@@ -11892,9 +12036,21 @@
   "cc1b93a186ef9ecd": "Programmdatei wird geprüft",
   "3d8d39f959fa89d0": "Installation wird aktiviert",
   "3b60fb128c3c1e17": "Relay-Client installieren?",
+  "304d3c9f65c99c86": "Robot Code bereitet diese Umgebung für den sicheren Zugriff über T3 Connect vor.",
+  "ba2ead02b48bd814": "Robot Code braucht den Relay-Client, um diese Umgebung über T3 Connect verfügbar zu machen.",
   "6ea64dac7a097177": [["step"], " von ", ["total"]],
   "8ad71d41ce8a808e": "Installationsfortschritt des Relay-Clients",
+  "fe56a254bebbbaec": "Lass Robot Code geöffnet, während der Relay-Client installiert wird.",
   "0932e0330e2f409d": "Verwalteter Relay-Client",
+  "0b618da728f09b3b": [
+    "Robot Code will download and install version",
+    " ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " locally."
+  ],
   "f042fc0f38af7e57": "Herunterladen und installieren",
   "07aba5247a9f1d38": [
     "Verknüpfe T3 Chat Pro für bis zu ",
@@ -11939,6 +12095,19 @@
   "be40f211fbbc30c2": "SSH-Verifizierungsabfrage fehlgeschlagen.",
   "525b4957642458df": "Diese SSH-Verifizierungsabfrage ist abgelaufen. Versuche erneut, dich zu verbinden.",
   "f76ea65218a25f9f": "SSH-Verifizierung erforderlich",
+  "7c1b8201e6e7a8cd": [
+    "Enter the password or verification code required by",
+    " ",
+    {
+      "t": "code",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    ". Robot Code passes your response to the local SSH process and keeps it in memory to reuse for this host. Robot Code does not write it to disk."
+  ],
   "1c26f62937f27d39": "SSH-Schlüssel können ein Passwort ersetzen, aber dein Server kann trotzdem einen Verifizierungscode verlangen.",
   "542ef10ed251b050": "Zeitüberschreitung beim Faltbefehl.",
   "f3e4e502366e1243": "Faltzustand konnte nicht geändert werden.",
@@ -12174,6 +12343,7 @@
   "b4a42c255cfd77b7": "Hinweistext",
   "e17631514b1249e7": "Senden",
   "abf353ad9fc0ef97": "Unbekannt",
+  "c4955b010c0c6a0a": "Getrennt",
   "0765135698602fa1": "Breitengrad",
   "36a71e4aa21e0b7a": "Längengrad",
   "90487122b9954f87": "Standortvorlage",
@@ -12343,11 +12513,20 @@
   "56d3f4a265db57b9": "Wird aktualisiert…",
   "17b6d4a362afabc4": "Dateien aktualisieren",
   "3e7ac644de5ef747": "Dateien durchsuchen",
+  "fa7de5b27d4622aa": "In neuem Tab öffnen",
   "c505637f45050dc1": "Vorschau öffnen",
   "9b06e8601b5b3727": "Erwähnung kopieren",
   "b0e67819483ba238": "Erwähnung konnte nicht kopiert werden",
   "95acc5776c80a51d": "Öffne einen Chat für dieses Projekt und versuche es erneut.",
   "da538f16f19de0d3": "Wird geladen…",
+  "9533a27c98bd38bb": "Referenz",
+  "985b45f036d923e6": "Aufzeichnung ansehen",
+  "27cfe63acdff2608": "Aufzeichnung schließen",
+  "d48d7b60fc42b329": "Diese Position ist in der Aufzeichnung nicht verfügbar.",
+  "2d8b26dc9e89d676": "Die Rerun-Aufzeichnung konnte nicht geladen werden.",
+  "117bd7be8017fb11": "Diese Aufzeichnung weicht vom veröffentlichten Nachweis ab.",
+  "53b87033c6ba4739": "Aufzeichnung wird geprüft…",
+  "4601cdf8ee6d82b9": "Aufzeichnung geprüft",
   "4a60f865b23293c1": ["Dateien von ", ["projectName"], " durchsuchen"],
   "2a318dcf1e4415f9": [["error"], " Klicke zum Wiederholen."],
   "2610f6db57c5e312": ["Dateien von ", ["projectName"]],
@@ -12533,6 +12712,10 @@
   "8b66f7a0e87bdd36": "Breite anpassen",
   "7a7a8dede71dc0db": "Im PDF suchen",
   "00599d4c3d46849e": "In Datei suchen",
+  "fa4a16f8edebf632": "Zum Chat hinzugefügt",
+  "d79bec055fd6c992": "Kommentar zur Aufzeichnung",
+  "fabc7c9420a5b1cc": "Die Position in der Aufzeichnung konnte nicht erfasst werden.",
+  "09a33527993bc059": "Der ausgewählte Teil der Aufzeichnung ist zu groß für den Chat.",
   "c1c52ebba3cc943a": "Nächste Seite mit Treffer",
   "b2c0f3e7631946a4": "Bild wird geladen…",
   "d97b3b273277772c": "Bild einpassen",
@@ -12879,6 +13062,7 @@
     " diese Adresse. Jede App braucht trotzdem deine Genehmigung."
   ],
   "0433d09e488ada99": ["Verbinde dich zuerst mit ", ["environment"], "."],
+  "70f6ee197071776c": ["Robot Code auf ", ["environment"], " aktualisieren"],
   "77270e69fabec88c": [
     "Dieses Gerät braucht die Berechtigung „Relay anzeigen“ auf ",
     ["environment"],
@@ -12924,6 +13108,14 @@
   "9ec433045537acfc": "Erneut prüfen",
   "88f60e3d23ebcdd8": "T3 Connect wird geprüft…",
   "5492129175e04f8d": "Dein T3-Connect-Konto hat keine Tunnel mehr.",
+  "0c4683849a56de76": [
+    "Restart Robot Code on ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "."
+  ],
   "82b53d699f86a160": "Welche App?",
   "9df5ffc1581d2291": "Etwas anderes…",
   "075d29f5f2849178": "Apps, die eine eigene Client-ID verlangen, können sich nicht verbinden.",
@@ -13011,6 +13203,7 @@
   "4c55f95d7bf70897": "Einstellungen konnten nicht gelesen werden",
   "a88b5d1676f9a308": "Verbindung wird noch hergestellt",
   "a57764994115b134": "Deine gespeicherten Einstellungen konnten nicht geladen werden.",
+  "138f64e8b4703180": "Robot Code konnte diesen Arbeitsbereich nicht bestätigen.",
   "cc423ba542c74378": "Neu laden",
   "148cf2b3cf1dc68a": "Die Zwischenablage-API ist beim Kopieren des Anmeldecodes nicht verfügbar.",
   "462408c0af7ee994": "Der Anmeldecode konnte nicht in die Zwischenablage kopiert werden.",
@@ -13168,6 +13361,7 @@
   ],
   "7f07dbeb56cf7789": ["Projekte konnten nicht erneut geprüft werden. ", ["error"]],
   "37594e7aadec2c39": "Smartphone",
+  "56c27e765ffcb468": "Build-Anleitung für Robot Code auf Mobilgeräten",
   "d555ef79e7e50037": "T3 Connect prüfen",
   "13cf23e550bff7c3": "T3 Connect ist aktiv, aber die App kann diesen Computer nicht erreichen.",
   "2a87380f9cfca8b4": "Angemeldet. Gib diesen Computer frei, damit die App ihn erreichen kann.",
@@ -13223,6 +13417,7 @@
   ],
   "e91952ce5869d80c": "jetzt",
   "216ab7514aea1d61": "Ohne Agenten starten",
+  "408d3df53e099761": "Nutzungsdaten und Widerspruchsmöglichkeiten",
   "3ea437f214bc0c1d": "Zurück",
   "f77d000c0710f066": "Aktivieren",
   "867aad9fa51d58df": "Alle einrichten",
@@ -13262,6 +13457,8 @@
     },
     "-Verlauf"
   ],
+  "af78d4108bf18092": "Robot Code auf dem Smartphone nutzen",
+  "006a99b30c707357": "Scannen, um die mobile Build-Anleitung zu öffnen.",
   "1b4364ef89b07f35": "T3 Connect konnte nicht geprüft werden.",
   "7b10d40dd15938e5": "Dein Smartphone kann diesen Computer erreichen. Melde dich in der App mit demselben Konto an.",
   "8330812e7b81f020": "T3 Connect ist für diesen Computer aktiv. Melde dich in der App mit demselben Konto an.",
@@ -13364,6 +13561,7 @@
   ],
   "ea8745cfdf25286d": "Cookies löschen",
   "2f7b5572591cd41e": "Cache leeren",
+  "f0d96425168b7f13": "Die Vorschau ist nur in der Robot-Code-Desktop-App verfügbar.",
   "4c3c081c81a78125": "Kopple diesen Client erneut mit Vorschauzugriff, um Browservorschauen zu steuern.",
   "62b5ae473fdf126c": [["url"], " aus dem Verlauf entfernen"],
   "88520f583bd9918c": "Details ausblenden",
@@ -13432,6 +13630,7 @@
   "b0a1af4e89b4e8f3": "Das ausgewählte Element konnte nicht erfasst werden",
   "41ac21fdaa637d6d": "Die Anmerkung wurde ohne Screenshot behalten.",
   "9549a160004549ab": "Die Seite wurde nicht geladen. Auswählen ist erst möglich, wenn die Seite gerendert ist",
+  "8b768b0144baf8b8": "Dieser Tab ist in der Robot-Code-Desktop-App geöffnet.",
   "f106196e1bc1a00a": "Vorschau kann nicht ausgelagert werden",
   "0e3e43dd1a4b9723": "Schwebende Browservorschau",
   "8e68e7854bab1b9f": "Ausgelagerte Vorschau schließen",
@@ -13462,14 +13661,34 @@
   "38227f5b6b4c543f": "Diesen Prompt öffnen",
   "167cf684e9d85641": "Er öffnet sich als Entwurf. Nichts läuft, bevor du auf Senden drückst.",
   "7c0f0bd5e505a698": "Diesen Thread öffnen",
+  "34cb062d3dd072f8": "Er öffnet sich in Robot Code, wenn du mit dem Rechner verbunden bist, auf dem er läuft.",
   "cbc73ea0c2e9b6cb": "Öffnet einen deiner Threads.",
   "368639f5fb5b6e49": ["Pull Request ", ["pullRequest"]],
   "b70691c3397cbb6f": ["Repository ", ["repository"]],
   "cd186c9e57ca07aa": ["Modell ", ["model"]],
+  "5e87a7e5d4d43d71": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [
+          "Robot Code hat ",
+          ["count"],
+          " verstecktes Zeichen entfernt. Lies den Prompt, bevor du ihn sendest."
+        ],
+        "other": [
+          "Robot Code hat ",
+          ["count"],
+          " versteckte Zeichen entfernt. Lies den Prompt, bevor du ihn sendest."
+        ]
+      }
+    ]
+  ],
   "0dbc4480080a386e": "In der App öffnen",
   "60abb7032bfcfda5": "In der Desktop-App öffnen",
   "74da45ffb53c3ab1": "Dieser Prompt enthielt versteckte Zeichen und ist möglicherweise bösartig",
   "2053d7c11214c657": "Hier fortfahren",
+  "8cfcbb191d95c43a": "Robot Code holen",
   "d2e48075c05360e5": "Meine Auswahl merken",
   "f3498c9e655a4498": [
     "Der Link verlangte ",
@@ -13484,6 +13703,7 @@
     " hier nicht anbietet, daher wird dessen Standardmodell verwendet."
   ],
   "4b20f4873b1cf837": "Keiner deiner Rechner kann gerade einen Thread ohne Projekt starten.",
+  "90cc1a9abb35f4e9": "Dieser Rechner kann nicht über einen Link klonen. Aktualisiere Robot Code darauf oder klone das Repository über die Befehlspalette.",
   "d15324f768b3e25e": "Das Klonen wurde gestartet, aber das Projekt ist nicht erschienen.",
   "59be9c259fa76f57": [["repository"], " wird geklont"],
   "1fe57bd1a1dcff23": "Öffne diesen Link erneut, wenn das Klonen abgeschlossen ist.",
@@ -13691,6 +13911,12 @@
     " ",
     "konnte nicht geladen werden"
   ],
+  "8ee720af9d54a762": "Vorschau nicht verfügbar",
+  "21143872c444ccc5": "Artefakte konnten nicht geladen werden",
+  "8a1f9bbe21d7c3c8": "Zurück",
+  "5eb8c8980296dbfb": "Weiter",
+  "c317fa79a76d4963": "Quelltext",
+  "552a619e54d5a384": "Keine Artefakte für diese Version",
   "92bb23bf0e906311": ["Dieser Branch ist nicht auf dem Stand von ", ["baseBranch"], "."],
   "03183bdbc98d63e5": [
     [
@@ -14050,6 +14276,7 @@
   "024ec064a9f0b185": "Leitfaden",
   "74e3163daa24f352": "Zeitleiste",
   "260d3f90ee2189e8": "Code",
+  "fbbc0fcfaa7c13a2": "Artefakte",
   "2b93a48530141456": "Checkout-Befehl konnte nicht kopiert werden",
   "3024842038c65a19": [
     [
@@ -14817,6 +15044,9 @@
   "d68811ce81b1937b": "Ausstehend",
   "bffbde386696893e": "Die Beschreibung konnte nicht gespeichert werden",
   "0ef3723cf80d8aa9": "Der Kommentar konnte nicht gespeichert werden",
+  "1efd8892c8bc247d": "Aufzeichnung öffnen",
+  "473478efd7d0357b": "Aufzeichnung kommentieren",
+  "d9e8ffe9b3a12b96": "Aufzeichnung schließen",
   "ee7d53813ea9aa39": "Kommentar auf dem Host öffnen",
   "bc8ccbc339c3b31e": [
     [
@@ -15086,6 +15316,7 @@
   "a29603c0eaad2794": "Pull Requests durchsuchen oder label:bug",
   "15ee8bc75c1646fe": "Wähle zuerst einen Pull Request",
   "73b5306b70c02abc": "Pull Requests werden geladen…",
+  "8768297cbb4bdd26": "Aktualisiere deine Robot-Code-Server, um Pull Requests zu durchsuchen.",
   "afacf4f25b6a2a2a": [["error"], " Die zuletzt geladenen Pull Requests werden angezeigt."],
   "0dbb6316a2cd3f42": "Pull Requests werden aktualisiert",
   "46980a32845968e2": "Weitere werden geladen",
@@ -15406,6 +15637,16 @@
   "f52752fa2ecef485": "Aktuell",
   "1def7da6605df6de": "Letzte Threads",
   "8e36744e6d4d7f62": "Loslassen zum Öffnen",
+  "3c2275aa319b9998": ["Live-Ansicht von ", ["robot"]],
+  "ca53520d91fe56b5": "Der Live-Stream konnte nicht geöffnet werden.",
+  "b50c3d2e7811ff78": "Warten auf den Live-Stream…",
+  "181d324d73d09ce3": [
+    "Die Bridge des Roboters muss laufen und Rerun ",
+    ["version"],
+    " unter einer Adresse bereitstellen, die dieses Gerät erreichen kann."
+  ],
+  "3223d7f6d17b1456": "Live-Ansicht schließen",
+  "da6816afcd536244": "Es sind keine Projekte mit Robotikzugriff verfügbar.",
   "8ea93270a64cab1d": "Projektinhalte durchsuchen…",
   "3a69e037cacc240b": ["Dateiinhalte in ", ["project"], " durchsuchen"],
   "add8167a1410648f": "Groß-/Kleinschreibung beachten",
@@ -15899,6 +16140,8 @@
   "cd5e05a529847cb4": "Systemeinstellungen konnten nicht geöffnet werden. Versuche „Erlauben“ erneut.",
   "47fc369e9a4a7dd4": "Festplattenvollzugriff",
   "a7d90441942c4c42": ["Cookies von ", ["browser"], " für diesen Import lesen."],
+  "52ef93d7391b8654": "Der Zugriff ist weiterhin erforderlich. Beende Robot Code und öffne es erneut, falls du ihn gerade erlaubt hast, und wiederhole dann den Import.",
+  "cf0e99c1f300b46b": "Falls der Zugriff nach dem Erlauben nicht übernommen wird, beende Robot Code, öffne es erneut und wiederhole dann den Import.",
   "e4955b221bd7c8ed": "Du hast das Profillimit erreicht. Wähle ein vorhandenes Profil für den Import.",
   "85ad4f28189b521f": "Von",
   "d61bde17529b8cf1": "Nach",
@@ -15974,6 +16217,22 @@
     " ist geöffnet, daher können seine Cookies noch nicht gelesen werden. Beende es und fahre dann fort."
   ],
   "33e46d95a6e43975": "Ich habe es beendet",
+  "ff511b1864bac255": [
+    "Let Robot Code read ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "’s cookies"
+  ],
+  "be7c1c8a3ad77200": [
+    "To import cookies from ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    ", Robot Code needs Full Disk Access. Turn it on in System Settings, then come back to finish the import. You can revoke it again once the import is done."
+  ],
   "defcbc970d66a405": [
     "Aus ",
     {
@@ -16029,6 +16288,7 @@
   "23c1cb8450787fa4": "Änderungen werden vorbereitet…",
   "e5303c69b96c06dc": "Änderungen prüfen",
   "c2ab637b0bf64772": "Verbindung mit deinem Desktop…",
+  "73f680ad631f13f7": "Starte Robot Code neu, um die Einrichtung des Tastenkürzels abzuschließen.",
   "85474a0da7454f91": "Verwende die Tastenkürzel-Einstellungsdatei deines Desktops. Ein eigenes --config oder NIRI_CONFIG kann ihren Ort ändern.",
   "b62fb1454a000d47": "Verwende die Tastenkürzel-Einstellungsdatei deines Desktops. Unter Omarchy verwende deine eigene Bindings-Datei, nicht die Standarddatei.",
   "1fea9b88e86bfcea": ["Sicherung: ", ["path"]],
@@ -16042,8 +16302,10 @@
   "256a718904049152": "Tastenkürzel",
   "8e69f303e7e62311": "Drücke dein Tastenkürzel. Esc bricht ab.",
   "8ab8ef3dc5c9ccbe": "Nur diese Änderungen werden gespeichert. Wir behalten eine Sicherung.",
+  "237ad4e08aa697c8": "Erlaube Robot Code, deine Desktop-Einstellungen zu lesen. Du prüfst alle Änderungen hier, bevor sie gespeichert werden.",
   "0f3ce8b38a3b806f": "Fehlerbehebung",
   "b472a7b2482b54bf": "Einstellungsdatei",
+  "3a78355848597cab": "Robot Code liest auch alle Dateien, die diese Datei einbindet.",
   "527020f2ae8b43af": [
     "Verknüpft mit ",
     {
@@ -16056,6 +16318,15 @@
   "e1fcc4b74faaae02": "Tastenkürzel entfernen…",
   "efa55bbb1d3aa45e": "Änderungen prüfen",
   "3e02b74615e20d82": "Manuelle Einrichtung",
+  "425cb6850f1fdbe8": [
+    "Turn capture off in Robot Code to stop it. Remove the shortcut from",
+    " ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " to free up the keys."
+  ],
   "4bf700ad94c0c486": "Ich habe das Tastenkürzel hinzugefügt",
   "cfbbe439fd61d6dd": "Zu verbindendes ChatGPT-Konto",
   "b0f535667fb1e651": "ChatGPT neu verbinden",
@@ -16064,6 +16335,7 @@
   "647aa17e2ff223b1": "Verbindung entfernen",
   "182883a609f139c2": "Mit ChatGPT fortfahren",
   "6b9b6ebc5d641bc1": "Dein ChatGPT-Abo ist verbunden",
+  "40aa1a3205fd9ef9": "Berechtigte Nutzung in Robot Code läuft über dein ChatGPT-Abo. Verwalte deine geteilte Nutzung und Guthabeneinstellungen in ChatGPT.",
   "9fab133b45263f32": [
     {
       "i": 1,
@@ -16078,6 +16350,12 @@
   "e2965944edd98775": "t3 konnte nicht installiert werden",
   "53d25c6a8148e181": "t3 konnte nicht entfernt werden",
   "c5e4d388ae5d901d": "t3 konnte nicht zu PATH hinzugefügt werden",
+  "3f3afb140fde4823": [
+    "Ein anderes t3 unter ",
+    ["path"],
+    " wird in einem neuen Terminal zuerst ausgeführt. Entferne es, um das von Robot Code zu verwenden."
+  ],
+  "52ace2389371f043": "Die CLI von Robot Code als `t3` in jedem Terminal ausführen.",
   "497204e7b2dfae2d": [
     "Installiert unter ",
     ["path"],
@@ -16190,7 +16468,10 @@
   "73e395d4cb08ad28": "Codex wird installiert.",
   "2d911c334e9f2a0d": "Codex wird geprüft.",
   "cbbe7293960a5d6f": ["Verwendet dein installiertes Codex · v", ["version"], "."],
+  "97a2ab80310d2dff": ["Verwaltet von Robot Code · v", ["version"], "."],
   "ce84e0c74d921247": "Verwendet dein installiertes Codex.",
+  "a48a3fac21d2b4c5": "Verwaltet von Robot Code.",
+  "b7f563d43bfaa385": "Robot Code lädt Codex für dich herunter und verwaltet es.",
   "66f98835467ce801": "Anmeldung wird abgeschlossen...",
   "222f13f4adfb81ed": ["Fahre bei OpenAI als ", ["email"], " fort."],
   "ba40572040ee5f0f": "Schließe die Anmeldung in deinem Browser ab.",
@@ -16211,6 +16492,7 @@
   "06356117a40f80ea": "Konto neu verbinden",
   "564d9e9e3de4ea8d": "Der Einrichtungsstatus von Codex konnte nicht gelesen werden. Verbinde dich neu und versuche es erneut.",
   "9a12ec418f919ea5": "Programmpfad",
+  "52fc6b0b0df01951": "Von Robot Code ausgewählt.",
   "5154ad8f04662671": "Codex-Programmpfad",
   "3dade534f028d632": "Laufzeitpfad konnte nicht gelesen werden",
   "9fe8ab688d5a67b8": "CODEX_HOME-Pfad",
@@ -16232,6 +16514,7 @@
     },
     "."
   ],
+  "627821b67df9d29c": "Wenn die Anmeldung nicht zu Robot Code zurückkehrt, füge die URL der letzten localhost-Seite ein.",
   "90f46dbf8782cfde": "Verbinden",
   "2c2103f711ffceb5": "Anmeldung im Browser versuchen",
   "f2400365e53495c3": "Andere Verbindungswege",
@@ -16375,6 +16658,7 @@
   "4b3ae2362abf9fda": "WSL-Backend",
   "40054beb65cb31c5": "(Standard)",
   "d239ed7c6e542da6": "Nur WSL",
+  "c7c3befb5dafbb16": "Nur das WSL-Backend ausführen. Robot Code startet neu, wenn sich dies ändert.",
   "ba3bf51fa2a6ae22": "Nur WSL ausführen",
   "6a8d63ab52d247dd": "Tailscale Serve verwenden, um dieses Backend über eine MagicDNS-HTTPS-URL freizugeben.",
   "98d6a6eacdf5ff2b": "Tailscale HTTPS aktivieren",
@@ -16401,6 +16685,8 @@
   "a353886ba6693ab7": "Autorisierte Clients",
   "320abbac2c297ca3": "Netzwerkzugriff aktivieren?",
   "e3f8e8aa11137a18": "Netzwerkzugriff deaktivieren?",
+  "c975b47322fd5c7e": "Lass deine anderen Geräte sich über das Netzwerk mit Robot Code verbinden. Kopple Geräte, um ihnen Zugriff zu geben. Robot Code wird neu gestartet.",
+  "e37fae57d15af46e": "Über dein lokales Netzwerk verbundene Geräte werden getrennt. Bestehende Tunnel wie T3 Connect oder Tailscale HTTPS funktionieren weiter. Robot Code wird neu gestartet.",
   "cbe80eca0e698d0a": "Neu starten und aktivieren",
   "2628614d596fcd69": "Neu starten und deaktivieren",
   "a2d5eb6f5a1d67ea": "WSL deaktivieren und zu Windows zurückwechseln?",
@@ -16409,7 +16695,12 @@
   "25514bc3306419ab": "WSL-Backend starten",
   "05274816cd0b8669": "Nur das WSL-Backend ausführen?",
   "c3e67c8230a47a12": "Windows-Backend wieder aktivieren?",
+  "5b1c01062ec704ee": "Robot Code startet mit dem Windows-Backend neu. Threads und Projekte, die in WSL geöffnet wurden, bleiben sicher in der Distribution und sind wieder verfügbar, wenn du WSL erneut aktivierst.",
+  "d7edba8cd21247f7": "Das WSL-Backend wird gestoppt. Threads und Projekte, die in WSL geöffnet wurden, bleiben sicher in der Distribution, sind in Robot Code aber nicht verfügbar, bis du WSL erneut aktivierst.",
+  "ed0826264cb518ca": "Robot Code startet das WSL-Backend mit der neuen Distribution neu. Sitzungen, die noch in der aktuellen Distribution laufen, werden unterbrochen.",
   "bf5ef5a44a36a059": "Das WSL-Backend neben dem Windows-Backend ausführen oder das Windows-Backend stoppen und nur WSL verwenden? Du kannst das später in den Einstellungen ändern.",
+  "33b18abd4499b5b5": "Robot Code startet neu und startet nur das WSL-Backend. Deine Projekte auf der Windows-Seite sind nicht zugänglich, bis du dies wieder ausschaltest.",
+  "1c19e2e9ad165582": "Robot Code startet neu und bringt das Windows-Backend neben WSL wieder hoch.",
   "033c5775e5fb5b00": "Nur WSL verwenden",
   "c920939b5c6dd8af": "Beide Backends ausführen",
   "81c78109f4ae0e38": "Zu Windows wechseln",
@@ -16439,8 +16730,10 @@
   "5efa21c55ba2ac54": "Diese Verbindung kann Zugriffslinks erstellen, aber keine autorisierten Clients anzeigen.",
   "40335d08877bc746": "Wird angewendet…",
   "84fc63fcbcce915e": "Tailscale HTTPS deaktivieren?",
+  "5e0f25be9cc656c0": "Robot Code startet das lokale Backend ohne Tailscale Serve neu.",
   "336b538d6e55ed78": "Wird neu gestartet…",
   "cd7ad8d91a063d09": "Tailscale HTTPS einrichten?",
+  "125cd0c28485305d": "Robot Code startet das lokale Backend mit aktiviertem Tailscale Serve neu und bittet Tailscale, HTTPS-Verkehr an dieses Backend weiterzuleiten.",
   "2a0148ea9068a814": "HTTPS-Port",
   "7f4f2ba57d3d1c76": "Gib einen Port von 1 bis 65535 ein.",
   "82af9c66caf2f40c": "HTTPS-Endpunkt",
@@ -16472,7 +16765,13 @@
   "60edca873aeab5aa": "Diese Datenbanken belegen noch Speicher, der durch die Verlaufsbereinigung frei wurde. Führe den Befehl auf jedem Rechner aus, um ihn zurückzugewinnen. Dabei wird der Hintergrunddienst neu gestartet. Beende zuerst die Desktop-App, falls sie die Umgebung hostet.",
   "63e94f9165c2d8be": [["amount"], " auf ", ["environment"]],
   "5e566004b35a229c": [["amount"], " auf ", ["environment"], " wird zurückgewonnen"],
+  "69b03cda4a8ed7c7": [
+    "Robot Code wird dort neu gestartet und ist in etwa ",
+    ["minutes"],
+    " Min. wieder da."
+  ],
   "891e6a0042a5823d": ["Speicher auf ", ["environment"], " konnte nicht zurückgewonnen werden"],
+  "7a7a3977d9ca4646": ["Startet Robot Code dort neu. Es ist etwa ", ["minutes"], " Min. offline."],
   "127d03b4d22e1c7e": ["Der letzte Versuch ist fehlgeschlagen: ", ["reason"]],
   "2b083cdcf213ce2f": "Zurückgewinnen",
   "32441d85d8403ba4": "Befehl kopieren",
@@ -16487,6 +16786,19 @@
       "v": "v"
     },
     " zurückgewinnen?"
+  ],
+  "5624888547357e99": [
+    "Robot Code on ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " stops, rebuilds its database, and starts again. It will be offline for about ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    " min. Running agents stop when it restarts."
   ],
   "c56b618d212bf018": "Neu starten und zurückgewinnen",
   "2f712bd044f73b7d": "Umgebungen werden geprüft…",
@@ -17090,6 +17402,9 @@
   "82af8a0e0d14fc69": "Benutzerdefinierte Such-URL",
   "31d7676b713825e4": "Setze %s an die Stelle der Suchbegriffe.",
   "a34a786b38317a5a": "Gib eine http- oder https-URL mit %s ein. Bis dahin wird DuckDuckGo verwendet.",
+  "60370652109bb663": "Ein Klick auf einen Pull-Request-Link öffnet ihn in Robot Code. Schalte das aus, um Pull-Request-Links wie andere Links bei deinem Git-Host zu öffnen.",
+  "8c31719480eb1af0": "Pull Requests in Robot Code öffnen auf Standard zurücksetzen",
+  "27e89072d73dbfdf": "Pull Requests in Robot Code öffnen",
   "62017ef7b25bf4cd": "Geräteeinstellungen nicht in allen Umgebungen gespeichert",
   "1fa14cc049b3d8bc": [["environments"], " konnte nicht aktualisiert werden."],
   "b54d5742ca89d371": "Aktualisieren",
@@ -17316,6 +17631,7 @@
   "0d1271defa812dae": "keybindings.json öffnen",
   "ba861fd9cbf4595e": "Verbinde eine Umgebung, um Tastenkürzel zu ändern.",
   "d2579ef5c9a5da83": "Diese Verbindung kann Tastenkürzel anzeigen, aber nicht ändern.",
+  "6abf14d90fe3bf8f": "Robot Code erkennt diese Bedingung noch nicht. Sie kann trotzdem gespeichert werden, greift aber möglicherweise nicht, sofern die Laufzeit sie nicht bereitstellt.",
   "be1f3ea0fa490562": "Wenn beide Bedingungen zutreffen können, gewinnt die zuletzt passende Zuweisung.",
   "bc73d7a0c9ccc021": "Korrigiere den Ausdruck oben, um visuell weiterzubearbeiten.",
   "7189314b73d9fe61": "Nicht zugewiesen",
@@ -17327,6 +17643,8 @@
   "67b629d0f2dcabdb": "Wenn ich darum bitte",
   "7649181bd2173f19": "Automatisch",
   "a0027242afc82925": "Agenten senden kein Feedback an das T3-Team.",
+  "a7cdfc9abc4aea88": "Wenn du darum bittest, zeigen Agenten dir einen kurzen Bericht über Robot Code und senden ihn mit deiner Zustimmung an das T3-Team.",
+  "0e1e4e082d703496": "Agenten melden auch selbstständig Probleme mit Robot Code, auf die sie stoßen, etwa ein fehlgeschlagenes T3-Tool.",
   "9d32746c0e493ffb": "Beta",
   "305873990baf4738": "Threads in der Seitenleiste in Projektordnern gruppieren. Angeheftete Threads bleiben oben, Zurückgestellte und Erledigte bleiben unter den Ordnern.",
   "36cb362e5532a52c": "Schlichte Seitenleiste ausschalten",
@@ -17368,6 +17686,24 @@
       "c": "Freigabe & Zugriff"
     },
     ". Beim Ausschalten werden alle Gastlinks beendet."
+  ],
+  "a9b2e7a9b01ca14a": [
+    "Lass den Gerätebereich Simulatoren und Emulatoren aus deinem eigenen",
+    " ",
+    {
+      "t": "a",
+      "i": 1,
+      "c": "Simlock"
+    },
+    "-",
+    "Pool leihen, hinzugefügt unter",
+    " ",
+    {
+      "t": "Link",
+      "i": 2,
+      "c": "Geräte"
+    },
+    ". Eine Alpha-Version, die sich ändern oder kaputtgehen kann. Robot Code installiert Simlock nie."
   ],
   "3836976622328d61": "Was Agenten von hier dort tun dürfen",
   "b20c269e7ad96f42": "Ein Agent bekommt dort nie mehr Zugriff als sein eigener Modus hier. Unterhalb von Vollzugriff kann er nur Threads ändern, die diese Verknüpfung gestartet hat, nicht die eigenen Threads, Projekte oder Einstellungen dieses Rechners.",
@@ -17454,6 +17790,7 @@
   "03860d65c4052ab5": "Es wird geprüft, welche Rechner bereits verknüpft sind…",
   "6ae265d3fb660da8": "Verknüpfte Umgebungen konnten nicht geladen werden",
   "0b6c86f601844b68": "Keine verknüpften Umgebungen",
+  "7a41632da5782cb8": "Verknüpfe einen anderen Rechner mit Robot Code, etwa einen VPS, damit Agenten hier dort Threads starten und steuern können.",
   "193ef0f7d070bed2": [["via"], " konnte keinen Kopplungscode von ", ["target"], " abrufen"],
   "bd3cdefd7c725f7f": "Gib stattdessen die Adresse und einen Kopplungscode von dort ein.",
   "0e731b3862330fb5": "Umgebung konnte nicht verknüpft werden",
@@ -17483,6 +17820,11 @@
     " endet ebenfalls, wenn es antwortet."
   ],
   "0c2beb684fd0c722": [["label"], " hat nicht geantwortet"],
+  "a755f72912635b9a": [
+    "Widerrufe „Robot Code · …“ unter „Freigabe & Zugriff“ auf ",
+    ["label"],
+    ", um die Sitzung auch dort zu beenden."
+  ],
   "135dc50eb50cd920": "Verknüpfung konnte nicht vergessen werden",
   "130e51beb6cf5aad": "Umgebung verknüpfen",
   "122c3e355699e69d": "Agenten hier können dort dann Threads starten, ihnen Nachrichten senden und auf sie warten. Sie erscheint unter „Autorisierte Clients“ in „Freigabe & Zugriff“ dieser Umgebung und kann dort widerrufen werden.",
@@ -17499,10 +17841,13 @@
   "0437f14dc850d81d": ["Lastpräferenz für ", ["environment"]],
   "a49a651079f9664d": "Neue Threads in gemeinsamen Projekten starten auf dem Rechner mit der meisten freien CPU und dem meisten freien Speicher, gewichtet nach der Präferenz jedes Rechners.",
   "eee9cceb562f819c": "Diese Einstellung konnte nicht geändert werden.",
+  "40bdff911abdcedc": "Agenten auf diesem Computer ausführen. Ausschalten, um Robot Code nur mit Remote-Umgebungen zu nutzen.",
   "6dae9abc78e31699": "Ausgeschaltet. Agenten laufen nur in Remote-Umgebungen.",
   "c876a52d35e9bda6": "Lokale Umgebung",
   "98f22d2462790e6b": "Lokale Umgebung ausschalten?",
   "b0923967c1b81c03": "Lokale Umgebung einschalten?",
+  "8335b6cf100dee0d": "Robot Code startet neu, ohne einen Server auf diesem Computer auszuführen. Hier laufende Agenten und Terminals werden beendet, und andere Geräte können sich nicht mehr mit diesem Computer verbinden. Deine Projekte, dein Verlauf und deine Remote-Umgebungen sind nicht betroffen.",
+  "494fc2cb9ecf307a": "Robot Code startet neu und führt wieder einen Server auf diesem Computer aus.",
   "ad4c0dc7cb149010": "Neu starten und ausschalten",
   "6cf55bab5d92fa90": "Neu starten und einschalten",
   "46d479d1b152442f": [["server"], " gespeichert"],
@@ -17584,6 +17929,7 @@
   "7dbd7e8943e8931f": "Mikrofon wird geöffnet…",
   "efa31f38b611e912": "Diese Aufnahme konnte nicht abgespielt werden. Versuch erneut aufzunehmen.",
   "9c44d877725e13a7": "Verbinde dich von deinem Smartphone oder Tablet mit deinem Server.",
+  "99540278b053e757": "Mobile Build-Anleitung",
   "8f3543ce0f2efc8f": "Benachrichtigungen erfordern einen unterstützten Browser über HTTPS oder die Desktop-App. Nur Ton ist weiterhin verfügbar.",
   "ef17f1556922239b": "Benachrichtigungen sind in diesem Browser nicht verfügbar. Nur Ton ist weiterhin verfügbar.",
   "9ee6f063bf6f5ed6": "Erlaube Benachrichtigungen in deinen Browser- oder Systemeinstellungen und wähle diese Option dann erneut. Nur Ton ist weiterhin verfügbar.",
@@ -17739,6 +18085,12 @@
     " weitere. Tippe weiter, um die Liste einzugrenzen."
   ],
   "f08b0edca3adb547": "Diese Verbindung kann keine Ordner durchsuchen. Gib einen absoluten Pfad ein.",
+  "502220068fe78511": ["Robotik · ", ["environment"]],
+  "2bcd37cf8c5129c5": "Robotikbereich ausblenden",
+  "f2e460e3f675f3a9": "Robotikbereich öffnen",
+  "ed47c80639708b78": "Die Robotersitzung konnte nicht aktualisiert werden.",
+  "9c4efb32c16c7a31": ["Registriere Roboter in ", ["file"], " auf dem Host der Umgebung."],
+  "d98a41c47d07d4fc": "Sitzung beenden",
   "0aed6e958d5fffcd": "Gruppierungsregel konnte nicht gespeichert werden",
   "15acc9e2fc4d0919": ["Gruppierungsregel für ", ["path"], " auf ", ["environment"]],
   "078a838cc1bfe7d2": ["Standard (", ["mode"], ")"],
@@ -17854,6 +18206,36 @@
   "dee7577532a78229": "Konto wechseln",
   "8be9d7f3874364ef": "Anmeldung wiederholen",
   "54696ff0d5fe1b8e": "Verbinden",
+  "f94d66ed3842cfe9": "Der verwaltete Prozess konnte nicht aktualisiert werden.",
+  "4d6bafe7847892ce": "Archivierte Läufe",
+  "567357ae33e3659a": "Aktuelle Läufe",
+  "1626f443fa02e6cf": ["Sicherstellen, dass ", ["name"], " läuft"],
+  "780bffac04dc2139": [
+    "Lege genehmigte Prozesse in ",
+    ["file"],
+    " auf dem Host der Umgebung fest."
+  ],
+  "ad17cd9060bc35ae": "Keine archivierten Läufe.",
+  "11fa54fea9d81885": ["Gestartet um ", ["time"]],
+  "73fd16a10f336c41": ["Unterhaltung ", ["id"]],
+  "46bc53140a0f7bb3": "Roboter",
+  "69aea4b5e6bd2562": "Roboter werden geladen…",
+  "af79b13d8392fced": "Die Roboterregistrierung ist nicht verfügbar.",
+  "9ee11f76b84e278a": "Für dieses Projekt sind keine Roboter konfiguriert.",
+  "7514c9c547e5e5cf": "Live-Ansicht",
+  "965c943eed7e2529": "Prozesse",
+  "0b8c80a684b7fb26": "Die Prozessdefinitionen sind nicht verfügbar.",
+  "da8e948098b71362": "Prozesse werden geladen…",
+  "fb9ff188e2b3c311": "Prozesse sind in dieser Umgebung nicht verfügbar.",
+  "98de91350a7e7274": "Dieses Projekt hat keine verwalteten Prozesse.",
+  "7f41545dc72a20ff": "Protokolle",
+  "bd90fd96c98e9c6f": "Neu starten",
+  "6780df75f1caf63b": "Neueste",
+  "34b440f7dd401997": "Ältere",
+  "a2bd57a93b0033d5": "Protokolle werden geladen…",
+  "755cd3578dd6fa7e": "Die Protokolle sind nicht verfügbar.",
+  "9aa26fe0aa4b2baa": "Ältere Protokollausgaben wurden verworfen.",
+  "9315f3f5d8e6c334": "Noch keine Protokollausgabe.",
   "71aecae4e088c882": [
     "Von ",
     ["provider"],
@@ -17936,6 +18318,10 @@
   "9cd256a649ccf009": "Nutzungszugriff",
   "8b47a54db7cec7b7": ["Nutzungszugriff für ", ["provider"]],
   "35ec87449559ba42": "Einrichtung",
+  "e4a8231595b1df3b": "Nachweise",
+  "e6cc01b243ec27c5": "Dieses Ergebnis fehlt oder sein Inhalt stimmt nicht mehr mit seiner ID überein.",
+  "2b340bdaa64be7bd": "Referenzlauf nicht verfügbar",
+  "38617e808aa79a15": "Einige Ergebnisse konnten nicht in diesen Verlauf aufgenommen werden.",
   "7785b9c923092c58": "Laufzeit",
   "245c4473a9c5c88f": "Modelle",
   "e141c49816ed7a1f": "Für dieses Projekt überschrieben",
@@ -18045,6 +18431,7 @@
   "49c842ce00271970": "Pfad zur Kiro-CLI-Binärdatei.",
   "8c50f508a32ef536": "Pfad zur Muse-Code-Binärdatei in dieser Umgebung. Melde dich auf diesem Host mit muse login an.",
   "55c5e772a15a272b": "Pfad zur OpenCode-Binärdatei.",
+  "6aca71dbb0264ead": "Leer lassen, damit Robot Code den Server bei Bedarf startet.",
   "85ed7d87f9d82e97": "Wird separat auf dem Host gespeichert.",
   "05100e67460b0231": "Pfad zur Binärdatei des Pi-Coding-Agenten.",
   "0cd1d572e8d4d0de": "Zusätzliche CLI-Argumente, die beim Sitzungsstart an pi --mode rpc übergeben werden.",
@@ -18400,6 +18787,7 @@
   "62af7bbbac72b205": "T3 Connect ist aktiv. Die Erreichbarkeit wurde noch nicht geprüft.",
   "fecead165d17a845": "T3 Connect ist nicht synchron. Diese Umgebung ist nur zum Veröffentlichen der Agentenaktivität verknüpft, daher können sich andere Geräte nicht verbinden. Schalte T3 Connect ein, um das zu reparieren.",
   "96c9afd98d0a44c0": "Diese Umgebung wurde aus T3 Connect entfernt. Führe `t3 connect link` auf dem Host aus, um sie erneut zu verknüpfen.",
+  "9117f8b3ed8af365": "Führe `t3 connect link` auf dem Host aus und starte Robot Code dort neu.",
   "6e2e0ba1e1976ebf": "Melde dich an, um Aktivität an mobile Benachrichtigungen und Live-Aktivitäten zu senden.",
   "ca17332d83eb1bd3": "Aktivität ohne T3 Connect an mobile Benachrichtigungen und Live-Aktivitäten senden.",
   "d7034d415686736e": "Agentenaktivität an mobile Clients veröffentlichen",
@@ -18527,6 +18915,7 @@
   "4f24fa4f183c947d": "Ungültiges Intervall",
   "20ff7cde5d7004c3": "Gib ein Intervall von mindestens einer Minute ein.",
   "5e234c337a1af33b": "„Einmal“ ist hier nicht verfügbar",
+  "0f172299b1565ae2": "Diese Umgebung verwendet eine ältere Version von Robot Code. Aktualisiere sie, um eine einmalige Aufgabe zu planen, oder wähle einen anderen Zeitplan.",
   "99799e968e7056d2": "Checkout-Pfad ist erforderlich",
   "cab08d42617e77cc": "Gib den Pfad des Checkouts ein, in dem die Aufgabe laufen soll.",
   "e9cb2528597b7ea5": "Geplante Aufgabe konnte nicht gespeichert werden",
@@ -18536,6 +18925,24 @@
   "38a217dd7e45602f": "Umgebung nicht verfügbar",
   "7fb7c49543b38696": "z. B. Nach Sentry-Issues suchen",
   "fcc3128b08de70fe": "Projekt auswählen",
+  "f8be9f2e7fa61f7a": "Experimentverlauf",
+  "8a66857c4c1ce642": "Alle Ergebnisse",
+  "0dec32339c3069ce": "Dieses Projekt ist nicht verfügbar oder kann nicht gelesen werden.",
+  "3f0c16a04255717e": "Auswertungsergebnisse",
+  "026d69beaee4eae5": "Ergebnis suchen",
+  "166c1f02f8df7e07": "Nach Name, Kategorie oder ID suchen",
+  "0a81d1d4f3627067": "Die Auswertungsergebnisse konnten nicht geladen werden.",
+  "9a516443c5a878fc": "Keine passenden Ergebnisse.",
+  "a893f07e0b504606": [
+    "Veröffentliche dein erstes Ergebnis im Projektordner mit ",
+    ["command"],
+    "."
+  ],
+  "dbf54ed6f27d0b41": "Physical",
+  "beeca109b959e204": "Simulation",
+  "063352c2f0c55494": "Herkunft",
+  "a41c418d590a3712": "Aufgezeichnet",
+  "8d43672c2b87a805": "Revision",
   "855b8ea5de8616f2": "Checkout-Pfad",
   "86d681e02962bb29": "Prompt",
   "e5e19dc51cb59522": "Was soll der Agent bei jeder Ausführung tun?",
@@ -18671,6 +19078,14 @@
   "64f4418aeb64d5dc": "Füge ein 1Password-Konto hinzu und wähle es dann als Quelle einer Anbietervariable.",
   "89f807b5e63060fe": "Kontosichtbarkeit umschalten",
   "c65abbd37077ac5b": ["Nicht unterstützter Anbieter (", ["kind"], ")"],
+  "278ff31dae95df24": [
+    "Update Robot Code on ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " to manage its secret providers."
+  ],
   "13d4f258e93f1dc1": "Verbinde eine Umgebung, um die Geheimnisanbieter zu verwalten, aus denen ihre Anbietervariablen lesen.",
   "88466f5a03be2419": "Umgebungsweite Einstellung. Wähle eine Umgebung, um sie zu ändern.",
   "086f5a6d6476d383": [
@@ -18997,6 +19412,9 @@
   ],
   "f21837892a7c1322": "Sieh deine Agenten, importiere Projekte und richte dein Smartphone ein.",
   "4caaafb5bd6e5556": "Rechtliches",
+  "a97059e6d553047d": "Informationen zu Nutzungsdaten und Widerspruchsmöglichkeiten.",
+  "3b027ee851c9cb10": ["Nutzungsdaten. ", ["telemetryOff"]],
+  "c361477a9587d62f": "Hinweise zu Abhängigkeiten, Assets und optionalen Tools, die Robot Code verwendet.",
   "e39a57514be028e9": "Review",
   "7c0512387c3a42ea": "Stable",
   "3476687eaa175b32": "Nightly",
@@ -19023,6 +19441,8 @@
   "126a28a1ad4b2d57": "Verbinde eine Umgebung, um ihr Modell für Textgenerierung zu wählen.",
   "5fe5a45199fa9c07": "Keine Anbieter für Textgenerierung verfügbar.",
   "99ceba64591c9257": "Diagnose anzeigen",
+  "f92db28e7cb91b52": "Robot Code ist ein inoffizieller Fork von T3 Code, wird unabhängig gepflegt und ist nicht mit T3 Tools, Inc. verbunden.",
+  "d7c4f4e4e5680b06": "Anleitung ansehen",
   "6d59e1e516e53d17": "Lizenzen anzeigen",
   "717fd012104018c8": "Archiviert",
   "d797fbfe831c7e34": "Alle Umgebungen öffnen",
@@ -19362,6 +19782,7 @@
   "7c4ba57761477cff": "Textaufnahme aus Apps konnte nicht erlaubt werden",
   "f39eb68f8fe1edc6": "Dieses Tastenkürzel konnte nicht geprüft werden.",
   "33de3826e1268c6a": "Drücke dein Tastenkürzel. Esc bricht ab.",
+  "0c6bb46aac31539b": ["Robot Code verwendet das bereits für „", ["command"], "“."],
   "eb34ce091b425e55": "Tastenkürzel wird geprüft…",
   "8babdbdd84de9c84": "Bereit zum Speichern.",
   "3f6cbae9912730a2": "Versuch ein Tastenkürzel wie Ctrl+Shift+2.",
@@ -19400,6 +19821,7 @@
   "2d192f49e02b8859": "Zugriff",
   "17c269657b2c23a1": "Tastenkürzel",
   "1815b62081d354ef": "Erweiterung installieren",
+  "61c365b62013fb92": "Mit der GNOME-Erweiterung von Robot Code kannst du andere Fenster aufnehmen und in deinen Entwurf übernehmen. Melde dich nach der Installation einmal ab.",
   "08a52827eb121ee5": "Erweiterung installiert",
   "82803d4b15897dd5": "Speichere deine Arbeit und melde dich dann ab und wieder an. Deine Einrichtung wartet hier auf dich.",
   "7fa9827113b721e0": "Erweiterung aktualisieren",
@@ -19407,11 +19829,13 @@
   "c0b46f14d6e28750": "GNOME-Erweiterungen erlauben",
   "18d968335ebca0e2": "Öffne GNOME-Erweiterungen, schalte Erweiterungen ein und prüfe dann erneut.",
   "9f3f07294dea7d56": "Erweiterung aktivieren",
+  "fa721ad595d6661f": "Aktiviere Robot Code SnapShots, um Fenster aufzunehmen.",
   "a89203266254bb69": "Aufnahme ist bereit",
   "f9e09253d998c3a3": "Wähle als Nächstes dein Tastenkürzel.",
   "76a265aaea458a65": "Automatische Aufnahme ist nicht verfügbar",
   "a34017c7bb90d72b": "Verwende „Snapshot aufnehmen“ in der Befehlspalette, um ein Fenster zu wählen.",
   "9368ba432b822921": "Erweiterung konnte nicht eingerichtet werden",
+  "b576610d10557919": "Prüfe Robot Code SnapShots in GNOME-Erweiterungen und versuch es dann erneut.",
   "b330a212b79494e3": "Versuchen wir es noch einmal",
   "b2ade4e31e35e148": "Snapshots konnten nicht geprüft werden. Versuch es erneut, um fortzufahren.",
   "40ad1b4baf743921": "Aufnahmezugriff prüfen",
@@ -19420,6 +19844,7 @@
   "0cc7fef8947a1735": "Installiere das Aufnahme-Hilfsprogramm neu und prüfe dann erneut.",
   "09b4a36d585552d2": "Aufnahme-Hilfsprogramm aktualisieren",
   "b360e6afc4560223": "Snapshots erlauben",
+  "0ac50ea79304f97a": "Mit dem Aufnahme-Hilfsprogramm von Robot Code kannst du andere Apps aufnehmen und zu deinem Entwurf zurückkehren. Es ist in Robot Code enthalten.",
   "1c17416799e52ded": "Jedes Mal ein Fenster wählen",
   "83c414f0c86928ae": "Dein Desktop unterstützt keine automatische Aufnahme. Du wählst stattdessen das aufzunehmende Fenster.",
   "f23678ed61f02362": "Dein Desktop fragt bei der ersten Aufnahme möglicherweise nach einer Berechtigung.",
@@ -19450,6 +19875,7 @@
   "065d4e8c98bf7fd1": "Hilfsprogramm neu installieren",
   "96f626130ea0ccc5": "Aufnahme erfordert Aufmerksamkeit. Geh zurück, um den Zugriff zu prüfen.",
   "435b1ca4e061c17d": "Dieser Schritt konnte nicht abgeschlossen werden. Versuch es erneut oder sieh unter „Erweitert“ nach Hilfe.",
+  "fd0f04f3c634d3a1": "In Robot Code enthalten. Kein Download nötig.",
   "e67452f247cc5272": "Erweiterung deaktivieren",
   "199401965e68b97b": "Aufnahme-Hilfsprogramm entfernen",
   "1da20f6040c60f86": [
@@ -20285,6 +20711,7 @@
   "2d5c2ae988aab0e2": "Diese Design-Datei ist ungültig.",
   "e0dba26c06830eb7": "Dateien auswählen",
   "7a0519cb192a9918": "Wird gelesen…",
+  "9765bd34cca656de": "Robot-Code- oder VS-Code-.json-Dateien hier ablegen",
   "d9b33fc9ec6e71e5": "Design hinzufügen",
   "bd980445dcea2bc1": "oder eine Datei importieren",
   "00980f2deaad3a4c": "Design-JSON",
@@ -20534,6 +20961,7 @@
   ],
   "203b0c7de6b8a59b": ["Zu ", ["label"], " wechseln?"],
   "b12bea69716ccd10": "Updates dieser App sind hier deaktiviert, daher musst du sie selbst neu installieren, um zu wechseln.",
+  "a8ed885192962731": "Falls sich Robot Code nach dem Neustart nicht wieder öffnet, öffne es erneut.",
   "af1ffbe630449b72": ["Zu ", ["label"], " wechseln"],
   "3f2a49a89d19f97d": [
     "Zu ",
@@ -20659,6 +21087,10 @@
   "f08f50f15e5fb4d4": "Schlüssel verwalten",
   "a00f790f49e96b07": "Nicht heruntergeladen",
   "5d91deb6e6c5cb88": "Bereit",
+  "e5937b9445e6360f": "Bereitschaft ungeprüft",
+  "983b2b056cdc3088": "Beeinträchtigt",
+  "e2409a74e480d0c1": "Blockiert",
+  "ef6ecb8ad28bb18a": "Einrichtungsanweisungen werden geladen",
   "d659486fcc3a2f0b": [
     "Dein erstes Diktat nutzt ",
     ["label"],
@@ -20724,6 +21156,21 @@
   "111dbc8f88feacff": "Keine passenden Sprachen.",
   "003aa9115365f752": "Sortieren nach",
   "736406a96ddadcd8": "Nur heruntergeladene",
+  "3a906268c06d3408": [
+    "We do not recommend managing multiple ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " accounts in Robot Code.",
+    " ",
+    {
+      "t": "a",
+      "i": 2,
+      "c": "More info"
+    }
+  ],
+  "ba900a6268eb3df1": "Systembenachrichtigungen, wenn ein Thread fertig ist, fehlschlägt oder auf Eingabe oder Genehmigung wartet. Gilt für dieses Gerät, solange Robot Code geöffnet ist.",
   "0b5ab0399461fdbd": "Vorhandenes verwenden",
   "790951b4fc82052f": "Modell testen",
   "a3eda37e8d337ebb": "Sprich einen Satz. Die Bereinigung wird übersprungen, damit du genau siehst, was das Modell gehört hat.",
@@ -20802,6 +21249,7 @@
   "d0e96f3fe761fab8": "Eigener API-Endpunkt",
   "8666717172688da8": "Anbieterstatus wird geprüft",
   "e855a298a345f695": "Warte darauf, dass der Server Installations- und Authentifizierungsdetails meldet.",
+  "8090a76a67a93c5a": "Dieser Anbieter ist installiert, aber in Robot Code für neue Sitzungen deaktiviert.",
   "0e32cc7d63961210": "Nicht gefunden",
   "f07b905ec4f8c3cb": "CLI nicht im PATH gefunden.",
   "08edaeb8f59af541": ["Nicht authentifiziert · ", ["method"]],
@@ -20854,6 +21302,8 @@
   "12036a935185b94f": "Verbinde eine Umgebung, um diese Einstellung zu speichern.",
   "a13bf104e9658b64": "Verbinde die ausgewählten Checkouts oder aktualisiere ihre Umgebungen, um diese Überschreibung zurückzusetzen.",
   "ccbf9b85953438d9": "Verbinde die Umgebungen, um diese Überschreibungen zurückzusetzen.",
+  "b677b31b4cb5bd30": "Diese Einstellung gibt es in der Robot Code-Version dieser Umgebung nicht mehr.",
+  "9b43a21d8d4d5a48": "Diese Umgebung unterstützt diese Einstellung nicht. Aktualisiere Robot Code dort.",
   "bb07d11abf370eed": "Details zur Hintergrundrichtlinie",
   "0a8e9faa011e7f80": [["title"], " auf Standard zurücksetzen"],
   "c0b6755ebd063022": "Überschreibung auf Standard zurücksetzen",
@@ -21014,6 +21464,7 @@
   "9fd00997254ee3c0": "telefon tablet iPhone iPad iOS Android App Store Google Play QR",
   "85f5f7c3376675f8": "Willkommensseite",
   "52cc0414cbdbfbcf": "onboarding einrichtung erster start erste schritte agenten import projekte",
+  "bfdd039e63e52460": "Nutzungsdaten",
   "0c46d104588a93ed": "telemetrie analyse nutzungsdaten tracking rechtliches deaktivieren",
   "4a235d1b7925d25e": "OTel OTLP telemetrie export endpunkte logs traces metriken Grafana",
   "ed563ada609c0b4a": "logs traces prozesse ressourcenverlauf fehler spans cpu speicher",
@@ -21169,6 +21620,7 @@
   "5d79960ab601b701": "Tastenkürzel wählen",
   "2fbd421139ce3c29": "Zurück",
   "c4828c33d09ed09c": "Vorwärts",
+  "008918250ea11910": "Robot-Code-Startseite",
   "aba2fe3ecdb4e1ed": [
     [
       "count",
@@ -21186,6 +21638,7 @@
   "559c03ba240f117f": "Der Server dieses Computers ist noch nicht verbunden",
   "4f9941ad8ed5c541": "Versuch es erneut, wenn er verbunden ist.",
   "9a31dcf7a4717ebd": ["„", ["name"], "“ konnte nicht hinzugefügt werden"],
+  "8b305a9a343022dc": "Robot Code konnte den Pfad des Ordners nicht lesen.",
   "975137f883225ea8": "Nur Ordner können als Projekte hinzugefügt werden",
   "b1334089f58d4000": "Lege Dateien auf einem Thread ab, um sie anzuhängen.",
   "ba96aa0a018ba351": "Ordner ablegen, um Projekte hinzuzufügen",
@@ -21193,17 +21646,25 @@
   "c153f5c952ec25fd": [["count"], " Rechner brauchen Aufmerksamkeit"],
   "dbf65348c52b51c2": [["count"], " Rechner haben wenig Arbeitsspeicher"],
   "a7bebb258ce00a08": [["count"], " Rechnern geht der Speicherplatz aus"],
+  "5941295d99a5750d": ["Wartezeiten bei Datenträgerzugriffen auf ", ["count"], " Rechnern"],
   "363c45212a7c270b": [["count"], " Rechner sind überlastet"],
   "a5f1381358ff85c4": "Wenig Arbeitsspeicher",
   "17cd422cc04c96ad": [["name"], " hat wenig Arbeitsspeicher"],
   "73c1c19ec2b2398d": "Speicherplatz fast voll",
   "ac73cf5a2fe2e009": [["name"], ": Speicherplatz fast voll"],
+  "761dcc4ab9495a43": "Wartezeiten bei Datenträgerzugriffen",
+  "7a223883fd320bba": ["Wartezeiten bei Datenträgerzugriffen auf ", ["name"]],
   "d931ea4a823c5243": "Rechner überlastet",
   "20de429f218cecde": [["name"], " ist überlastet"],
   "cc68f10e6c5a1150": "Agents warten immer wieder, während das System Arbeitsspeicher freigibt, und reagieren eventuell nicht mehr. Den größten Agent zu stoppen hilft den übrigen.",
   "86bfd4007360f1b2": "Agents schlagen fehl, sobald die Festplatte voll ist. Entferne Worktrees, die du nicht mehr brauchst.",
-  "79c1175191d93fb9": "Die Arbeit wartet die meiste Zeit auf eine freie CPU, daher laufen Agents und Builds langsam.",
-  "a6932d527b6e3772": "Die Arbeit wartet die meiste Zeit auf Lese- und Schreibzugriffe der Festplatte, daher laufen Agents langsam.",
+  "cf602f16d38ff926": [
+    "Noch ",
+    ["free"],
+    " frei, wo Robot Code seine Daten und Worktrees speichert. Agents schlagen fehl, sobald der Speicher voll ist. Entferne Worktrees, die du nicht mehr brauchst."
+  ],
+  "a2ef71d438eccb33": "Einige Aufgaben warten auf eine freie CPU.",
+  "17fa2f20e4ca5c3f": "Einige Aufgaben warten auf Lese- oder Schreibvorgänge.",
   "3bcac46e6636e88c": [
     [
       "count",
@@ -21218,6 +21679,11 @@
   "4845d80ee1fe19a3": "Bis es behoben ist",
   "8ecce321b138f497": "Für 1 Stunde",
   "ade891d044b9530c": "Bis morgen",
+  "1fe47cf2b7eaac10": "Neustart fehlgeschlagen",
+  "cb10fd59e6b84f85": ["Erstellt um ", ["time"], ". Neu starten, um ihn zu verwenden."],
+  "7c01def1b81014ce": "Wird neu gestartet…",
+  "cc18f20c8fdbbe81": "Neu starten",
+  "eeb40c932825c4ca": "Neuer Build bereit",
   "7737f15cc36390b8": ", braucht dich",
   "47b0ec14afc8d78e": ", fehlgeschlagen",
   "d65c42826207b5ea": ", fertig",
@@ -21263,6 +21729,14 @@
   "5b43574dce682f85": "Fehler aufgetreten",
   "f923e3ed6cf7fd31": "Thread zurückstellen",
   "9440a93941cd8f94": "Wird eingerichtet",
+  "6080895dc1e822de": "Einrichtung abgeschlossen",
+  "38934f9eb0c2e491": "Bereitschaft wird geprüft",
+  "75337541a35fab57": "Bereitschaft wird überwacht",
+  "29dee37f2f93f5d4": "Abgebrochen",
+  "c92fba200f7723d6": "Die Einrichtungsanweisungen sind nicht verfügbar.",
+  "3cf16f568717d277": "Die Einrichtung ist fehlgeschlagen.",
+  "e1fb2dcf0d7b25d6": "Die Bereitschaftsprüfung ist fehlgeschlagen.",
+  "2c4453b6aee131f2": "Die Sitzung wurde abgebrochen.",
   "9d97a7f9e1151ede": "Ziel",
   "a64bf8a49e0b84ca": "Arbeitet",
   "9842880493c5d4b3": "Wartet",
@@ -21500,6 +21974,7 @@
   "3d9a2f6b9c114039": "Anbieter",
   "f4baf8deafbb227d": "Übersprungen",
   "f938bb483eb3d189": "startet zuletzt neu",
+  "2fe917491ca0ae60": "Robot Code auf diesem Rechner aktualisieren",
   "4a537961b4c9ed6d": "nicht verbunden",
   "b65827a0bb2842d9": "erfordert manuelles Update",
   "034c3b83bc55849a": ["im Kanal ", ["channel"]],
@@ -21775,6 +22250,13 @@
   "ef55990f7990c126": [["machine"], ": ", ["failure"]],
   "a7be9c004ebea0fa": ["Nach ", ["minutes"], " Minuten nicht zurück"],
   "2d7f09fb99b5c4a9": "Update wurde nicht angewendet",
+  "84d0eac00a35d4f5": [
+    "Robot Code ist noch auf ",
+    ["current"],
+    ". Installiere ",
+    ["version"],
+    " erneut über die Update-Schaltfläche."
+  ],
   "9e415f0ae5ad30e1": "Anbieter-Update unterbrochen",
   "aed147971ae54e39": "Kopieren fehlgeschlagen",
   "6f1987ad33d55517": ["Sättigung und Helligkeit von ", ["label"]],
@@ -22522,6 +23004,7 @@
   "16f1a3f1b6ae2035": "Diesen Thread gibt es nicht mehr.",
   "4963c6955bddfb92": "Thread wird geladen…",
   "11dd359b78813cb2": "Workflows-Breadcrumb",
+  "c1cb090e0a824497": "Umgebung",
   "1cc2901cea59419c": "Anzeige der Workflows",
   "5a91caa9e89d9378": "Definitionen",
   "97c2f81dfd3f97c7": "Workflows sind aus",
@@ -22775,8 +23258,20 @@
   "b71568956ab7ff02": [["label"], " anheften"],
   "4b3c32488aeb6888": ["Die Sitzung dieses Geräts auf ", ["host"], " ist abgelaufen"],
   "4f999b756625e3c9": ["Der Zugriff dieses Geräts auf ", ["host"], " wurde widerrufen"],
+  "75add0a7aa75821f": [
+    "Robot Code auf ",
+    ["host"],
+    " hat die Anmeldung dieses Geräts nicht erhalten"
+  ],
   "96b19540d3b0d48b": "T3 Connect hat den Anmeldenachweis dieses Geräts abgelehnt",
+  "80c9721f002a1dd4": [
+    "Robot Code auf ",
+    ["host"],
+    " hat den Anmeldenachweis dieses Geräts abgelehnt"
+  ],
   "99764ff16fb386f2": ["Dieses Gerät hat keine Berechtigung für den Zugriff auf ", ["host"]],
+  "15fbc6821ec176fe": ["Robot Code auf ", ["host"], " hat dieses Gerät nicht akzeptiert"],
+  "35438cb747e0f3ef": ["Robot Code auf ", ["host"], " hat nicht geantwortet"],
   "f121312ffb55e385": [
     "Die Sitzung dieses Geräts auf ",
     ["host"],
@@ -22828,11 +23323,17 @@
     ["host"],
     ", der die benötigten Berechtigungen enthält."
   ],
+  "b16dc8291344037d": [
+    "Robot Code auf ",
+    ["host"],
+    " hat die Anmeldung dieses Geräts nicht akzeptiert. Versuche es erneut oder melde dich bei T3 Connect ab und wieder an."
+  ],
   "57b997ea239b01eb": "Die Umgebung hat keine Zugangsdaten für diese Anfrage erhalten.",
   "4e35f20768655e8d": "Die Umgebungssitzung ist abgelaufen.",
   "3db2fe8775c0c11c": "Die Umgebungssitzung wurde widerrufen.",
   "dfed99393c514126": "Diese Umgebungssitzung ist abgelaufen. Lade die Seite neu oder kopple dieses Gerät erneut.",
   "e86e515f1ecc08b7": "Diese Umgebungssitzung wurde widerrufen. Kopple dieses Gerät erneut, um den Zugriff wiederherzustellen.",
+  "1d2b5a915f31496a": "Diese Umgebungssitzung ist nicht mehr gültig (invalid_credential). Lade die Seite neu oder beende Robot Code und öffne es erneut.",
   "34bb5bc6948a02bf": [
     "Aktivität für ",
     [
@@ -22866,6 +23367,9 @@
   "dad537d19fd2b20d": [["free"], " frei von ", ["total"]],
   "5e392fe6184a9cfd": [["percent"], "% belegt"],
   "41301931ddd142c7": [["used"], " von ", ["total"], " belegt, ", ["free"], " frei"],
+  "1e8399e4f616e26d": "Datenträger-I/O",
+  "e8b1eff0331c7115": "Hohe Wartezeit",
+  "4c87b38125336ea7": "Erhöhte Wartezeit",
   "8c4d63afc3ec27fc": "Wenig Speicherplatz",
   "efe351f7ec99eea8": "Diese Antwort konnte nicht vorgelesen werden.",
   "15dd6ee655517763": "Wiedergabe konnte nicht fortgesetzt werden.",
@@ -23385,480 +23889,5 @@
   ],
   "1d39176684bf17b3": "Die Skill-Anweisungen konnten nicht eingefügt werden. Wähle eine vollständige, lesbare lokale Skill-Datei.",
   "215ec8bfe5df602c": "Die Skill-Anweisungen werden noch in diese Nachricht eingefügt.",
-  "3f03e263cdc77407": "Sende erneut, sobald sie im Entwurf erscheinen.",
-  "1aa156725690e7c8": [["organization"], " verwaltet die Updates von Robot Code."],
-  "248d571dc3f699a3": [
-    ["organization"],
-    " verwaltet die Updates von Robot Code. Nur stabile Versionen können installiert werden."
-  ],
-  "5b9ad7442be646ea": "Gib Robot Code in Systemeinstellungen → Datenschutz & Sicherheit den Festplattenvollzugriff und versuche es dann erneut.",
-  "ddbc84accf09c801": [
-    "Dieser Client benötigt einen neueren Server. Aktualisiere Robot Code auf ",
-    ["host"],
-    ", um dich zu verbinden."
-  ],
-  "80f77cb7391ae629": [["host"], " verwendet eine ältere Robot-Code-Version"],
-  "75add0a7aa75821f": [
-    "Robot Code auf ",
-    ["host"],
-    " hat die Anmeldung dieses Geräts nicht erhalten"
-  ],
-  "80c9721f002a1dd4": [
-    "Robot Code auf ",
-    ["host"],
-    " hat den Anmeldenachweis dieses Geräts abgelehnt"
-  ],
-  "dd8f2edad43ad244": [
-    "Der Tunnel funktioniert, aber Robot Code auf ",
-    ["host"],
-    " hat nicht geantwortet"
-  ],
-  "dee8242a7e378b1f": ["Robot Code auf ", ["host"], " hat eine unerwartete Antwort gesendet"],
-  "15fbc6821ec176fe": ["Robot Code auf ", ["host"], " hat dieses Gerät nicht akzeptiert"],
-  "35438cb747e0f3ef": ["Robot Code auf ", ["host"], " hat nicht geantwortet"],
-  "28bf10276364e7bf": "Verbinde dieses Gerät mit dem Internet. Robot Code verbindet sich von selbst neu.",
-  "ec0b1684996f8cf2": "Warte einen Moment. Robot Code versucht es von selbst erneut.",
-  "b47390837ed33e57": "Wenn es weiter wartet, lade Robot Code auf diesem Gerät neu oder starte es neu.",
-  "4c1d8c5f69ca17ee": ["Aktualisiere Robot Code auf ", ["host"], "."],
-  "6d02590d5bf5f807": "Warte eine Minute. Robot Code versucht es von selbst erneut.",
-  "41ead0ede057c852": "Warte ein paar Minuten. Robot Code versucht es von selbst erneut.",
-  "a1d05ae2c00e06d0": ["Stelle sicher, dass ", ["host"], " wach ist und Robot Code darauf läuft."],
-  "e867fefdc5c1dfca": ["Öffne Robot Code auf ", ["host"], " oder starte es neu."],
-  "0f387d8c781fd1e2": "Starte Robot Code auf diesem Gerät neu.",
-  "b16dc8291344037d": [
-    "Robot Code auf ",
-    ["host"],
-    " hat die Anmeldung dieses Geräts nicht akzeptiert. Versuche es erneut oder melde dich bei T3 Connect ab und wieder an."
-  ],
-  "4108842cca8afe6a": ["Stelle sicher, dass Robot Code auf ", ["host"], " läuft."],
-  "ab002141af716a0a": ["Robot Code auf ", ["host"]],
-  "cdad54610407986e": [
-    "Unter dieser Adresse läuft jetzt eine andere Robot Code-Installation (",
-    ["actual"],
-    ", nicht ",
-    ["expected"],
-    "). Entferne diese Verbindung und füge sie erneut hinzu."
-  ],
-  "4771b203611ed675": ["Robot Code auf ", ["host"], " war zu beschäftigt, um zu antworten."],
-  "86d8bd8622189cd7": [
-    "Aktualisiere Robot Code auf ",
-    ["host"],
-    " manuell; es kann sich nicht selbst aktualisieren."
-  ],
-  "a579ef2327dc7855": [
-    ["host"],
-    " ist nicht mit einer kompatiblen Robot-Code-Version zurückgekommen."
-  ],
-  "df88d5f148111465": "Eine Weile offline, daher wurde der T3-Connect-Tunnel entfernt. Starte Robot Code auf diesem Computer und aktualisiere es auf die neueste Version, um die Verbindung wiederherzustellen.",
-  "6b395775e978d95f": "Diese Threads und alle archivierten Threads werden aus Robot Code gelöscht. Anbietersitzungen bleiben erhalten.",
-  "6e48035c2acc3d79": "Alle archivierten Threads werden aus Robot Code gelöscht. Anbietersitzungen bleiben erhalten.",
-  "1d2b5a915f31496a": "Diese Umgebungssitzung ist nicht mehr gültig (invalid_credential). Lade die Seite neu oder beende Robot Code und öffne es erneut.",
-  "c4955b010c0c6a0a": "Getrennt",
-  "e5937b9445e6360f": "Bereitschaft ungeprüft",
-  "983b2b056cdc3088": "Beeinträchtigt",
-  "e2409a74e480d0c1": "Blockiert",
-  "ef6ecb8ad28bb18a": "Einrichtungsanweisungen werden geladen",
-  "6080895dc1e822de": "Einrichtung abgeschlossen",
-  "38934f9eb0c2e491": "Bereitschaft wird geprüft",
-  "75337541a35fab57": "Bereitschaft wird überwacht",
-  "29dee37f2f93f5d4": "Abgebrochen",
-  "c92fba200f7723d6": "Die Einrichtungsanweisungen sind nicht verfügbar.",
-  "3cf16f568717d277": "Die Einrichtung ist fehlgeschlagen.",
-  "e1fb2dcf0d7b25d6": "Die Bereitschaftsprüfung ist fehlgeschlagen.",
-  "2c4453b6aee131f2": "Die Sitzung wurde abgebrochen.",
-  "3a3192b4f69b108a": "Vollzugriff überspringt Genehmigungen, aber der Agent hält trotzdem für einige eigene Sicherheitsprüfungen an, die keine Einstellung überspringen kann, etwa beim Löschen eines Pfads, den er nicht prüfen kann. Robot Code kann diese nicht abschalten. Prüfe also die Anfrage und genehmige sie, wenn sie deinen Erwartungen entspricht.",
-  "bc5b735e33e137ad": [
-    "Dieser Prompt ist länger als ",
-    ["maxLength"],
-    " Zeichen, daher hat Robot Code ihn nicht geöffnet."
-  ],
-  "1cef64036372c24d": "Dieser Prompt enthielt nur unsichtbare Zeichen und ist daher möglicherweise schädlich. Robot Code hat ihn nicht geöffnet.",
-  "6ebc0052c1edcd4d": "Dieser Link verweist auf einen Pull Request, den Robot Code nicht lesen kann.",
-  "1314cf9348f5b36e": "Dieser Link verweist auf ein Repository, das Robot Code nicht lesen kann.",
-  "2b72610cef09692c": "Versionskonflikt. Bringe Client und Server auf dieselbe Robot-Code-Version.",
-  "eeba85d5cf87b718": [
-    "Robot Code kann den Relay-Client unter ",
-    ["platform"],
-    "-",
-    ["arch"],
-    " nicht automatisch installieren."
-  ],
-  "6efa10a498781e43": "Aktualisiere den Robot-Code-Server dieser Umgebung, um Nebenchats zu nutzen.",
-  "3e7e52a6fd5345b3": "Ein Agent untersucht ein Problem mit Robot Code und hilft beim Erstellen eines Issues",
-  "6bd3bb698ceb4425": "Robot Code in einer anderen App verwenden (MCP)",
-  "8bb7d82625a58927": "Robotik",
-  "36433db60206bc98": "Auswertungen",
-  "c41eab423006ca7b": "Robot-Code-Umgebung",
-  "62cc2807001c756a": "Das hilft Robot Code wirklich beim Wachsen.",
-  "32acfd3c02c0bb69": "Gefällt dir Robot Code?",
-  "234c2748cdbd5d08": "Deine Agenten laufen auf deinem Computer. Starte dort zuerst Robot Code.",
-  "f4d30a902bbab70b": "Im Robot-Code-Checkout ausführen:",
-  "c8d3153ff8e72a06": "Robot Code aus dem Quellcode bauen",
-  "be2af5efbacb6cff": "Browservorschauen sind nur in der Robot-Code-Desktop-App verfügbar.",
-  "8f190ed00c9fd9dd": [
-    "Die Robot-Code-Desktop-Apps auf ",
-    ["servers"],
-    " aktualisieren? Sie werden auf diesen Rechnern geschlossen und neu gestartet."
-  ],
-  "30a241e1c0f03c0d": [
-    "Die Robot-Code-Desktop-App aktualisieren, auf der ",
-    ["serverLabel"],
-    " läuft? Sie wird auf diesem Rechner geschlossen und neu gestartet."
-  ],
-  "a3f3c6a1318e65c7": "Dieser Mac hat Apple Silicon, aber Robot Code läuft noch als Intel-Build unter Rosetta. Lade das verfügbare Update herunter, um zum nativen Apple-Silicon-Build zu wechseln.",
-  "3be619e39ba60599": "Dieser Mac hat Apple Silicon, aber Robot Code läuft noch als Intel-Build unter Rosetta. Starte neu, um den heruntergeladenen Apple-Silicon-Build zu installieren.",
-  "8b70ff8462c2ddee": "Dieser Mac hat Apple Silicon, aber Robot Code läuft noch als Intel-Build unter Rosetta. Das nächste App-Update ersetzt ihn durch den nativen Apple-Silicon-Build.",
-  "65b627bb3441965a": [
-    "Update ",
-    ["version"],
-    " installieren und Robot Code neu starten?\n\nLaufende Aufgaben werden unterbrochen. Stelle sicher, dass du bereit bist, bevor du fortfährst."
-  ],
-  "c6bfaa76c87c5730": "Update installieren und Robot Code neu starten?\n\nLaufende Aufgaben werden unterbrochen. Stelle sicher, dass du bereit bist, bevor du fortfährst.",
-  "aadddd859bcc0a56": [
-    ["label"],
-    " verwendet Robot Code ",
-    ["serverVersion"],
-    ", dieser Desktop aber ",
-    ["appVersion"],
-    ", und der Server konnte die Kopplung nicht annehmen. Starte den T3-Server auf ",
-    ["label"],
-    " neu, damit er ",
-    ["appVersion"],
-    " verwendet, und versuche es dann erneut."
-  ],
-  "0a08b1fa4a151649": "Robot Code konnte das Projekt nicht hinzufügen.",
-  "3f540f1e101abce0": "Robot Code konnte keinen neuen Thread öffnen.",
-  "687b2ba366f6cbee": "Öffne Robot Code in der Desktop-App, um die App-Vorschau zu nutzen.",
-  "a8c1fed4bef8bcca": [
-    "Hol dir einen über „Robot Code in einer anderen App verwenden (MCP)“, Einstellungen → Freigabe & Zugriff oder",
-    " ",
-    {
-      "t": "code",
-      "i": 1,
-      "c": "t3 auth pairing create"
-    },
-    " auf diesem Rechner."
-  ],
-  "dd8f599c8289832c": "Von Robot Code gesendet",
-  "2391a8b0392842d7": "Aktualisiere den Robot-Code-Server dieser Umgebung, um Pull Requests zu durchsuchen.",
-  "74a4f0913fefe1a1": "Aktualisiere den Robot-Code-Server dieser Umgebung, um Issues zu durchsuchen.",
-  "a908e45dfd6e304b": "Der Agent liest hier die Logs und den Quellcode von Robot Code und fragt nach, bevor er eine Korrektur anwendet oder etwas veröffentlicht.",
-  "da957b042123237f": "Sitzungsfortschritt und Agentenergebnisse zusammenfassen",
-  "54758cc74588262c": "Server",
-  "fd336fc349cbaf6d": "Installiere Robot Code auf deinem Smartphone und melde dich bei T3 Connect an, um Push-Benachrichtigungen und Live-Aktivitäten zu erhalten.",
-  "304d3c9f65c99c86": "Robot Code bereitet diese Umgebung für den sicheren Zugriff über T3 Connect vor.",
-  "ba2ead02b48bd814": "Robot Code braucht den Relay-Client, um diese Umgebung über T3 Connect verfügbar zu machen.",
-  "fe56a254bebbbaec": "Lass Robot Code geöffnet, während der Relay-Client installiert wird.",
-  "0b618da728f09b3b": [
-    "Robot Code will download and install version",
-    " ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " locally."
-  ],
-  "7c1b8201e6e7a8cd": [
-    "Enter the password or verification code required by",
-    " ",
-    {
-      "t": "code",
-      "i": 1,
-      "c": {
-        "i": 2,
-        "v": "v"
-      }
-    },
-    ". Robot Code passes your response to the local SSH process and keeps it in memory to reuse for this host. Robot Code does not write it to disk."
-  ],
-  "9533a27c98bd38bb": "Referenz",
-  "985b45f036d923e6": "Aufzeichnung ansehen",
-  "27cfe63acdff2608": "Aufzeichnung schließen",
-  "d48d7b60fc42b329": "Diese Position ist in der Aufzeichnung nicht verfügbar.",
-  "2d8b26dc9e89d676": "Die Rerun-Aufzeichnung konnte nicht geladen werden.",
-  "117bd7be8017fb11": "Diese Aufzeichnung weicht vom veröffentlichten Nachweis ab.",
-  "53b87033c6ba4739": "Aufzeichnung wird geprüft…",
-  "4601cdf8ee6d82b9": "Aufzeichnung geprüft",
-  "f8be9f2e7fa61f7a": "Experimentverlauf",
-  "8a66857c4c1ce642": "Alle Ergebnisse",
-  "0dec32339c3069ce": "Dieses Projekt ist nicht verfügbar oder kann nicht gelesen werden.",
-  "3f0c16a04255717e": "Auswertungsergebnisse",
-  "026d69beaee4eae5": "Ergebnis suchen",
-  "166c1f02f8df7e07": "Nach Name, Kategorie oder ID suchen",
-  "0a81d1d4f3627067": "Die Auswertungsergebnisse konnten nicht geladen werden.",
-  "9a516443c5a878fc": "Keine passenden Ergebnisse.",
-  "a893f07e0b504606": [
-    "Veröffentliche dein erstes Ergebnis im Projektordner mit ",
-    ["command"],
-    "."
-  ],
-  "dbf54ed6f27d0b41": "Physical",
-  "beeca109b959e204": "Simulation",
-  "063352c2f0c55494": "Herkunft",
-  "a41c418d590a3712": "Aufgezeichnet",
-  "8d43672c2b87a805": "Revision",
-  "e4a8231595b1df3b": "Nachweise",
-  "e6cc01b243ec27c5": "Dieses Ergebnis fehlt oder sein Inhalt stimmt nicht mehr mit seiner ID überein.",
-  "2b340bdaa64be7bd": "Referenzlauf nicht verfügbar",
-  "38617e808aa79a15": "Einige Ergebnisse konnten nicht in diesen Verlauf aufgenommen werden.",
-  "fa4a16f8edebf632": "Zum Chat hinzugefügt",
-  "d79bec055fd6c992": "Kommentar zur Aufzeichnung",
-  "fabc7c9420a5b1cc": "Die Position in der Aufzeichnung konnte nicht erfasst werden.",
-  "09a33527993bc059": "Der ausgewählte Teil der Aufzeichnung ist zu groß für den Chat.",
-  "1efd8892c8bc247d": "Aufzeichnung öffnen",
-  "473478efd7d0357b": "Aufzeichnung kommentieren",
-  "d9e8ffe9b3a12b96": "Aufzeichnung schließen",
-  "70f6ee197071776c": ["Robot Code auf ", ["environment"], " aktualisieren"],
-  "0c4683849a56de76": [
-    "Restart Robot Code on ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    "."
-  ],
-  "138f64e8b4703180": "Robot Code konnte diesen Arbeitsbereich nicht bestätigen.",
-  "56c27e765ffcb468": "Build-Anleitung für Robot Code auf Mobilgeräten",
-  "408d3df53e099761": "Nutzungsdaten und Widerspruchsmöglichkeiten",
-  "af78d4108bf18092": "Robot Code auf dem Smartphone nutzen",
-  "006a99b30c707357": "Scannen, um die mobile Build-Anleitung zu öffnen.",
-  "f0d96425168b7f13": "Die Vorschau ist nur in der Robot-Code-Desktop-App verfügbar.",
-  "8b768b0144baf8b8": "Dieser Tab ist in der Robot-Code-Desktop-App geöffnet.",
-  "34cb062d3dd072f8": "Er öffnet sich in Robot Code, wenn du mit dem Rechner verbunden bist, auf dem er läuft.",
-  "5e87a7e5d4d43d71": [
-    [
-      "count",
-      "plural",
-      {
-        "one": [
-          "Robot Code hat ",
-          ["count"],
-          " verstecktes Zeichen entfernt. Lies den Prompt, bevor du ihn sendest."
-        ],
-        "other": [
-          "Robot Code hat ",
-          ["count"],
-          " versteckte Zeichen entfernt. Lies den Prompt, bevor du ihn sendest."
-        ]
-      }
-    ]
-  ],
-  "8cfcbb191d95c43a": "Robot Code holen",
-  "90cc1a9abb35f4e9": "Dieser Rechner kann nicht über einen Link klonen. Aktualisiere Robot Code darauf oder klone das Repository über die Befehlspalette.",
-  "8768297cbb4bdd26": "Aktualisiere deine Robot-Code-Server, um Pull Requests zu durchsuchen.",
-  "3c2275aa319b9998": ["Live-Ansicht von ", ["robot"]],
-  "ca53520d91fe56b5": "Der Live-Stream konnte nicht geöffnet werden.",
-  "b50c3d2e7811ff78": "Warten auf den Live-Stream…",
-  "181d324d73d09ce3": [
-    "Die Bridge des Roboters muss laufen und Rerun ",
-    ["version"],
-    " unter einer Adresse bereitstellen, die dieses Gerät erreichen kann."
-  ],
-  "3223d7f6d17b1456": "Live-Ansicht schließen",
-  "da6816afcd536244": "Es sind keine Projekte mit Robotikzugriff verfügbar.",
-  "52ef93d7391b8654": "Der Zugriff ist weiterhin erforderlich. Beende Robot Code und öffne es erneut, falls du ihn gerade erlaubt hast, und wiederhole dann den Import.",
-  "cf0e99c1f300b46b": "Falls der Zugriff nach dem Erlauben nicht übernommen wird, beende Robot Code, öffne es erneut und wiederhole dann den Import.",
-  "ff511b1864bac255": [
-    "Let Robot Code read ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    "’s cookies"
-  ],
-  "be7c1c8a3ad77200": [
-    "To import cookies from ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    ", Robot Code needs Full Disk Access. Turn it on in System Settings, then come back to finish the import. You can revoke it again once the import is done."
-  ],
-  "73f680ad631f13f7": "Starte Robot Code neu, um die Einrichtung des Tastenkürzels abzuschließen.",
-  "237ad4e08aa697c8": "Erlaube Robot Code, deine Desktop-Einstellungen zu lesen. Du prüfst alle Änderungen hier, bevor sie gespeichert werden.",
-  "3a78355848597cab": "Robot Code liest auch alle Dateien, die diese Datei einbindet.",
-  "425cb6850f1fdbe8": [
-    "Turn capture off in Robot Code to stop it. Remove the shortcut from",
-    " ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " to free up the keys."
-  ],
-  "40aa1a3205fd9ef9": "Berechtigte Nutzung in Robot Code läuft über dein ChatGPT-Abo. Verwalte deine geteilte Nutzung und Guthabeneinstellungen in ChatGPT.",
-  "3f3afb140fde4823": [
-    "Ein anderes t3 unter ",
-    ["path"],
-    " wird in einem neuen Terminal zuerst ausgeführt. Entferne es, um das von Robot Code zu verwenden."
-  ],
-  "52ace2389371f043": "Die CLI von Robot Code als `t3` in jedem Terminal ausführen.",
-  "97a2ab80310d2dff": ["Verwaltet von Robot Code · v", ["version"], "."],
-  "a48a3fac21d2b4c5": "Verwaltet von Robot Code.",
-  "b7f563d43bfaa385": "Robot Code lädt Codex für dich herunter und verwaltet es.",
-  "52fc6b0b0df01951": "Von Robot Code ausgewählt.",
-  "627821b67df9d29c": "Wenn die Anmeldung nicht zu Robot Code zurückkehrt, füge die URL der letzten localhost-Seite ein.",
-  "c7c3befb5dafbb16": "Nur das WSL-Backend ausführen. Robot Code startet neu, wenn sich dies ändert.",
-  "c975b47322fd5c7e": "Lass deine anderen Geräte sich über das Netzwerk mit Robot Code verbinden. Kopple Geräte, um ihnen Zugriff zu geben. Robot Code wird neu gestartet.",
-  "e37fae57d15af46e": "Über dein lokales Netzwerk verbundene Geräte werden getrennt. Bestehende Tunnel wie T3 Connect oder Tailscale HTTPS funktionieren weiter. Robot Code wird neu gestartet.",
-  "5b1c01062ec704ee": "Robot Code startet mit dem Windows-Backend neu. Threads und Projekte, die in WSL geöffnet wurden, bleiben sicher in der Distribution und sind wieder verfügbar, wenn du WSL erneut aktivierst.",
-  "d7edba8cd21247f7": "Das WSL-Backend wird gestoppt. Threads und Projekte, die in WSL geöffnet wurden, bleiben sicher in der Distribution, sind in Robot Code aber nicht verfügbar, bis du WSL erneut aktivierst.",
-  "ed0826264cb518ca": "Robot Code startet das WSL-Backend mit der neuen Distribution neu. Sitzungen, die noch in der aktuellen Distribution laufen, werden unterbrochen.",
-  "33b18abd4499b5b5": "Robot Code startet neu und startet nur das WSL-Backend. Deine Projekte auf der Windows-Seite sind nicht zugänglich, bis du dies wieder ausschaltest.",
-  "1c19e2e9ad165582": "Robot Code startet neu und bringt das Windows-Backend neben WSL wieder hoch.",
-  "5e0f25be9cc656c0": "Robot Code startet das lokale Backend ohne Tailscale Serve neu.",
-  "125cd0c28485305d": "Robot Code startet das lokale Backend mit aktiviertem Tailscale Serve neu und bittet Tailscale, HTTPS-Verkehr an dieses Backend weiterzuleiten.",
-  "69b03cda4a8ed7c7": [
-    "Robot Code wird dort neu gestartet und ist in etwa ",
-    ["minutes"],
-    " Min. wieder da."
-  ],
-  "7a7a3977d9ca4646": ["Startet Robot Code dort neu. Es ist etwa ", ["minutes"], " Min. offline."],
-  "5624888547357e99": [
-    "Robot Code on ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " stops, rebuilds its database, and starts again. It will be offline for about ",
-    {
-      "i": 2,
-      "v": "v"
-    },
-    " min. Running agents stop when it restarts."
-  ],
-  "60370652109bb663": "Ein Klick auf einen Pull-Request-Link öffnet ihn in Robot Code. Schalte das aus, um Pull-Request-Links wie andere Links bei deinem Git-Host zu öffnen.",
-  "8c31719480eb1af0": "Pull Requests in Robot Code öffnen auf Standard zurücksetzen",
-  "27e89072d73dbfdf": "Pull Requests in Robot Code öffnen",
-  "6abf14d90fe3bf8f": "Robot Code erkennt diese Bedingung noch nicht. Sie kann trotzdem gespeichert werden, greift aber möglicherweise nicht, sofern die Laufzeit sie nicht bereitstellt.",
-  "a7cdfc9abc4aea88": "Wenn du darum bittest, zeigen Agenten dir einen kurzen Bericht über Robot Code und senden ihn mit deiner Zustimmung an das T3-Team.",
-  "0e1e4e082d703496": "Agenten melden auch selbstständig Probleme mit Robot Code, auf die sie stoßen, etwa ein fehlgeschlagenes T3-Tool.",
-  "a9b2e7a9b01ca14a": [
-    "Lass den Gerätebereich Simulatoren und Emulatoren aus deinem eigenen",
-    " ",
-    {
-      "t": "a",
-      "i": 1,
-      "c": "Simlock"
-    },
-    "-",
-    "Pool leihen, hinzugefügt unter",
-    " ",
-    {
-      "t": "Link",
-      "i": 2,
-      "c": "Geräte"
-    },
-    ". Eine Alpha-Version, die sich ändern oder kaputtgehen kann. Robot Code installiert Simlock nie."
-  ],
-  "7a41632da5782cb8": "Verknüpfe einen anderen Rechner mit Robot Code, etwa einen VPS, damit Agenten hier dort Threads starten und steuern können.",
-  "a755f72912635b9a": [
-    "Widerrufe „Robot Code · …“ unter „Freigabe & Zugriff“ auf ",
-    ["label"],
-    ", um die Sitzung auch dort zu beenden."
-  ],
-  "40bdff911abdcedc": "Agenten auf diesem Computer ausführen. Ausschalten, um Robot Code nur mit Remote-Umgebungen zu nutzen.",
-  "8335b6cf100dee0d": "Robot Code startet neu, ohne einen Server auf diesem Computer auszuführen. Hier laufende Agenten und Terminals werden beendet, und andere Geräte können sich nicht mehr mit diesem Computer verbinden. Deine Projekte, dein Verlauf und deine Remote-Umgebungen sind nicht betroffen.",
-  "494fc2cb9ecf307a": "Robot Code startet neu und führt wieder einen Server auf diesem Computer aus.",
-  "99540278b053e757": "Mobile Build-Anleitung",
-  "3a906268c06d3408": [
-    "We do not recommend managing multiple ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " accounts in Robot Code.",
-    " ",
-    {
-      "t": "a",
-      "i": 2,
-      "c": "More info"
-    }
-  ],
-  "ba900a6268eb3df1": "Systembenachrichtigungen, wenn ein Thread fertig ist, fehlschlägt oder auf Eingabe oder Genehmigung wartet. Gilt für dieses Gerät, solange Robot Code geöffnet ist.",
-  "502220068fe78511": ["Robotik · ", ["environment"]],
-  "2bcd37cf8c5129c5": "Robotikbereich ausblenden",
-  "f2e460e3f675f3a9": "Robotikbereich öffnen",
-  "ed47c80639708b78": "Die Robotersitzung konnte nicht aktualisiert werden.",
-  "9c4efb32c16c7a31": ["Registriere Roboter in ", ["file"], " auf dem Host der Umgebung."],
-  "d98a41c47d07d4fc": "Sitzung beenden",
-  "f94d66ed3842cfe9": "Der verwaltete Prozess konnte nicht aktualisiert werden.",
-  "4d6bafe7847892ce": "Archivierte Läufe",
-  "567357ae33e3659a": "Aktuelle Läufe",
-  "1626f443fa02e6cf": ["Sicherstellen, dass ", ["name"], " läuft"],
-  "780bffac04dc2139": [
-    "Lege genehmigte Prozesse in ",
-    ["file"],
-    " auf dem Host der Umgebung fest."
-  ],
-  "ad17cd9060bc35ae": "Keine archivierten Läufe.",
-  "11fa54fea9d81885": ["Gestartet um ", ["time"]],
-  "73fd16a10f336c41": ["Unterhaltung ", ["id"]],
-  "46bc53140a0f7bb3": "Roboter",
-  "69aea4b5e6bd2562": "Roboter werden geladen…",
-  "af79b13d8392fced": "Die Roboterregistrierung ist nicht verfügbar.",
-  "9ee11f76b84e278a": "Für dieses Projekt sind keine Roboter konfiguriert.",
-  "7514c9c547e5e5cf": "Live-Ansicht",
-  "965c943eed7e2529": "Prozesse",
-  "0b8c80a684b7fb26": "Die Prozessdefinitionen sind nicht verfügbar.",
-  "da8e948098b71362": "Prozesse werden geladen…",
-  "fb9ff188e2b3c311": "Prozesse sind in dieser Umgebung nicht verfügbar.",
-  "98de91350a7e7274": "Dieses Projekt hat keine verwalteten Prozesse.",
-  "7f41545dc72a20ff": "Protokolle",
-  "bd90fd96c98e9c6f": "Neu starten",
-  "6780df75f1caf63b": "Neueste",
-  "34b440f7dd401997": "Ältere",
-  "a2bd57a93b0033d5": "Protokolle werden geladen…",
-  "755cd3578dd6fa7e": "Die Protokolle sind nicht verfügbar.",
-  "9aa26fe0aa4b2baa": "Ältere Protokollausgaben wurden verworfen.",
-  "9315f3f5d8e6c334": "Noch keine Protokollausgabe.",
-  "6aca71dbb0264ead": "Leer lassen, damit Robot Code den Server bei Bedarf startet.",
-  "9117f8b3ed8af365": "Führe `t3 connect link` auf dem Host aus und starte Robot Code dort neu.",
-  "0f172299b1565ae2": "Diese Umgebung verwendet eine ältere Version von Robot Code. Aktualisiere sie, um eine einmalige Aufgabe zu planen, oder wähle einen anderen Zeitplan.",
-  "278ff31dae95df24": [
-    "Update Robot Code on ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " to manage its secret providers."
-  ],
-  "a97059e6d553047d": "Informationen zu Nutzungsdaten und Widerspruchsmöglichkeiten.",
-  "3b027ee851c9cb10": ["Nutzungsdaten. ", ["telemetryOff"]],
-  "c361477a9587d62f": "Hinweise zu Abhängigkeiten, Assets und optionalen Tools, die Robot Code verwendet.",
-  "f92db28e7cb91b52": "Robot Code ist ein inoffizieller Fork von T3 Code, wird unabhängig gepflegt und ist nicht mit T3 Tools, Inc. verbunden.",
-  "d7c4f4e4e5680b06": "Anleitung ansehen",
-  "0c6bb46aac31539b": ["Robot Code verwendet das bereits für „", ["command"], "“."],
-  "61c365b62013fb92": "Mit der GNOME-Erweiterung von Robot Code kannst du andere Fenster aufnehmen und in deinen Entwurf übernehmen. Melde dich nach der Installation einmal ab.",
-  "fa721ad595d6661f": "Aktiviere Robot Code SnapShots, um Fenster aufzunehmen.",
-  "b576610d10557919": "Prüfe Robot Code SnapShots in GNOME-Erweiterungen und versuch es dann erneut.",
-  "0ac50ea79304f97a": "Mit dem Aufnahme-Hilfsprogramm von Robot Code kannst du andere Apps aufnehmen und zu deinem Entwurf zurückkehren. Es ist in Robot Code enthalten.",
-  "fd0f04f3c634d3a1": "In Robot Code enthalten. Kein Download nötig.",
-  "9765bd34cca656de": "Robot-Code- oder VS-Code-.json-Dateien hier ablegen",
-  "a8ed885192962731": "Falls sich Robot Code nach dem Neustart nicht wieder öffnet, öffne es erneut.",
-  "8090a76a67a93c5a": "Dieser Anbieter ist installiert, aber in Robot Code für neue Sitzungen deaktiviert.",
-  "b677b31b4cb5bd30": "Diese Einstellung gibt es in der Robot Code-Version dieser Umgebung nicht mehr.",
-  "9b43a21d8d4d5a48": "Diese Umgebung unterstützt diese Einstellung nicht. Aktualisiere Robot Code dort.",
-  "bfdd039e63e52460": "Nutzungsdaten",
-  "008918250ea11910": "Robot-Code-Startseite",
-  "8b305a9a343022dc": "Robot Code konnte den Pfad des Ordners nicht lesen.",
-  "cf602f16d38ff926": [
-    "Noch ",
-    ["free"],
-    " frei, wo Robot Code seine Daten und Worktrees speichert. Agents schlagen fehl, sobald der Speicher voll ist. Entferne Worktrees, die du nicht mehr brauchst."
-  ],
-  "1fe47cf2b7eaac10": "Neustart fehlgeschlagen",
-  "cb10fd59e6b84f85": ["Erstellt um ", ["time"], ". Neu starten, um ihn zu verwenden."],
-  "7c01def1b81014ce": "Wird neu gestartet…",
-  "cc18f20c8fdbbe81": "Neu starten",
-  "eeb40c932825c4ca": "Neuer Build bereit",
-  "2fe917491ca0ae60": "Robot Code auf diesem Rechner aktualisieren",
-  "84d0eac00a35d4f5": [
-    "Robot Code ist noch auf ",
-    ["current"],
-    ". Installiere ",
-    ["version"],
-    " erneut über die Update-Schaltfläche."
-  ],
-  "c1cb090e0a824497": "Umgebung"
+  "3f03e263cdc77407": "Sende erneut, sobald sie im Entwurf erscheinen."
 }

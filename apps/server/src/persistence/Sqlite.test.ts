@@ -185,6 +185,29 @@ it.layer(Layer.mergeAll(NodeServices.layer, NodeCrypto.layer))("layerCliConfig",
     }).pipe(Effect.provide(layerT3Home)),
   );
 
+  it.effect("initializes the robotics ledger when the upstream schema is already current", () =>
+    Effect.gen(function* () {
+      const { dbPath } = yield* ServerConfig.ServerConfig;
+      yield* migrateTo();
+      yield* Effect.gen(function* () {
+        const sql = yield* SqlClient.SqlClient;
+        yield* sql`DROP TABLE robotcode_sql_migrations`;
+        yield* sql`DROP TABLE robotics_evidence_records`;
+        yield* sql`DROP TABLE robotics_telemetry_events`;
+      }).pipe(Effect.provide(NodeSqliteClient.layer({ filename: dbPath })));
+
+      yield* Effect.gen(function* () {
+        const sql = yield* SqlClient.SqlClient;
+        assert.deepStrictEqual(
+          yield* sql`SELECT name FROM robotcode_sql_migrations ORDER BY migration_id`,
+          [{ name: "RoboticsEvidence" }, { name: "RobotTelemetryEvents" }],
+        );
+        assert.deepStrictEqual(yield* sql`SELECT * FROM robotics_evidence_records`, []);
+        assert.deepStrictEqual(yield* sql`SELECT * FROM robotics_telemetry_events`, []);
+      }).pipe(Effect.provide(SqlitePersistence.layerCliConfig));
+    }).pipe(Effect.provide(layerT3Home)),
+  );
+
   it.effect("opens a current T3 home while a running server owns it", () =>
     Effect.gen(function* () {
       yield* migrateTo();

@@ -23,6 +23,11 @@
   "ece7c59acc26a52f": "Löser deltan",
   "72ff7998c0bc5796": "Checkar ut filer",
   "f999afca00c8768e": "Har stannat",
+  "1aa156725690e7c8": [["organization"], " hanterar uppdateringar av Robot Code."],
+  "248d571dc3f699a3": [
+    ["organization"],
+    " hanterar uppdateringar av Robot Code. Bara stabila versioner kan installeras."
+  ],
   "78f24f0bffc911e5": [["organization"], " begränsar trådar till Övervakat."],
   "3d01047596ba4f86": [["organization"], " begränsar trådar till Godkänn ändringar automatiskt."],
   "82c17aed007413e9": [["organization"], " begränsar trådar till Auto."],
@@ -66,6 +71,7 @@
   "173fdc5b4643db9d": "Inte installerad på den här datorn.",
   "844111bf06abda7b": "Behöver åtkomst till nyckelringen för att läsa sina cookies.",
   "5200d1e06ba2b6af": "Ingen krypteringsnyckel i nyckelringen. Logga in i webbläsaren en gång och försök sedan igen.",
+  "5b9ad7442be646ea": "Ge Robot Code Full skivåtkomst i Systeminställningar → Integritet och säkerhet och försök sedan igen.",
   "0014fd338f658c7e": "Avsluta webbläsaren först så att dess cookie-databas kan läsas.",
   "a9c9b92f663fa340": "Import från den här webbläsaren går inte på den här plattformen.",
   "d8429a8868b599d8": "Systemets nyckelring kunde inte nås. Kontrollera att skrivbordets nyckelring körs och är upplåst och försök sedan igen.",
@@ -2699,7 +2705,16 @@
   "fa8574804caba656": ["Sover vid ", ["step"]],
   "2f83677044ff3a39": ["Köar för ", ["pool"]],
   "9857884318f5d36c": ["Kör ", ["run"]],
-  "b587ba15d20394a8": [["count"], " körningar pågår"],
+  "9be4e622660e62f6": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " körning pågår"],
+        "other": [["count"], " körningar pågår"]
+      }
+    ]
+  ],
   "6826ad7049c1da32": "Väntar",
   "3f4c4394275ba960": ["Väntar på ", ["step"]],
   "96e261ec462ae465": "Klar",
@@ -2723,15 +2738,23 @@
     ["host"],
     "."
   ],
+  "ddbc84accf09c801": [
+    "Den här klienten kräver en nyare server. Uppdatera Robot Code på ",
+    ["host"],
+    " för att ansluta."
+  ],
   "061db4286660c980": "Den här enheten är offline",
   "7ada273df5553bca": "Den här enheten läser fortfarande in sin T3 Connect-inloggning",
   "bc1e9f13486ec3a5": [["host"], " väntar på att någon ska godkänna den här enheten"],
+  "80f77cb7391ae629": [["host"], " kör en äldre Robot Code"],
   "1264a8595d7f54c0": "Den här enhetens klocka går fel",
   "7f1fbbeca06af652": [["host"], " är inte länkad till ditt T3 Connect-konto"],
   "a74cb03733de05dd": "T3 Connect returnerade ett fel",
   "9cb566bb725d2984": ["Tunneln för ", ["host"], " håller fortfarande på att konfigureras"],
   "57dea97fc7fb406f": ["T3 Connect är inte aktiverat för ", ["host"]],
   "ec84381209552a7a": ["Tunneln för ", ["host"], " är offline"],
+  "dd8f2edad43ad244": ["Tunneln fungerar, men Robot Code på ", ["host"], " svarade inte"],
+  "dee8242a7e378b1f": ["Robot Code på ", ["host"], " skickade ett oväntat svar"],
   "1eaee247ae41504e": ["Tunneladressen för ", ["host"], " kunde inte slås upp"],
   "e10f24b8aaffb6cc": ["Den säkra anslutningen till tunneln för ", ["host"], " misslyckades"],
   "89afd6fd3f7e1da0": ["Tunneln för ", ["host"], " nekade anslutningen"],
@@ -2746,6 +2769,9 @@
     ["host"],
     " eller kör `t3 connect status`."
   ],
+  "28bf10276364e7bf": "Anslut den här enheten till internet. Robot Code återansluter av sig själv.",
+  "ec0b1684996f8cf2": "Vänta en stund. Robot Code försöker igen av sig själv.",
+  "b47390837ed33e57": "Om den fortsätter att vänta, läs in igen eller starta om Robot Code på den här enheten.",
   "d8acbd125d2486c5": [
     "Öppna Inställningar > Delning och åtkomst på en enhet som redan är ansluten till ",
     ["host"],
@@ -2765,6 +2791,7 @@
     ["host"],
     "."
   ],
+  "4c1d8c5f69ca17ee": ["Uppdatera Robot Code på ", ["host"], "."],
   "1bac9f2b328d0f1a": [
     "Aktivera automatiskt datum och tid på den här enheten och på ",
     ["host"],
@@ -2776,13 +2803,18 @@
     ["host"],
     " och aktivera T3 Connect."
   ],
+  "6d02590d5bf5f807": "Vänta en minut. Robot Code försöker igen av sig själv.",
+  "41ead0ede057c852": "Vänta några minuter. Robot Code försöker igen av sig själv.",
   "e3f82d69d5f4af68": "Om det fortsätter att misslyckas, kopiera diagnostiken och rapportera det.",
+  "a1d05ae2c00e06d0": ["Se till att ", ["host"], " är vaken och att Robot Code körs på den."],
   "39eb7a38b5f05efa": [
     "Ett VPN eller en Tailscale-exitnod på ",
     ["host"],
     " kan blockera tunneln (port 7844). Stäng av det eller tillåt tunneln."
   ],
+  "e867fefdc5c1dfca": ["Öppna eller starta om Robot Code på ", ["host"], "."],
   "9bf7e48e6694d2cf": ["Se till att ", ["host"], " är vaken och online."],
+  "0f387d8c781fd1e2": "Starta om Robot Code på den här enheten.",
   "a06bdd94d9a766d7": [
     "Om det fortsätter att misslyckas, ta bort ",
     ["host"],
@@ -2800,9 +2832,11 @@
     ["host"],
     "."
   ],
+  "4108842cca8afe6a": ["Se till att Robot Code körs på ", ["host"], "."],
   "908211dc25baaa25": "Försök igen. Om det fortsätter att misslyckas, kopiera diagnostiken.",
   "d794ec1b0592d85a": "Den här enheten",
   "febd60fc49e52e52": ["Tunnel för ", ["host"]],
+  "ab002141af716a0a": ["Robot Code på ", ["host"]],
   "19525502f7f9d83d": "Orsak",
   "142615b813f083e3": "HTTP-status",
   "5097e97ca9105f0b": "Försök",
@@ -2819,6 +2853,13 @@
     "Autentiseringsuppgiften för anslutningen ",
     ["connectionId"],
     " är inte tillgänglig."
+  ],
+  "cdad54610407986e": [
+    "Den här adressen kör nu en annan Robot Code-installation (",
+    ["actual"],
+    ", inte ",
+    ["expected"],
+    "). Ta bort anslutningen och lägg till den igen."
   ],
   "6a7eefcdebd51956": "Miljöns autentiseringsuppgift är ogiltig.",
   "0a923bdf389555ac": "Miljöns autentiseringsuppgift ger inte den åtkomst som krävs.",
@@ -2841,6 +2882,7 @@
     ],
     ")."
   ],
+  "4771b203611ed675": ["Robot Code på ", ["host"], " var för upptagen för att svara."],
   "8abbb805af80b2a5": "Uppgifterna för parkopplingen är ogiltiga.",
   "f0d1a3ad1f6a872f": [
     "Den adressen leder till ",
@@ -2850,6 +2892,12 @@
   "9e0bfb0117e752dd": "Miljöns URL är ogiltig.",
   "78b74c9039fcde9a": "Bara sparade bearer-miljöer kan redigeras.",
   "3aebd53b885b54da": "Den sparade bearer-uppgiften är inte tillgänglig.",
+  "86d8bd8622189cd7": [
+    "Uppdatera Robot Code på ",
+    ["host"],
+    " manuellt; det kan inte uppdatera sig självt."
+  ],
+  "a579ef2327dc7855": [["host"], " kom inte tillbaka med en kompatibel version av Robot Code."],
   "967e098b5f1cd486": "Tillgänglig",
   "7ca97056e5a14fad": "Offline",
   "e5178e2feb17b236": "Ansluter...",
@@ -2983,6 +3031,7 @@
   "95690dfe04bff138": ["Reläet råkade ut för ett internt fel (", ["reason"], ")."],
   "451052f59781a678": "Reläet fick timeout innan begäran var klar (HTTP 504). Försök igen om några minuter. Om det fortsätter att misslyckas, kopiera spårnings-ID:t när du rapporterar det.",
   "cd1b7f7fe4209f60": ["Reläet returnerade en oväntad HTTP ", ["status"], "."],
+  "df88d5f148111465": "Har varit offline ett tag, så dess T3 Connect-tunnel togs bort. Starta Robot Code på den datorn och uppdatera till den senaste versionen för att återansluta.",
   "2047a3b7ca77f365": "Kunde inte läsa in reläets DPoP-bevisnyckel.",
   "9516251633488486": "Tidsgränsen nåddes vid utbyte av reläets DPoP-åtkomsttoken.",
   "1860144bdea16f13": "Tidsgränsen nåddes vid listning av reläets miljöer.",
@@ -3352,6 +3401,8 @@
   "94e485621988ab44": ["Sökväg: ", ["path"]],
   "ff56417bdb195448": ["Miljö: ", ["environment"]],
   "d4c2ae84e841347e": ["Det här tar bort ", ["count"], " grupperade projektposter."],
+  "6b395775e978d95f": "De trådarna och eventuella arkiverade trådar tas bort från Robot Code. Leverantörssessioner behålls.",
+  "6e48035c2acc3d79": "Eventuella arkiverade trådar tas bort från Robot Code. Leverantörssessioner behålls.",
   "bebcd316dae945d9": "Det här tar bara bort projektposterna, inte filerna på disken.",
   "35dbd4fa0d95b57e": "Andra poster i det här grupperade projektet påverkas inte.",
   "0e54bead1984a4c7": "Den här åtgärden kan inte ångras.",
@@ -3612,6 +3663,7 @@
   "86fd5e56fce46f08": "Konfigurerad hook",
   "983f531acc51c3c2": "Varför får jag den här frågan?",
   "2f74dfe54d8347e3": "Full åtkomst hoppar över godkännanden, men en fråga-regel i agentens egna inställningar matchar den här åtgärden, så den frågar ändå. Ta bort eller begränsa regeln för att slippa de här frågorna.",
+  "3a3192b4f69b108a": "Full åtkomst hoppar över godkännanden, men agenten stannar ändå för några egna säkerhetskontroller som ingen inställning kan hoppa över, till exempel en radering vars sökväg den inte kan verifiera. Robot Code kan inte stänga av dem, så kontrollera begäran och godkänn den om den är vad du väntar dig.",
   "1c7d050a23500052": [
     [
       "count",
@@ -3851,11 +3903,19 @@
   "9993eae2878cea04": "Komprimerar kontext",
   "652d49a870f94e28": ["Kontexten komprimerades ", ["before"], " → ", ["after"], " token"],
   "16c02d4e869171fd": "Kontexten komprimerades",
+  "5ef0f0c490befdec": ["Nekad · ", ["label"]],
+  "dd7a0e610bf902ea": ["Stoppad · ", ["label"]],
+  "9853fc48123a72bc": ["Misslyckades · ", ["label"]],
   "72161971be7a78f6": "Kör kommando",
   "0ab0a23e9ef2d537": "Misslyckat kommando",
   "f1a5c9265c6696b0": "Avböjt kommando",
   "0e2fac3a29f00795": "Stoppat kommando",
   "88a050751d858e0e": "Körde kommando",
+  "07376fb60aafbb40": ["Nekad · ", ["path"]],
+  "fab434b13ad60559": ["Stoppad · ", ["path"]],
+  "ab679a5ba95bf9b2": ["Kunde inte skapa ", ["label"]],
+  "ff98175d9ea0ed3b": ["Kunde inte redigera ", ["label"]],
+  "2c35be7a859941f0": ["Skapar ", ["label"]],
   "c86bded629290a45": [
     [
       "count",
@@ -3938,7 +3998,6 @@
     ]
   ],
   "55be5bf2ac6ed38e": [["first"], " och ", ["second"]],
-  "b3b574a4fc90cc14": [["items"], " och ", ["last"]],
   "645318050ff9cf71": "Tanke",
   "fa44b4c161a9e427": ["Tanke (×", ["count"], ")"],
   "db156f54150910d9": [
@@ -5669,7 +5728,15 @@
   "b6696b946a92478c": [["name"], " (installation, när klar)"],
   "28876a1af0f91aaf": [["name"], " (installation)"],
   "88cabe9d3d76aa3c": [["name"], " (när klar)"],
+  "bc5b735e33e137ad": [
+    "Den här prompten är längre än ",
+    ["maxLength"],
+    " tecken, så Robot Code öppnade den inte."
+  ],
+  "1cef64036372c24d": "Den här prompten innehöll bara dolda tecken, så den kan vara skadlig. Robot Code öppnade den inte.",
+  "6ebc0052c1edcd4d": "Den här länken pekar på en pull request som Robot Code inte kan läsa.",
   "7e2a2a42f64ae9aa": "Den här länken har ingen prompt.",
+  "1314cf9348f5b36e": "Den här länken pekar på ett repo som Robot Code inte kan läsa.",
   "f6dd82054d2c8b75": [
     "När du stoppar skickar ",
     ["environment"],
@@ -6132,6 +6199,7 @@
   "6d29eb163aa86dc7": ["Går ut om ", ["duration"]],
   "33097b99f6ffff3b": "Filen är inte tillgänglig på den här datorn.",
   "5e082ee6394012c0": "Det gick inte att dra filen",
+  "2b72610cef09692c": "Versionerna matchar inte. Försök synka klienten och servern till samma Robot Code-version.",
   "5a9071da109c45cb": "Temafilen är inte giltig JSON.",
   "891e0ec4c7b45484": "VS Code-tema",
   "a7bcc4ed3e4e3383": "VS Code-temat har ingen ”editor.background”-färg, så det finns inget att bygga en palett från.",
@@ -6206,6 +6274,13 @@
   "71ef516a6e88d519": "Kunde inte läsa in DPoP-bevisnyckeln.",
   "3f9563182b529c14": "Kunde inte signera DPoP-beviset.",
   "ff1dd4ea3170126c": "Kunde inte kontrollera om reläklienten är tillgänglig.",
+  "eeba85d5cf87b718": [
+    "Robot Code kan inte installera reläklienten automatiskt på ",
+    ["platform"],
+    "-",
+    ["arch"],
+    "."
+  ],
   "d65253205c9f4a93": "Kunde inte bekräfta installationen av reläklienten.",
   "4a5bb477d80642f2": "Installationen av reläklienten avbröts.",
   "a5f4d16e788288fe": "Kunde inte installera reläklienten.",
@@ -6503,6 +6578,7 @@
   "a3bf0c85c10be78d": "Sidochattar kan inte starta sidochattar.",
   "809d0e3585ae77f9": "Subagenttrådar kan inte starta sidochattar.",
   "2bf8fbd744403f7e": "Sidochattar är inte redo än. Försök igen om en stund.",
+  "6efa10a498781e43": "Uppdatera den här miljöns Robot Code-server för att använda sidochattar.",
   "7ce4baaec52762dd": "Återgå till huvudfönstret för att starta en sidochatt.",
   "04c97ae61f290b83": "Sidochattar startar efter det första meddelandet.",
   "48b6684ebd5e0190": "Tillgängligt när trådens worktree har konfigurerats.",
@@ -6569,6 +6645,7 @@
   "7ad1ff3a368cfe88": "Ny tråd i...",
   "571ffaa4bc0b1432": "Ny tråd utan projekt",
   "9a9813c9ac981d18": "Triagera ett ärende",
+  "3e7e52a6fd5345b3": "En agent undersöker ett problem i Robot Code och hjälper till att skapa ett ärende",
   "f6386ab1adfc0f0a": "Sök i aktuell tråd",
   "0a11016604287688": "Sök på sidan i webbläsaren",
   "1e4799a24780496c": "Kopiera promptlänk",
@@ -6585,6 +6662,9 @@
   "5e80a98bcdfca4b7": "Öppna WSL-mapp",
   "62b66356b58cb841": "Öppna pull requests",
   "6e63446be265174c": "Öppna ärenden",
+  "6bd3bb698ceb4425": "Använd Robot Code i en annan app (MCP)",
+  "8bb7d82625a58927": "Robotik",
+  "36433db60206bc98": "Utvärderingar",
   "c4a57796810f295b": "Öppna arbetsflöden",
   "cb786d50180baabf": "Öppna användning",
   "43bf8f748f083289": "Fokusera nästa område i arbetsytan",
@@ -6893,6 +6973,7 @@
   "2c7dd1701c1e4878": "Leverantören sparade filinnehåll utan diff.",
   "7af7238975f15a8f": "Läser in kod...",
   "0b9f7b7a24d4faf3": ["Dator, ", ["label"]],
+  "c41eab423006ca7b": "Robot Code-miljö",
   "6f06b922ea9c03e7": "Datorn finns inte i den här appen",
   "ad68fc61081a248e": "Moln-VM",
   "4d1054ac404cc03d": "Linux/WSL",
@@ -7226,7 +7307,9 @@
   "809d74fd98dd8b0f": "Checka ut funktionsgren och fortsätt",
   "cfb1a85746fe42a4": "Stjärnmärker…",
   "567b7f461cf778d0": "Tack för stjärnan!",
+  "62cc2807001c756a": "Det hjälper verkligen Robot Code att växa.",
   "3c5be802ccc64b05": "Öppna GitHub",
+  "32acfd3c02c0bb69": "Gillar du Robot Code?",
   "99020a2649fd8ba8": "Ge oss en stjärna på GitHub och berätta det!",
   "0bd1b8f50cb4b363": "Stjärnmärk på GitHub",
   "a9c009ddc444e832": "Stäng",
@@ -7234,12 +7317,15 @@
   "ae659281075cedc6": "Ingen dator ansluten",
   "3ad17519c118edf8": "Slå på den igen eller anslut en annan dator.",
   "1fa714c0c7855545": "Dina agenter körs på din dator.",
+  "234c2748cdbd5d08": "Dina agenter körs på din dator. Starta Robot Code där först.",
   "0e2f68b7c6915c72": "Öppna Miljöer",
   "6b4bbecf3df324fa": "Försök logga in igen",
   "83be7aade7ff6360": "Inloggad",
   "ec21b232e0eacd4a": "Logga in",
   "665d27df5960e6b2": "Väntar på din dator…",
   "c65de112b48a66ed": "Lägg till parkopplingslänk",
+  "f4d30a902bbab70b": "Kör i din lokala kopia av Robot Code:",
+  "c8d3153ff8e72a06": "Bygg Robot Code från källkoden",
   "ba27e7c4e7a7e907": "Det gick inte att öppna filen med kortkommandon",
   "36c667ef3056f8c7": "Okänt fel när filen öppnades.",
   "72a2da9567734e5e": [
@@ -7561,6 +7647,7 @@
   "d71dae2d1974f886": ["Tryck på ", ["shortcut"], " igen för att avsluta"],
   "95edd468c7119d8f": "Kunde inte öppna vyn igen",
   "158a785cabe10dda": "Arbetsytepanel",
+  "be2af5efbacb6cff": "Webbläsarförhandsvisningar finns bara i skrivbordsappen Robot Code.",
   "0391227db64b87f9": "Terminalytor finns bara i en projekttråd.",
   "102c7f0fb471514a": "Filer är bara tillgängliga när ett projekt är öppet.",
   "f50dec606ae09c8d": "Diff är bara tillgänglig för servertrådar i Git-repon.",
@@ -7677,6 +7764,11 @@
   "a44c52a5872e5f6a": "Kunde inte kopiera uppdateringskommandot till urklipp.",
   "d301890d58e8e79d": "Urklipps-API:t är inte tillgängligt vid kopiering av omstartskommandot.",
   "2bf4d5fc40e2f0fa": "Kunde inte kopiera omstartskommandot till urklipp.",
+  "8f190ed00c9fd9dd": [
+    "Uppdatera Robot Code-skrivbordsapparna på ",
+    ["servers"],
+    "? De stängs och startas om på de datorerna."
+  ],
   "4b615738deb70c94": "Uppdatera alla",
   "fcd997c4fbc229c5": "Uppdateringskommandot kopierades",
   "8b21f11b7c0996f8": "Omstartskommandot kopierades",
@@ -7695,6 +7787,11 @@
     "` med samma underkommando och alternativ. Det här uppdaterar inte ett installerat t3-kommando."
   ],
   "bb3c0629dd10fa7b": "Kunde inte kopiera uppdateringskommandot",
+  "30a241e1c0f03c0d": [
+    "Uppdatera Robot Code-skrivbordsappen som kör ",
+    ["serverLabel"],
+    "? Den stängs och startas om på den datorn."
+  ],
   "791034d8f578b489": "Kopiera uppdateringskommando",
   "e57d9acafee56822": "Kopiera omstartskommando",
   "bbcecf4812943489": "Uppdatera",
@@ -8378,6 +8475,9 @@
   "d8b012879dd4aea8": ["Bildbilaga, ", ["name"], ", ", ["size"]],
   "c8cd74c7315ff2e9": ["Otillgänglig kontext, ", ["label"]],
   "37f1cbba3275d771": "Den här installationen använder rätt arkitektur.",
+  "a3f3c6a1318e65c7": "Den här Macen har Apple Silicon, men Robot Code kör fortfarande Intel-versionen under Rosetta. Ladda ned den tillgängliga uppdateringen för att byta till den inbyggda Apple Silicon-versionen.",
+  "3be619e39ba60599": "Den här Macen har Apple Silicon, men Robot Code kör fortfarande Intel-versionen under Rosetta. Starta om för att installera den nedladdade Apple Silicon-versionen.",
+  "8b70ff8462c2ddee": "Den här Macen har Apple Silicon, men Robot Code kör fortfarande Intel-versionen under Rosetta. Nästa appuppdatering ersätter den med den inbyggda Apple Silicon-versionen.",
   "58403ab5a809153d": [
     "Uppdateringen ",
     ["version"],
@@ -8414,6 +8514,12 @@
   "da7dbb06eb0521bc": "Uppdaterad",
   "1d45e88138b4a837": "Uppdatering redo att laddas ned",
   "f44a122983fb1952": "Uppdatering redo att installeras",
+  "65b627bb3441965a": [
+    "Installera uppdateringen ",
+    ["version"],
+    " och starta om Robot Code?\n\nPågående uppgifter avbryts. Se till att du är redo innan du fortsätter."
+  ],
+  "c6bfaa76c87c5730": "Installera uppdateringen och starta om Robot Code?\n\nPågående uppgifter avbryts. Se till att du är redo innan du fortsätter.",
   "592fa6b64e637926": "Automatiska uppdateringar är inte tillgängliga i den här versionen.",
   "21f3082feec7a4a3": "Uppdateringar är inte tillgängliga",
   "785d723afe13e35d": "Sök efter uppdateringar",
@@ -8539,6 +8645,18 @@
     "Den värden når ",
     ["label"],
     ", en annan dator. Lägg till den som en egen miljö i stället."
+  ],
+  "aadddd859bcc0a56": [
+    ["label"],
+    " kör Robot Code ",
+    ["serverVersion"],
+    ", men den här skrivbordsappen är ",
+    ["appVersion"],
+    ", och servern kunde inte ta emot parkopplingen. Starta om T3-servern på ",
+    ["label"],
+    " så att den kör ",
+    ["appVersion"],
+    " och försök sedan igen."
   ],
   "c491de1edb2de01a": "Logga in på T3 Connect för att ansluta den här miljön.",
   "1ffd2114f5398807": "T3 Connect-sessionen är inte tillgänglig.",
@@ -8713,6 +8831,7 @@
   "d13cfe60eca8e859": ["Skapade ", ["name"], " utan en första commit"],
   "9415847bb6dca558": [["error"], " Projektet finns i ", ["path"], "."],
   "6d9a543832f6486a": [["error"], " Det visas i sidofältet när den här klienten har kommit ikapp."],
+  "0a08b1fa4a151649": "Robot Code kunde inte lägga till projektet.",
   "fb68ae7ea4686b5e": "Anslut den valda miljön och försök igen.",
   "12c17fc60b42a941": ["Anslut ", ["environment"], " och försök igen."],
   "03a98c96b3759e56": [["title"], " i den aktuella miljön"],
@@ -8750,6 +8869,7 @@
     ["command"],
     " i en terminal på den datorn i stället."
   ],
+  "3f540f1e101abce0": "Robot Code kunde inte öppna en ny tråd.",
   "6e01e12de3f3f856": "Den här datorn kan inte starta trådar utan ett projekt.",
   "2154e532c4f5d9e7": "Startar felsökning…",
   "73a5d7d37a9886ae": "Trådåtgärder är inte tillgängliga",
@@ -8980,6 +9100,7 @@
     " för att ändra dess inställningar."
   ],
   "886648d451e3a22e": "Förhandsvisning finns bara i skrivbordsappen",
+  "687b2ba366f6cbee": "Öppna Robot Code i skrivbordsappen för att använda förhandsvisningen i appen.",
   "ea57f4b5a0a6b25f": [
     [
       "mode",
@@ -9150,6 +9271,16 @@
   ],
   "c54cc9c75db9dc58": "Godkänn bara en inloggning som du själv precis har startat.",
   "e9f4b93c4ec30453": "Inloggningskod",
+  "a8c1fed4bef8bcca": [
+    "Hämta en från Använd Robot Code i en annan app (MCP), Inställningar → Delning och åtkomst eller",
+    " ",
+    {
+      "t": "code",
+      "i": 1,
+      "c": "t3 auth pairing create"
+    },
+    " på den här datorn."
+  ],
   "49e3cf16b3ac3e5f": "Åtkomst",
   "9699d255b374e215": "Vad den får göra",
   "86f5769278f5fa4d": "Utöver endast läsning kan den starta, skicka meddelanden till och stoppa trådar, och ingen av dem kan köras med mer än det läge du väljer.",
@@ -9257,7 +9388,8 @@
   "d3287679a6193a80": "Körs",
   "2188eee8f81b0f51": "Öppna subagent",
   "b90e87f4b7125237": "Detaljer",
-  "16dc67f5429d8bae": "Bakgrundsarbete",
+  "d95c0ec500affcbd": "Dölj",
+  "a3a757da09429992": "Bakgrundsarbete",
   "cd4d7b3556bc9fdf": "Den inklistrade bilden har inte kopierats klart. Klistra in igen om en stund.",
   "3a630343c380cc91": "Terminalutdata kan inte läggas till i ett svar på en fråga.",
   "f18898795b277134": "Svara på eller stäng frågan först och lägg sedan till det i chatten.",
@@ -9987,9 +10119,6 @@
     " token"
   ],
   "5e304d3afa0b58f1": "Avbröts av en omstyrning",
-  "4e3942af3dfcf2dc": "Synkronisera minikartan med systemljudet",
-  "73b77a70fe8f8de2": "När minikartan visas följer den automatiskt allt ljud på enheten, inklusive samtal och aviseringar. Skärmåtkomst krävs för att starta. Videon stoppas omedelbart. Ljudet stannar på enheten och sparas aldrig.",
-  "823d3d690f50920d": "Det gick inte att starta synkroniseringen med systemljudet. Kontrollera behörigheterna för skärmen och systemljudet.",
   "a060187e70ab99ff": "Ny modell",
   "9c02cb24883723b8": "Ny",
   "6be60e9733a1cef6": "Ta bort från favoriter",
@@ -10209,10 +10338,13 @@
   "0a390286be34ef82": "Sparar",
   "aa48b4d278b7fae5": "Redigeras i inmatningsfältet",
   "49414ffb9aed57ab": "Ta bort från kön",
+  "dd8f599c8289832c": "Skickat av Robot Code",
   "ded43a280aed9f20": "Öppna tråd",
   "7635dd64bbbe10ec": "Öppna automatisering",
   "6f0e108a57a89d78": "Pull requests är inte tillgängliga",
+  "2391a8b0392842d7": "Uppdatera den här miljöns Robot Code-server för att bläddra bland pull requests.",
   "9d4dd7d1d3c2c1bf": "Ärenden är inte tillgängliga",
+  "74a4f0913fefe1a1": "Uppdatera Robot Code-servern i den här miljön för att bläddra bland ärenden.",
   "d11234c744676a1e": ["Visa ", ["label"]],
   "993dcd04611f9571": "Spara säkert",
   "c4e024a0269050de": ["Ta bort sidochatten ”", ["title"], "”?"],
@@ -10383,7 +10515,6 @@
       }
     ]
   ],
-  "84abaaf04253aea5": "Arbetet väntar på en ledig processor eller på disken, så agenterna går långsamt.",
   "74e11fa4858279e7": "Minne",
   "1c528b5b00db717f": [["available"], " tillgängligt"],
   "2a38ecc77815d9a8": "Agenterna väntar hela tiden medan systemet frigör minne.",
@@ -10949,6 +11080,7 @@
   "75cdbffdefbbae3a": "Ultrasnabbt läge på",
   "79c3a186139f8c86": "Snabbläge på",
   "a772b49a38a3db40": "Vad gick fel?",
+  "a908e45dfd6e304b": "Agenten läser Robot Codes loggar och källkod här och frågar innan den tillämpar en åtgärd eller publicerar något.",
   "b29e1856c4aab31f": "Den här datorn",
   "275a97b4af3c6482": "Kopiera kommando, för en terminal",
   "e7588632064e0364": "Kopierat",
@@ -11195,6 +11327,8 @@
   "8adb8d5bf0dd8021": "Datorns belastning",
   "65ffeb57c792abf4": "Härkomst och sidochattar",
   "be81ceabbb653b72": ["Redigerar ", ["label"]],
+  "0f8f5455c3cd666f": ["Skapade ", ["label"]],
+  "e33b2780c2056117": ["Redigerade ", ["label"]],
   "42f51f3ddf0d05fa": ["Söker på webben efter ", ["label"]],
   "d5e49858274cf431": ["Söker efter ", ["label"]],
   "d68b45e475008816": [["text"], " Mer i tråden."],
@@ -11304,6 +11438,7 @@
   "7622fc5f36567f48": "Ställ en sidofråga i en ny sidochatt",
   "fc03ea4f0b8998b7": "Samma som /side",
   "cdba0f49a3696806": "Starta en ny session; tidigare meddelanden förblir synliga",
+  "da957b042123237f": "Sammanfatta sessionens framsteg och agenternas resultat",
   "5b64e8bec77304dd": "Kör leverantörskommando",
   "e9be2b28ba668425": [["scope"], "-färdighet"],
   "574819fc38a37ad1": "Kör leverantörsfärdighet",
@@ -11497,6 +11632,7 @@
   "491887c4084c9d9a": "Kunde inte koppla från servern",
   "edf6969e56e3b571": "Det gick inte att koppla från.",
   "bc57fdef2cf44507": ["Servern ", ["environment"]],
+  "54758cc74588262c": "server",
   "d64269d2c1506700": "Dölj den här serverns trådar. Slå på den igen under Miljöer.",
   "b06850d51cab5711": [["environment"], " väntar på att godkänna den här enheten"],
   "a6528cf818473317": [["environment"], " återansluter"],
@@ -11545,6 +11681,7 @@
   "5f22769ea6e0ca23": "Mobilklienter",
   "e3fdf96d0915cc82": "Mobila enheter som får aviseringar från dina miljöer.",
   "fe4e834cd36123fe": "Inga mobilklienter",
+  "fd336fc349cbaf6d": "Installera Robot Code på telefonen och logga in på T3 Connect för att få push-aviseringar och liveaktiviteter.",
   "de111af2fe5653a6": "Kunde inte läsa in mobilklienter",
   "789f6d23627d33da": "T3 Connect-inställningar",
   "095fd3460c161958": "Den finns inte längre på ditt T3 Connect-konto.",
@@ -11727,9 +11864,21 @@
   "cc1b93a186ef9ecd": "Validerar den körbara filen",
   "3d8d39f959fa89d0": "Aktiverar installationen",
   "3b60fb128c3c1e17": "Installera reläklienten?",
+  "304d3c9f65c99c86": "Robot Code förbereder den här miljön för säker åtkomst via T3 Connect.",
+  "ba2ead02b48bd814": "Robot Code behöver reläklienten för att göra den här miljön tillgänglig via T3 Connect.",
   "6ea64dac7a097177": [["step"], " av ", ["total"]],
   "8ad71d41ce8a808e": "Förlopp för installationen av reläklienten",
+  "fe56a254bebbbaec": "Håll Robot Code öppet medan reläklienten installeras.",
   "0932e0330e2f409d": "Hanterad reläklient",
+  "0b618da728f09b3b": [
+    "Robot Code will download and install version",
+    " ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " locally."
+  ],
   "f042fc0f38af7e57": "Ladda ned och installera",
   "07aba5247a9f1d38": [
     "Länka T3 Chat Pro för upp till ",
@@ -11774,6 +11923,19 @@
   "be40f211fbbc30c2": "SSH-verifieringsfrågan misslyckades.",
   "525b4957642458df": "Den här SSH-verifieringsfrågan har gått ut. Försök ansluta igen.",
   "f76ea65218a25f9f": "SSH-verifiering krävs",
+  "7c1b8201e6e7a8cd": [
+    "Enter the password or verification code required by",
+    " ",
+    {
+      "t": "code",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    ". Robot Code passes your response to the local SSH process and keeps it in memory to reuse for this host. Robot Code does not write it to disk."
+  ],
   "1c26f62937f27d39": "SSH-nycklar kan ersätta ett lösenord, men servern kan fortfarande kräva en verifieringskod.",
   "542ef10ed251b050": "Vikkommandot fick timeout.",
   "f3e4e502366e1243": "Kunde inte ändra vikläge.",
@@ -12004,6 +12166,7 @@
   "b4a42c255cfd77b7": "Aviseringstext",
   "e17631514b1249e7": "Skicka",
   "abf353ad9fc0ef97": "Okänd",
+  "c4955b010c0c6a0a": "Frånkopplad",
   "0765135698602fa1": "Latitud",
   "36a71e4aa21e0b7a": "Longitud",
   "90487122b9954f87": "Platsförval",
@@ -12173,11 +12336,20 @@
   "56d3f4a265db57b9": "Uppdaterar…",
   "17b6d4a362afabc4": "Uppdatera filer",
   "3e7ac644de5ef747": "Sök filer",
+  "fa7de5b27d4622aa": "Öppna i ny flik",
   "c505637f45050dc1": "Öppna förhandsvisning",
   "9b06e8601b5b3727": "Kopiera omnämnande",
   "b0e67819483ba238": "Det gick inte att kopiera omnämnandet",
   "95acc5776c80a51d": "Öppna en chatt för det här projektet och försök igen.",
   "da538f16f19de0d3": "Läser in…",
+  "9533a27c98bd38bb": "Referensresultat",
+  "985b45f036d923e6": "Spela upp inspelning",
+  "27cfe63acdff2608": "Close recording",
+  "d48d7b60fc42b329": "Positionen saknas i inspelningen.",
+  "2d8b26dc9e89d676": "Kunde inte läsa in Rerun-inspelningen.",
+  "117bd7be8017fb11": "Inspelningen skiljer sig från det publicerade underlaget.",
+  "53b87033c6ba4739": "Verifierar inspelningen…",
+  "4601cdf8ee6d82b9": "Verifierad inspelning",
   "4a60f865b23293c1": ["Sök filer i ", ["projectName"]],
   "2a318dcf1e4415f9": [["error"], " Klicka för att försöka igen."],
   "2610f6db57c5e312": ["Filer i ", ["projectName"]],
@@ -12363,6 +12535,10 @@
   "8b66f7a0e87bdd36": "Anpassa bredd",
   "7a7a8dede71dc0db": "Sök i PDF",
   "00599d4c3d46849e": "Sök i filen",
+  "fa4a16f8edebf632": "Tillagt i chatten",
+  "d79bec055fd6c992": "Kommentar om inspelningen",
+  "fabc7c9420a5b1cc": "Kunde inte spara positionen i inspelningen.",
+  "09a33527993bc059": "Markeringen i inspelningen är för stor för att läggas till i chatten.",
   "c1c52ebba3cc943a": "Nästa matchande sida",
   "b2c0f3e7631946a4": "Läser in bild…",
   "d97b3b273277772c": "Anpassa bild",
@@ -12709,6 +12885,7 @@
     " den adressen. Varje app behöver fortfarande ditt godkännande."
   ],
   "0433d09e488ada99": ["Anslut till ", ["environment"], " först."],
+  "70f6ee197071776c": ["Uppdatera Robot Code på ", ["environment"]],
   "77270e69fabec88c": ["Den här enheten behöver behörigheten Visa relä på ", ["environment"], "."],
   "a9698336bd4db2c3": ["Åtgärd: ", ["fix"]],
   "36416b5a3acb3ea3": ["Aktivera T3 Connect för ", ["environment"]],
@@ -12743,6 +12920,14 @@
   "9ec433045537acfc": "Kontrollera igen",
   "88f60e3d23ebcdd8": "Kontrollerar T3 Connect…",
   "5492129175e04f8d": "Ditt T3 Connect-konto har slut på tunnlar.",
+  "0c4683849a56de76": [
+    "Restart Robot Code on ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "."
+  ],
   "82b53d699f86a160": "Vilken app?",
   "9df5ffc1581d2291": "Något annat…",
   "075d29f5f2849178": "Appar som kräver ett eget klient-ID kan inte ansluta.",
@@ -12830,6 +13015,7 @@
   "4c55f95d7bf70897": "Kunde inte läsa inställningarna",
   "a88b5d1676f9a308": "Ansluter fortfarande",
   "a57764994115b134": "Dina sparade inställningar kunde inte läsas in.",
+  "138f64e8b4703180": "Robot Code kunde inte bekräfta den här arbetsytan.",
   "cc423ba542c74378": "Läs in igen",
   "148cf2b3cf1dc68a": "Urklipps-API:t är inte tillgängligt när inloggningskoden kopieras.",
   "462408c0af7ee994": "Det gick inte att kopiera inloggningskoden till urklipp.",
@@ -12979,6 +13165,7 @@
   ],
   "7f07dbeb56cf7789": ["Kunde inte kontrollera projekten igen. ", ["error"]],
   "37594e7aadec2c39": "Telefon",
+  "56c27e765ffcb468": "Bygguide för Robot Code på mobilen",
   "d555ef79e7e50037": "Kontrollera T3 Connect",
   "13cf23e550bff7c3": "T3 Connect är på, men appen kan inte nå den här datorn.",
   "2a87380f9cfca8b4": "Inloggad. Dela den här datorn så att appen kan nå den.",
@@ -13028,6 +13215,7 @@
   ],
   "e91952ce5869d80c": "nu",
   "216ab7514aea1d61": "Starta utan agent",
+  "408d3df53e099761": "Användningsdata och hur du väljer bort insamlingen",
   "3ea437f214bc0c1d": "Tillbaka",
   "f77d000c0710f066": "Aktivera",
   "867aad9fa51d58df": "Konfigurera alla",
@@ -13068,6 +13256,8 @@
     },
     "-historik"
   ],
+  "af78d4108bf18092": "Använd Robot Code på telefonen",
+  "006a99b30c707357": "Skanna för att öppna bygguiden för mobilen.",
   "1b4364ef89b07f35": "Kunde inte kontrollera T3 Connect.",
   "7b10d40dd15938e5": "Din telefon kan nå den här datorn. Logga in i appen med samma konto.",
   "8330812e7b81f020": "T3 Connect är på för den här datorn. Logga in i appen med samma konto.",
@@ -13170,6 +13360,7 @@
   ],
   "ea8745cfdf25286d": "Rensa cookies",
   "2f7b5572591cd41e": "Rensa cache",
+  "f0d96425168b7f13": "Förhandsvisning finns bara i skrivbordsappen Robot Code.",
   "4c3c081c81a78125": "Parkoppla den här klienten igen med förhandsvisningsåtkomst för att styra webbläsarförhandsvisningar.",
   "62b5ae473fdf126c": ["Ta bort ", ["url"], " från historiken"],
   "88520f583bd9918c": "Dölj detaljer",
@@ -13238,6 +13429,7 @@
   "b0a1af4e89b4e8f3": "Kunde inte fånga det valda elementet",
   "41ac21fdaa637d6d": "Anteckningen behölls utan skärmbilden.",
   "9549a160004549ab": "Sidan lästes inte in. Välj är inte tillgängligt förrän sidan har renderats",
+  "8b768b0144baf8b8": "Den här fliken är öppen i skrivbordsappen Robot Code.",
   "f106196e1bc1a00a": "Det gick inte att bryta ut förhandsvisningen",
   "0e3e43dd1a4b9723": "Svävande webbläsarförhandsvisning",
   "8e68e7854bab1b9f": "Stäng utbruten förhandsvisning",
@@ -13268,14 +13460,34 @@
   "38227f5b6b4c543f": "Öppna den här prompten",
   "167cf684e9d85641": "Den öppnas som ett utkast. Ingenting körs förrän du trycker på Skicka.",
   "7c0f0bd5e505a698": "Öppna den här tråden",
+  "34cb062d3dd072f8": "Den öppnas i Robot Code om du är ansluten till datorn den körs på.",
   "cbc73ea0c2e9b6cb": "Öppnar en av dina trådar.",
   "368639f5fb5b6e49": ["Pull request ", ["pullRequest"]],
   "b70691c3397cbb6f": ["Repo ", ["repository"]],
   "cd186c9e57ca07aa": ["Modell ", ["model"]],
+  "5e87a7e5d4d43d71": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [
+          "Robot Code tog bort ",
+          ["count"],
+          " dolt tecken. Läs prompten innan du skickar den."
+        ],
+        "other": [
+          "Robot Code tog bort ",
+          ["count"],
+          " dolda tecken. Läs prompten innan du skickar den."
+        ]
+      }
+    ]
+  ],
   "0dbc4480080a386e": "Öppna i appen",
   "60abb7032bfcfda5": "Öppna i skrivbordsappen",
   "74da45ffb53c3ab1": "Den här prompten hade dolda tecken och kan vara skadlig",
   "2053d7c11214c657": "Fortsätt här",
+  "8cfcbb191d95c43a": "Skaffa Robot Code",
   "d2e48075c05360e5": "Kom ihåg mitt val",
   "f3498c9e655a4498": [
     "Länken bad om ",
@@ -13290,6 +13502,7 @@
     " inte erbjuder här, så dess standardmodell används."
   ],
   "4b20f4873b1cf837": "Ingen av dina datorer kan starta en tråd utan projekt just nu.",
+  "90cc1a9abb35f4e9": "Den här datorn kan inte klona från en länk. Uppdatera Robot Code på den eller klona repot från kommandopaletten.",
   "d15324f768b3e25e": "Kloningen startade, men projektet dök inte upp.",
   "59be9c259fa76f57": ["Klonar ", ["repository"]],
   "1fe57bd1a1dcff23": "Öppna länken igen när kloningen är klar.",
@@ -13510,6 +13723,12 @@
       }
     }
   ],
+  "8ee720af9d54a762": "Förhandsvisning saknas",
+  "21143872c444ccc5": "Det gick inte att läsa in artefakterna",
+  "8a1f9bbe21d7c3c8": "Föregående",
+  "5eb8c8980296dbfb": "Nästa",
+  "c317fa79a76d4963": "Källkod",
+  "552a619e54d5a384": "Inga artefakter för den här versionen",
   "92bb23bf0e906311": ["Den här grenen är inaktuell jämfört med ", ["baseBranch"], "."],
   "03183bdbc98d63e5": [
     [
@@ -13888,6 +14107,7 @@
   "024ec064a9f0b185": "Guide",
   "74e3163daa24f352": "Tidslinje",
   "260d3f90ee2189e8": "Kod",
+  "fbbc0fcfaa7c13a2": "Artefakter",
   "2b93a48530141456": "Kunde inte kopiera utcheckningskommandot",
   "3024842038c65a19": [
     "Urklipps-API:t är inte tillgängligt vid kopiering av referensen till ",
@@ -14688,6 +14908,9 @@
   "d68811ce81b1937b": "Väntande",
   "bffbde386696893e": "Kunde inte spara beskrivningen",
   "0ef3723cf80d8aa9": "Kunde inte spara kommentaren",
+  "1efd8892c8bc247d": "Öppna inspelningen",
+  "473478efd7d0357b": "Kommentera inspelningen",
+  "d9e8ffe9b3a12b96": "Close recording",
   "ee7d53813ea9aa39": "Öppna kommentaren på värden",
   "bc8ccbc339c3b31e": [
     [
@@ -14971,6 +15194,7 @@
   "a29603c0eaad2794": "Sök pull requests eller label:bug",
   "15ee8bc75c1646fe": "Välj en pull request först",
   "73b5306b70c02abc": "Läser in pull requests…",
+  "8768297cbb4bdd26": "Uppdatera dina Robot Code-servrar för att bläddra bland pull requests.",
   "afacf4f25b6a2a2a": [["error"], " Visar de senast inlästa pull requests."],
   "0dbb6316a2cd3f42": "Uppdaterar pull requests",
   "46980a32845968e2": "Läser in fler",
@@ -15290,6 +15514,16 @@
   "f52752fa2ecef485": "Aktuell",
   "1def7da6605df6de": "Senaste trådar",
   "8e36744e6d4d7f62": "Släpp för att öppna",
+  "3c2275aa319b9998": ["Livevy för ", ["robot"]],
+  "ca53520d91fe56b5": "Det gick inte att öppna liveströmmen.",
+  "b50c3d2e7811ff78": "Väntar på liveströmmen…",
+  "181d324d73d09ce3": [
+    "Robotens brygga måste vara igång och leverera Rerun ",
+    ["version"],
+    " på en adress som den här enheten kan nå."
+  ],
+  "3223d7f6d17b1456": "Stäng livevyn",
+  "da6816afcd536244": "Inga projekt med åtkomst till robotik är tillgängliga.",
   "8ea93270a64cab1d": "Sök i projektets innehåll…",
   "3a69e037cacc240b": ["Sök i filinnehåll i ", ["project"]],
   "add8167a1410648f": "Matcha versaler/gemener",
@@ -15769,6 +16003,8 @@
   "cd5e05a529847cb4": "Kunde inte öppna Systeminställningar. Försök med Tillåt igen.",
   "47fc369e9a4a7dd4": "Full skivåtkomst",
   "a7d90441942c4c42": ["Läs cookies från ", ["browser"], " för den här importen."],
+  "52ef93d7391b8654": "Åtkomst krävs fortfarande. Avsluta och öppna Robot Code igen om du precis tillät det, och försök sedan importera igen.",
+  "cf0e99c1f300b46b": "Om åtkomsten inte uppdateras efter att du har tillåtit den, avsluta och öppna Robot Code igen och försök sedan importera igen.",
   "e4955b221bd7c8ed": "Du har nått gränsen för profiler. Välj en befintlig profil att importera till.",
   "85ad4f28189b521f": "Från",
   "d61bde17529b8cf1": "Till",
@@ -15845,6 +16081,22 @@
     " är öppen, så dess cookies kan inte läsas än. Avsluta den och fortsätt sedan."
   ],
   "33e46d95a6e43975": "Jag har avslutat den",
+  "ff511b1864bac255": [
+    "Let Robot Code read ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    "’s cookies"
+  ],
+  "be7c1c8a3ad77200": [
+    "To import cookies from ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    ", Robot Code needs Full Disk Access. Turn it on in System Settings, then come back to finish the import. You can revoke it again once the import is done."
+  ],
   "defcbc970d66a405": [
     "Importera från ",
     {
@@ -15894,6 +16146,7 @@
   "23c1cb8450787fa4": "Förbereder ändringar…",
   "e5303c69b96c06dc": "Granska ändringar",
   "c2ab637b0bf64772": "Ansluter till ditt skrivbord…",
+  "73f680ad631f13f7": "Starta om Robot Code för att slutföra anslutningen av ditt kortkommando.",
   "85474a0da7454f91": "Använd skrivbordsmiljöns inställningsfil för kortkommandon. En anpassad --config eller NIRI_CONFIG kan ändra dess plats.",
   "b62fb1454a000d47": "Använd skrivbordsmiljöns inställningsfil för kortkommandon. På Omarchy använder du din egen bindningsfil, inte dess standardfil.",
   "1fea9b88e86bfcea": ["Säkerhetskopia: ", ["path"]],
@@ -15907,8 +16160,10 @@
   "256a718904049152": "Kortkommando",
   "8e69f303e7e62311": "Tryck på ditt kortkommando. Esc avbryter.",
   "8ab8ef3dc5c9ccbe": "Bara de här ändringarna sparas. Vi behåller en säkerhetskopia.",
+  "237ad4e08aa697c8": "Låt Robot Code läsa dina skrivbordsinställningar. Du granskar eventuella ändringar här innan de sparas.",
   "0f3ce8b38a3b806f": "Felsökning",
   "b472a7b2482b54bf": "Inställningsfil",
+  "3a78355848597cab": "Robot Code läser också alla filer som den här filen inkluderar.",
   "527020f2ae8b43af": [
     "Länkad till ",
     {
@@ -15921,6 +16176,15 @@
   "e1fcc4b74faaae02": "Ta bort kortkommando…",
   "efa55bbb1d3aa45e": "Granska ändringar",
   "3e02b74615e20d82": "Manuell konfiguration",
+  "425cb6850f1fdbe8": [
+    "Turn capture off in Robot Code to stop it. Remove the shortcut from",
+    " ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " to free up the keys."
+  ],
   "4bf700ad94c0c486": "Jag har lagt till kortkommandot",
   "cfbbe439fd61d6dd": "ChatGPT-konto att ansluta",
   "b0f535667fb1e651": "Återanslut ChatGPT",
@@ -15929,6 +16193,7 @@
   "647aa17e2ff223b1": "Ta bort anslutning",
   "182883a609f139c2": "Fortsätt med ChatGPT",
   "6b9b6ebc5d641bc1": "Ditt ChatGPT-abonnemang är anslutet",
+  "40aa1a3205fd9ef9": "Kvalificerad användning i Robot Code använder ditt ChatGPT-abonnemang. Hantera din delade användning och eventuella kreditinställningar i ChatGPT.",
   "9fab133b45263f32": [
     {
       "i": 1,
@@ -15943,6 +16208,12 @@
   "e2965944edd98775": "Kunde inte installera t3",
   "53d25c6a8148e181": "Kunde inte ta bort t3",
   "c5e4d388ae5d901d": "Kunde inte lägga till t3 i PATH",
+  "3f3afb140fde4823": [
+    "En annan t3 i ",
+    ["path"],
+    " körs först i en ny terminal. Ta bort den för att använda Robot Codes."
+  ],
+  "52ace2389371f043": "Kör Robot Codes CLI som `t3` från valfri terminal.",
   "497204e7b2dfae2d": ["Installerad i ", ["path"], ". Öppna en ny terminal för att använda den."],
   "08a21c563e58a6e1": [
     "Installerad i ",
@@ -16051,7 +16322,10 @@
   "73e395d4cb08ad28": "Installerar Codex.",
   "2d911c334e9f2a0d": "Kontrollerar Codex.",
   "cbbe7293960a5d6f": ["Använder ditt installerade Codex · v", ["version"], "."],
+  "97a2ab80310d2dff": ["Hanteras av Robot Code · v", ["version"], "."],
   "ce84e0c74d921247": "Använder ditt installerade Codex.",
+  "a48a3fac21d2b4c5": "Hanteras av Robot Code.",
+  "b7f563d43bfaa385": "Robot Code laddar ned och hanterar Codex åt dig.",
   "66f98835467ce801": "Slutför inloggningen...",
   "222f13f4adfb81ed": ["Fortsätt som ", ["email"], " hos OpenAI."],
   "ba40572040ee5f0f": "Slutför inloggningen i webbläsaren.",
@@ -16072,6 +16346,7 @@
   "06356117a40f80ea": "Återanslut konto",
   "564d9e9e3de4ea8d": "Kunde inte läsa konfigurationsstatusen för Codex. Återanslut och försök igen.",
   "9a12ec418f919ea5": "Sökväg till binärfil",
+  "52fc6b0b0df01951": "Vald av Robot Code.",
   "5154ad8f04662671": "Sökväg till Codex-binärfilen",
   "3dade534f028d632": "Kunde inte läsa sökvägen till körmiljön",
   "9fe8ab688d5a67b8": "CODEX_HOME-sökväg",
@@ -16093,6 +16368,7 @@
     },
     "."
   ],
+  "627821b67df9d29c": "Om inloggningen inte återvänder till Robot Code, klistra in URL:en från den sista localhost-sidan.",
   "90f46dbf8782cfde": "Anslut",
   "2c2103f711ffceb5": "Prova att logga in i webbläsaren",
   "f2400365e53495c3": "Andra sätt att ansluta",
@@ -16237,6 +16513,7 @@
   "4b3ae2362abf9fda": "WSL-backend",
   "40054beb65cb31c5": "(standard)",
   "d239ed7c6e542da6": "Endast WSL",
+  "c7c3befb5dafbb16": "Kör bara WSL-backenden. Robot Code startar om när detta ändras.",
   "ba3bf51fa2a6ae22": "Kör endast WSL",
   "6a8d63ab52d247dd": "Använd Tailscale Serve för att exponera den här backenden via en HTTPS-URL i MagicDNS.",
   "98d6a6eacdf5ff2b": "Aktivera Tailscale HTTPS",
@@ -16259,6 +16536,8 @@
   "a353886ba6693ab7": "Auktoriserade klienter",
   "320abbac2c297ca3": "Aktivera nätverksåtkomst?",
   "e3f8e8aa11137a18": "Inaktivera nätverksåtkomst?",
+  "c975b47322fd5c7e": "Låt dina andra enheter ansluta till Robot Code via nätverket. Parkoppla enheter för att ge dem åtkomst. Robot Code startas om.",
+  "e37fae57d15af46e": "Enheter som är anslutna via ditt lokala nätverk kopplas från. Befintliga tunnlar, som T3 Connect eller Tailscale HTTPS, fortsätter att fungera. Robot Code startas om.",
   "cbe80eca0e698d0a": "Starta om och aktivera",
   "2628614d596fcd69": "Starta om och inaktivera",
   "a2d5eb6f5a1d67ea": "Stänga av WSL och byta tillbaka till Windows?",
@@ -16267,7 +16546,12 @@
   "25514bc3306419ab": "Starta WSL-backenden",
   "05274816cd0b8669": "Köra bara WSL-backenden?",
   "c3e67c8230a47a12": "Aktivera Windows-backenden igen?",
+  "5b1c01062ec704ee": "Robot Code startar om med Windows-backenden. Trådar och projekt som öppnats mot WSL finns kvar säkert i distributionen och blir tillgängliga igen när du aktiverar WSL igen.",
+  "d7edba8cd21247f7": "WSL-backenden stoppas. Trådar och projekt som öppnats mot WSL finns kvar säkert i distributionen, men de är inte tillgängliga i Robot Code förrän du aktiverar WSL igen.",
+  "ed0826264cb518ca": "Robot Code startar om WSL-backenden på den nya distributionen. Sessioner som fortfarande körs på den nuvarande distributionen avbryts.",
   "bf5ef5a44a36a059": "Köra WSL-backenden parallellt med Windows-backenden, eller stoppa Windows-backenden och bara använda WSL? Du kan ändra det senare i Inställningar.",
+  "33b18abd4499b5b5": "Robot Code startar om och startar bara WSL-backenden. Dina projekt på Windows-sidan är inte åtkomliga förrän du stänger av det här igen.",
+  "1c19e2e9ad165582": "Robot Code startar om och startar Windows-backenden igen parallellt med WSL.",
   "033c5775e5fb5b00": "Använd endast WSL",
   "c920939b5c6dd8af": "Kör båda backendarna",
   "81c78109f4ae0e38": "Byt till Windows",
@@ -16297,8 +16581,10 @@
   "5efa21c55ba2ac54": "Den här anslutningen kan skapa åtkomstlänkar men kan inte visa auktoriserade klienter.",
   "40335d08877bc746": "Tillämpar…",
   "84fc63fcbcce915e": "Inaktivera Tailscale HTTPS?",
+  "5e0f25be9cc656c0": "Robot Code startar om den lokala backenden utan Tailscale Serve.",
   "336b538d6e55ed78": "Startar om…",
   "cd7ad8d91a063d09": "Konfigurera Tailscale HTTPS?",
+  "125cd0c28485305d": "Robot Code startar om den lokala backenden med Tailscale Serve aktiverat och ber Tailscale att vidarebefordra HTTPS-trafik till den här backenden.",
   "2a0148ea9068a814": "HTTPS-port",
   "7f4f2ba57d3d1c76": "Ange en port mellan 1 och 65535.",
   "82af9c66caf2f40c": "HTTPS-slutpunkt",
@@ -16330,7 +16616,9 @@
   "60edca873aeab5aa": "Databaserna håller fortfarande utrymme som frigjorts av historikrensning. Kör kommandot på varje dator för att återta det. Det startar om bakgrundstjänsten. Avsluta skrivbordsappen först om den är värd för miljön.",
   "63e94f9165c2d8be": [["amount"], " på ", ["environment"]],
   "5e566004b35a229c": ["Återtar ", ["amount"], " på ", ["environment"]],
+  "69b03cda4a8ed7c7": ["Robot Code där startar om och är tillbaka om cirka ", ["minutes"], " min."],
   "891e6a0042a5823d": ["Kunde inte återta utrymme på ", ["environment"]],
+  "7a7a3977d9ca4646": ["Startar om Robot Code där. Det är offline i cirka ", ["minutes"], " min."],
   "127d03b4d22e1c7e": ["Senaste försöket misslyckades: ", ["reason"]],
   "2b083cdcf213ce2f": "Återta",
   "32441d85d8403ba4": "Kopiera kommando",
@@ -16346,6 +16634,19 @@
       "v": "v"
     },
     "?"
+  ],
+  "5624888547357e99": [
+    "Robot Code on ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " stops, rebuilds its database, and starts again. It will be offline for about ",
+    {
+      "i": 2,
+      "v": "v"
+    },
+    " min. Running agents stop when it restarts."
   ],
   "c56b618d212bf018": "Starta om och återta",
   "2f712bd044f73b7d": "Kontrollerar miljöer…",
@@ -16934,6 +17235,9 @@
   "82af8a0e0d14fc69": "Anpassad sök-URL",
   "31d7676b713825e4": "Använd %s där söktermerna ska stå.",
   "a34a786b38317a5a": "Ange en http- eller https-URL som innehåller %s. Sökningar använder DuckDuckGo tills dess.",
+  "60370652109bb663": "När du klickar på en länk till en pull request öppnas den i Robot Code. Stäng av för att öppna länkar till pull requests som vanliga länkar, hos din Git-värd.",
+  "8c31719480eb1af0": "Återställ Öppna pull requests i Robot Code till standard",
+  "27e89072d73dbfdf": "Öppna pull requests i Robot Code",
   "62017ef7b25bf4cd": "Enhetsinställningarna sparades inte i alla miljöer",
   "1fa14cc049b3d8bc": ["Kunde inte uppdatera ", ["environments"], "."],
   "b54d5742ca89d371": "Uppdatera",
@@ -17160,6 +17464,7 @@
   "0d1271defa812dae": "Öppna keybindings.json",
   "ba861fd9cbf4595e": "Anslut en miljö för att ändra kortkommandon.",
   "d2579ef5c9a5da83": "Den här anslutningen kan visa kortkommandon men inte ändra dem.",
+  "6abf14d90fe3bf8f": "Robot Code känner inte igen det här villkoret än. Det kan ändå sparas, men det kanske inte matchar om inte körmiljön tillhandahåller det.",
   "be1f3ea0fa490562": "Den senaste matchande bindningen vinner när båda villkoren kan gälla.",
   "bc73d7a0c9ccc021": "Rätta uttrycket ovan för att fortsätta redigera visuellt.",
   "7189314b73d9fe61": "Ej tilldelat",
@@ -17171,6 +17476,8 @@
   "67b629d0f2dcabdb": "När jag ber om det",
   "7649181bd2173f19": "Automatisk",
   "a0027242afc82925": "Agenter skickar ingen återkoppling till T3-teamet.",
+  "a7cdfc9abc4aea88": "När du ber om det visar agenter en kort rapport om Robot Code och skickar den till T3-teamet om du godkänner den.",
+  "0e1e4e082d703496": "Agenter rapporterar även problem med Robot Code som de själva stöter på, till exempel ett T3-verktyg som misslyckats.",
   "9d32746c0e493ffb": "Beta",
   "305873990baf4738": "Gruppera trådar i sidofältet i projektmappar. Fästa trådar ligger överst, och Snoozade och Klara ligger under mapparna.",
   "36cb362e5532a52c": "Stäng av enkelt sidofält",
@@ -17212,6 +17519,24 @@
       "c": "Delning och åtkomst"
     },
     ". Om du stänger av det stoppas alla gästlänkar."
+  ],
+  "a9b2e7a9b01ca14a": [
+    "Låt enhetspanelen hyra simulatorer och emulatorer från din egen",
+    " ",
+    {
+      "t": "a",
+      "i": 1,
+      "c": "Simlock"
+    },
+    "-",
+    "pool, tillagd under",
+    " ",
+    {
+      "t": "Link",
+      "i": 2,
+      "c": "Enheter"
+    },
+    ". En alfaversion som kan ändras eller sluta fungera. Robot Code installerar aldrig Simlock."
   ],
   "3836976622328d61": "Vad agenter här får göra där",
   "b20c269e7ad96f42": "En agent får aldrig mer åtkomst där än sitt eget läge här. Utan full åtkomst kan den bara ändra trådar som den här länken startade, inte den datorns egna trådar, projekt eller inställningar.",
@@ -17299,6 +17624,7 @@
   "03860d65c4052ab5": "Kontrollerar vilka datorer som redan är länkade…",
   "6ae265d3fb660da8": "Kunde inte läsa in länkade miljöer",
   "0b6c86f601844b68": "Inga länkade miljöer",
+  "7a41632da5782cb8": "Länka en annan dator som kör Robot Code, till exempel en VPS, så att agenter här kan starta och styra trådar där.",
   "193ef0f7d070bed2": [["via"], " kunde inte hämta en parkopplingskod från ", ["target"]],
   "bd3cdefd7c725f7f": "Ange dess adress och en parkopplingskod därifrån i stället.",
   "0e731b3862330fb5": "Kunde inte länka miljön",
@@ -17323,6 +17649,11 @@
     " avslutas också om den svarar."
   ],
   "0c2beb684fd0c722": [["label"], " svarade inte"],
+  "a755f72912635b9a": [
+    "Återkalla ”Robot Code · …” under Delning och åtkomst på ",
+    ["label"],
+    " för att avsluta sessionen där också."
+  ],
   "135dc50eb50cd920": "Kunde inte glömma länken",
   "130e51beb6cf5aad": "Länka en miljö",
   "122c3e355699e69d": "Agenter här kan sedan starta, skicka meddelanden till och vänta på trådar där. Den visas under Auktoriserade klienter i miljöns Delning och åtkomst, där den kan återkallas.",
@@ -17339,10 +17670,13 @@
   "0437f14dc850d81d": ["Belastningsinställning för ", ["environment"]],
   "a49a651079f9664d": "Nya trådar i delade projekt startar på den dator som har mest ledig CPU och minne, viktat efter varje dators inställning.",
   "eee9cceb562f819c": "Det gick inte att ändra inställningen.",
+  "40bdff911abdcedc": "Kör agenter på den här datorn. Stäng av för att bara använda Robot Code med fjärrmiljöer.",
   "6dae9abc78e31699": "Avstängd. Agenter körs bara i fjärrmiljöer.",
   "c876a52d35e9bda6": "Lokal miljö",
   "98f22d2462790e6b": "Stänga av den lokala miljön?",
   "b0923967c1b81c03": "Aktivera den lokala miljön?",
+  "8335b6cf100dee0d": "Robot Code startar om utan att köra en server på den här datorn. Agenter och terminaler som körs här stoppas, och andra enheter kan inte längre ansluta till den här datorn. Dina projekt, din historik och dina fjärrmiljöer påverkas inte.",
+  "494fc2cb9ecf307a": "Robot Code startar om och börjar köra en server på den här datorn igen.",
   "ad4c0dc7cb149010": "Starta om och stäng av",
   "6cf55bab5d92fa90": "Starta om och aktivera",
   "46d479d1b152442f": [["server"], " sparades"],
@@ -17424,6 +17758,7 @@
   "7dbd7e8943e8931f": "Öppnar mikrofonen…",
   "efa31f38b611e912": "Kunde inte spela upp inspelningen. Försök spela in igen.",
   "9c44d877725e13a7": "Anslut till din server från din telefon eller surfplatta.",
+  "99540278b053e757": "Bygguide för mobilen",
   "8f3543ce0f2efc8f": "Aviseringar kräver en webbläsare som stöds via HTTPS, eller skrivbordsappen. Endast ljud är fortfarande tillgängligt.",
   "ef17f1556922239b": "Aviseringar är inte tillgängliga i den här webbläsaren. Endast ljud är fortfarande tillgängligt.",
   "9ee6f063bf6f5ed6": "Tillåt aviseringar i webbläsarens eller systemets inställningar och välj sedan det här alternativet igen. Endast ljud är fortfarande tillgängligt.",
@@ -17575,6 +17910,12 @@
     " till. Fortsätt skriva för att begränsa listan."
   ],
   "f08b0edca3adb547": "Den här anslutningen kan inte bläddra bland mappar. Ange en absolut sökväg.",
+  "502220068fe78511": ["Robotik · ", ["environment"]],
+  "2bcd37cf8c5129c5": "Dölj robotikpanelen",
+  "f2e460e3f675f3a9": "Öppna robotikpanelen",
+  "ed47c80639708b78": "Kunde inte uppdatera robotsessionen.",
+  "9c4efb32c16c7a31": ["Registrera robotar i ", ["file"], " på miljöns värddator."],
+  "d98a41c47d07d4fc": "Avsluta sessionen",
   "0aed6e958d5fffcd": "Kunde inte spara grupperingsregeln",
   "15acc9e2fc4d0919": ["Grupperingsregel för ", ["path"], " på ", ["environment"]],
   "078a838cc1bfe7d2": ["Standard (", ["mode"], ")"],
@@ -17690,6 +18031,32 @@
   "dee7577532a78229": "Byt konto",
   "8be9d7f3874364ef": "Försök logga in igen",
   "54696ff0d5fe1b8e": "Anslut",
+  "f94d66ed3842cfe9": "Kunde inte uppdatera den hanterade processen.",
+  "4d6bafe7847892ce": "Arkiverade körningar",
+  "567357ae33e3659a": "Aktuella körningar",
+  "1626f443fa02e6cf": ["Se till att ", ["name"], " körs"],
+  "780bffac04dc2139": ["Ange godkända processer i ", ["file"], " på miljöns värddator."],
+  "ad17cd9060bc35ae": "Inga arkiverade körningar.",
+  "11fa54fea9d81885": ["Startad ", ["time"]],
+  "73fd16a10f336c41": ["Konversation ", ["id"]],
+  "46bc53140a0f7bb3": "Robotar",
+  "69aea4b5e6bd2562": "Läser in robotar…",
+  "af79b13d8392fced": "Robotregistret är inte tillgängligt.",
+  "9ee11f76b84e278a": "Inga robotar har konfigurerats för det här projektet.",
+  "7514c9c547e5e5cf": "Livevy",
+  "965c943eed7e2529": "Processer",
+  "0b8c80a684b7fb26": "Processdefinitionerna är inte tillgängliga.",
+  "da8e948098b71362": "Läser in processer…",
+  "fb9ff188e2b3c311": "Processer är inte tillgängliga i den här miljön.",
+  "98de91350a7e7274": "Det finns inga hanterade processer för det här projektet.",
+  "7f41545dc72a20ff": "Loggar",
+  "bd90fd96c98e9c6f": "Starta om",
+  "6780df75f1caf63b": "Newest",
+  "34b440f7dd401997": "Äldre",
+  "a2bd57a93b0033d5": "Läser in loggar…",
+  "755cd3578dd6fa7e": "Loggarna är inte tillgängliga.",
+  "9aa26fe0aa4b2baa": "Äldre loggutdata har tagits bort.",
+  "9315f3f5d8e6c334": "Det finns inga loggutdata än.",
   "71aecae4e088c882": [
     "Logga ut från ",
     ["provider"],
@@ -17772,6 +18139,10 @@
   "9cd256a649ccf009": "Användningsåtkomst",
   "8b47a54db7cec7b7": ["Användningsåtkomst för ", ["provider"]],
   "35ec87449559ba42": "Konfiguration",
+  "e4a8231595b1df3b": "Underlag",
+  "e6cc01b243ec27c5": "Resultatet saknas eller så stämmer innehållet inte längre överens med dess ID.",
+  "2b340bdaa64be7bd": "Referenskörningen är inte tillgänglig",
+  "38617e808aa79a15": "Vissa resultat kunde inte tas med i historiken.",
   "7785b9c923092c58": "Körmiljö",
   "245c4473a9c5c88f": "Modeller",
   "e141c49816ed7a1f": "Åsidosatt för det här projektet",
@@ -17881,6 +18252,7 @@
   "49c842ce00271970": "Sökväg till Kiro CLI-binären.",
   "8c50f508a32ef536": "Sökväg till Muse Code-binären i den här miljön. Logga in med muse login på den värden.",
   "55c5e772a15a272b": "Sökväg till OpenCode-binären.",
+  "6aca71dbb0264ead": "Lämna tomt för att låta Robot Code starta servern vid behov.",
   "85ed7d87f9d82e97": "Lagras separat på värden.",
   "05100e67460b0231": "Sökväg till binären för kodagenten Pi.",
   "0cd1d572e8d4d0de": "Extra CLI-argument som skickas till pi --mode rpc när sessionen startar.",
@@ -18248,6 +18620,7 @@
   "62af7bbbac72b205": "T3 Connect är på. Nåbarheten har inte kontrollerats än.",
   "fecead165d17a845": "T3 Connect är inte synkroniserat. Miljön är bara länkad för att publicera agentaktivitet, så andra enheter kan inte ansluta. Slå på T3 Connect för att reparera det.",
   "96c9afd98d0a44c0": "Miljön togs bort från T3 Connect. Kör `t3 connect link` på värden för att länka den igen.",
+  "9117f8b3ed8af365": "Kör `t3 connect link` på värden och starta sedan om Robot Code där.",
   "6e2e0ba1e1976ebf": "Logga in för att skicka aktivitet till mobilaviseringar och liveaktiviteter.",
   "ca17332d83eb1bd3": "Skicka aktivitet till mobilaviseringar och liveaktiviteter utan T3 Connect.",
   "d7034d415686736e": "Publicera agentaktivitet till mobilklienter",
@@ -18375,6 +18748,7 @@
   "4f24fa4f183c947d": "Ogiltigt intervall",
   "20ff7cde5d7004c3": "Ange ett intervall på minst en minut.",
   "5e234c337a1af33b": "En gång är inte tillgängligt här",
+  "0f172299b1565ae2": "Den här miljön kör en äldre version av Robot Code. Uppdatera den för att schemalägga en engångsuppgift, eller välj ett annat schema.",
   "99799e968e7056d2": "Sökväg till utcheckningen krävs",
   "cab08d42617e77cc": "Ange sökvägen till utcheckningen som ska köras i.",
   "e9cb2528597b7ea5": "Kunde inte spara den schemalagda uppgiften",
@@ -18384,6 +18758,20 @@
   "38a217dd7e45602f": "Miljön är inte tillgänglig",
   "7fb7c49543b38696": "t.ex. Leta efter problem i Sentry",
   "fcc3128b08de70fe": "Välj ett projekt",
+  "f8be9f2e7fa61f7a": "Experimenthistorik",
+  "8a66857c4c1ce642": "Alla resultat",
+  "0dec32339c3069ce": "Projektet är otillgängligt eller kan inte läsas.",
+  "3f0c16a04255717e": "Utvärderingsresultat",
+  "026d69beaee4eae5": "Hitta ett resultat",
+  "166c1f02f8df7e07": "Sök efter namn, kategori eller ID",
+  "0a81d1d4f3627067": "Det gick inte att läsa in utvärderingsresultaten.",
+  "9a516443c5a878fc": "Inga matchande resultat.",
+  "a893f07e0b504606": ["Publicera ditt första resultat från projektmappen med ", ["command"], "."],
+  "dbf54ed6f27d0b41": "Physical",
+  "beeca109b959e204": "Simulering",
+  "063352c2f0c55494": "Ursprung",
+  "a41c418d590a3712": "Inspelat",
+  "8d43672c2b87a805": "Revision",
   "855b8ea5de8616f2": "Sökväg till utcheckning",
   "86d681e02962bb29": "Prompt",
   "e5e19dc51cb59522": "Vad ska agenten göra varje gång den här körs?",
@@ -18519,6 +18907,14 @@
   "64f4418aeb64d5dc": "Lägg till ett 1Password-konto och välj det sedan som källa för en leverantörsvariabel.",
   "89f807b5e63060fe": "Växla kontots synlighet",
   "c65abbd37077ac5b": ["Leverantör som inte stöds (", ["kind"], ")"],
+  "278ff31dae95df24": [
+    "Update Robot Code on ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " to manage its secret providers."
+  ],
   "13d4f258e93f1dc1": "Anslut en miljö för att hantera de hemlighetsleverantörer som dess leverantörsvariabler läser från.",
   "88466f5a03be2419": "Inställning för hela miljön. Välj en miljö för att ändra den.",
   "086f5a6d6476d383": [
@@ -18846,6 +19242,9 @@
   ],
   "f21837892a7c1322": "Se dina agenter, importera projekt och konfigurera din telefon.",
   "4caaafb5bd6e5556": "Juridiskt",
+  "a97059e6d553047d": "Läs om användningsdata och hur du väljer bort insamlingen.",
+  "3b027ee851c9cb10": ["Användningsdata. ", ["telemetryOff"]],
+  "c361477a9587d62f": "Meddelanden för beroenden, resurser och valfria verktyg som Robot Code använder.",
   "e39a57514be028e9": "Granska",
   "7c0512387c3a42ea": "Stable",
   "3476687eaa175b32": "Nightly",
@@ -18872,6 +19271,8 @@
   "126a28a1ad4b2d57": "Anslut en miljö för att välja dess modell för textgenerering.",
   "5fe5a45199fa9c07": "Inga leverantörer för textgenerering tillgängliga.",
   "99ceba64591c9257": "Visa diagnostik",
+  "f92db28e7cb91b52": "Robot Code är en inofficiell fork av T3 Code. Projektet underhålls oberoende och är inte knutet till T3 Tools, Inc.",
+  "d7c4f4e4e5680b06": "Visa guiden",
   "6d59e1e516e53d17": "Visa licenser",
   "717fd012104018c8": "Arkiverat",
   "d797fbfe831c7e34": "Öppna alla miljöer",
@@ -19207,6 +19608,7 @@
   "7c4ba57761477cff": "Kunde inte tillåta fångst av apptext",
   "f39eb68f8fe1edc6": "Kunde inte kontrollera kortkommandot.",
   "33de3826e1268c6a": "Tryck på ditt kortkommando. Esc avbryter.",
+  "0c6bb46aac31539b": ["Robot Code använder redan detta för ”", ["command"], "”."],
   "eb34ce091b425e55": "Kontrollerar kortkommandot…",
   "8babdbdd84de9c84": "Redo att spara.",
   "3f6cbae9912730a2": "Prova ett kortkommando som Ctrl+Shift+2.",
@@ -19245,6 +19647,7 @@
   "2d192f49e02b8859": "Åtkomst",
   "17c269657b2c23a1": "Kortkommando",
   "1815b62081d354ef": "Installera tillägget",
+  "61c365b62013fb92": "Med GNOME-tillägget för Robot Code kan du fånga andra fönster och ta in dem i ditt utkast. Logga ut en gång efter installationen.",
   "08a52827eb121ee5": "Tillägget är installerat",
   "82803d4b15897dd5": "Spara ditt arbete och logga sedan ut och in igen. Din konfiguration väntar här.",
   "7fa9827113b721e0": "Uppdatera tillägget",
@@ -19252,11 +19655,13 @@
   "c0b46f14d6e28750": "Tillåt GNOME-tillägg",
   "18d968335ebca0e2": "Öppna GNOME Extensions och slå på tillägg, och kontrollera sedan igen.",
   "9f3f07294dea7d56": "Aktivera tillägget",
+  "fa721ad595d6661f": "Aktivera Robot Code SnapShots för att börja fånga fönster.",
   "a89203266254bb69": "Skärmfångsten är redo",
   "f9e09253d998c3a3": "Välj sedan ditt kortkommando.",
   "76a265aaea458a65": "Automatisk fångst är inte tillgänglig",
   "a34017c7bb90d72b": "Använd Ta ögonblicksbild i kommandopaletten för att välja ett fönster.",
   "9368ba432b822921": "Kunde inte konfigurera tillägget",
+  "b576610d10557919": "Kontrollera Robot Code SnapShots i GNOME Extensions och försök sedan igen.",
   "b330a212b79494e3": "Vi försöker igen",
   "b2ade4e31e35e148": "Kunde inte kontrollera ögonblicksbilder. Försök igen för att fortsätta.",
   "40ad1b4baf743921": "Kontrollera åtkomst för skärmfångst",
@@ -19265,6 +19670,7 @@
   "0cc7fef8947a1735": "Försök installera om fångsthjälpen och kontrollera sedan igen.",
   "09b4a36d585552d2": "Uppdatera fångsthjälpen",
   "b360e6afc4560223": "Tillåt ögonblicksbilder",
+  "0ac50ea79304f97a": "Med Robot Codes fångsthjälp kan du fånga andra appar och återgå till ditt utkast. Den ingår i Robot Code.",
   "1c17416799e52ded": "Välj ett fönster varje gång",
   "83c414f0c86928ae": "Ditt skrivbord stöder inte automatisk fångst. Du väljer i stället vilket fönster som ska fångas.",
   "f23678ed61f02362": "Ditt skrivbord kan be om behörighet första gången du fångar.",
@@ -19295,6 +19701,7 @@
   "065d4e8c98bf7fd1": "Installera om hjälpen",
   "96f626130ea0ccc5": "Skärmfångsten behöver åtgärdas. Gå tillbaka för att kontrollera åtkomsten.",
   "435b1ca4e061c17d": "Kunde inte slutföra det här steget. Försök igen eller se Avancerat för hjälp.",
+  "fd0f04f3c634d3a1": "Ingår i Robot Code. Ingen nedladdning behövs.",
   "e67452f247cc5272": "Inaktivera tillägget",
   "199401965e68b97b": "Ta bort fångsthjälpen",
   "1da20f6040c60f86": [
@@ -20120,6 +20527,7 @@
   "2d5c2ae988aab0e2": "Temafilen är ogiltig.",
   "e0dba26c06830eb7": "Välj filer",
   "7a0519cb192a9918": "Läser…",
+  "9765bd34cca656de": "Släpp .json-filer från Robot Code eller VS Code",
   "d9b33fc9ec6e71e5": "Lägg till ett tema",
   "bd980445dcea2bc1": "eller importera en fil",
   "00980f2deaad3a4c": "Tema-JSON",
@@ -20379,6 +20787,7 @@
   ],
   "203b0c7de6b8a59b": ["Byta till ", ["label"], "?"],
   "b12bea69716ccd10": "Appens uppdateringar är avstängda här, så installera om den själv för att byta.",
+  "a8ed885192962731": "Om Robot Code inte öppnas igen efter omstarten öppnar du det igen.",
   "af1ffbe630449b72": ["Byt till ", ["label"]],
   "3f2a49a89d19f97d": [
     "Byt till ",
@@ -20499,6 +20908,10 @@
   "f08f50f15e5fb4d4": "Hantera nyckel",
   "a00f790f49e96b07": "Inte nedladdad",
   "5d91deb6e6c5cb88": "Klar",
+  "e5937b9445e6360f": "Beredskap ej verifierad",
+  "983b2b056cdc3088": "Nedsatt funktion",
+  "e2409a74e480d0c1": "Blockerad",
+  "ef6ecb8ad28bb18a": "Läser in installationsanvisningar",
   "d659486fcc3a2f0b": [
     "Din första diktering använder ",
     ["label"],
@@ -20560,6 +20973,21 @@
   "111dbc8f88feacff": "Inga språk matchar.",
   "003aa9115365f752": "Sortera efter",
   "736406a96ddadcd8": "Endast nedladdade",
+  "3a906268c06d3408": [
+    "We do not recommend managing multiple ",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    " accounts in Robot Code.",
+    " ",
+    {
+      "t": "a",
+      "i": 2,
+      "c": "More info"
+    }
+  ],
+  "ba900a6268eb3df1": "Systemaviseringar när en tråd blir klar, misslyckas eller behöver indata eller godkännande. Gäller den här enheten medan Robot Code är öppen.",
   "0b5ab0399461fdbd": "Använd befintlig",
   "790951b4fc82052f": "Testa modell",
   "a3eda37e8d337ebb": "Säg en mening. Rensningen hoppas över, så du ser exakt vad modellen hörde.",
@@ -20638,6 +21066,7 @@
   "d0e96f3fe761fab8": "Anpassad API-slutpunkt",
   "8666717172688da8": "Kontrollerar leverantörsstatus",
   "e855a298a345f695": "Väntar på att servern rapporterar detaljer om installation och autentisering.",
+  "8090a76a67a93c5a": "Leverantören är installerad men inaktiverad för nya sessioner i Robot Code.",
   "0e32cc7d63961210": "Hittades inte",
   "f07b905ec4f8c3cb": "CLI:t hittades inte i PATH.",
   "08edaeb8f59af541": ["Inte autentiserad · ", ["method"]],
@@ -20690,6 +21119,8 @@
   "12036a935185b94f": "Anslut en miljö för att spara inställningen.",
   "a13bf104e9658b64": "Anslut de valda utcheckningarna, eller uppdatera deras miljöer, för att återställa åsidosättningen.",
   "ccbf9b85953438d9": "Anslut miljöerna för att återställa åsidosättningarna.",
+  "b677b31b4cb5bd30": "Den här inställningen finns inte längre i den Robot Code-version som den här miljön kör.",
+  "9b43a21d8d4d5a48": "Miljön stöder inte den här inställningen. Uppdatera Robot Code där.",
   "bb07d11abf370eed": "Detaljer om bakgrundspolicy",
   "0a8e9faa011e7f80": ["Återställ ", ["title"], " till standard"],
   "c0b6755ebd063022": "Återställ åsidosättning till standard",
@@ -20850,6 +21281,7 @@
   "9fd00997254ee3c0": "telefon surfplatta iPhone iPad iOS Android App Store Google Play QR",
   "85f5f7c3376675f8": "Välkomstsida",
   "52cc0414cbdbfbcf": "introduktion konfiguration första start kom igång agenter importera projekt",
+  "bfdd039e63e52460": "Användningsdata",
   "0c46d104588a93ed": "telemetri analys användningsdata spårning juridiskt avböj",
   "4a235d1b7925d25e": "OTel OTLP telemetri export slutpunkter loggar spår mätvärden Grafana",
   "ed563ada609c0b4a": "loggar spår processer resurshistorik fel spans cpu minne",
@@ -20997,6 +21429,7 @@
   "5d79960ab601b701": "Välj kortkommando",
   "2fbd421139ce3c29": "Gå tillbaka",
   "c4828c33d09ed09c": "Gå framåt",
+  "008918250ea11910": "Robot Code start",
   "aba2fe3ecdb4e1ed": [
     [
       "count",
@@ -21014,6 +21447,7 @@
   "559c03ba240f117f": "Datorns server är inte ansluten än",
   "4f9941ad8ed5c541": "Försök igen när den har anslutit.",
   "9a31dcf7a4717ebd": ["Kunde inte lägga till ”", ["name"], "”"],
+  "8b305a9a343022dc": "Robot Code kunde inte läsa mappens sökväg.",
   "975137f883225ea8": "Endast mappar kan läggas till som projekt",
   "b1334089f58d4000": "Släpp filer på en tråd för att bifoga dem.",
   "ba96aa0a018ba351": "Släpp mappar för att lägga till projekt",
@@ -21021,17 +21455,24 @@
   "c153f5c952ec25fd": [["count"], " datorer behöver uppmärksamhet"],
   "dbf65348c52b51c2": [["count"], " datorer har ont om minne"],
   "a7bebb258ce00a08": [["count"], " datorer har nästan slut på diskutrymme"],
+  "5941295d99a5750d": ["Väntan på disk-I/O på ", ["count"], " datorer"],
   "363c45212a7c270b": [["count"], " datorer är överbelastade"],
   "a5f1381358ff85c4": "Ont om minne",
   "17cd422cc04c96ad": [["name"], " har ont om minne"],
   "73c1c19ec2b2398d": "Nästan slut på diskutrymme",
   "ac73cf5a2fe2e009": [["name"], " har nästan slut på diskutrymme"],
+  "761dcc4ab9495a43": "Väntan på disk-I/O",
+  "7a223883fd320bba": ["Väntan på disk-I/O på ", ["name"]],
   "d931ea4a823c5243": "Datorn är överbelastad",
   "20de429f218cecde": [["name"], " är överbelastad"],
   "cc68f10e6c5a1150": "Agenterna väntar hela tiden medan systemet frigör minne och kan sluta svara. Att stoppa den största agenten hjälper resten.",
   "86bfd4007360f1b2": "Agenterna misslyckas när disken är full. Ta bort worktrees du inte längre behöver.",
-  "79c1175191d93fb9": "Arbetet väntar på en ledig processor större delen av tiden, så agenter och byggen går långsamt.",
-  "a6932d527b6e3772": "Arbetet väntar på läsningar och skrivningar till disken större delen av tiden, så agenterna går långsamt.",
+  "cf602f16d38ff926": [
+    ["free"],
+    " kvar där Robot Code sparar sina data och worktrees. Agenterna misslyckas när det är fullt. Ta bort worktrees du inte längre behöver."
+  ],
+  "a2ef71d438eccb33": "Vissa uppgifter väntar på en ledig processor.",
+  "17fa2f20e4ca5c3f": "Vissa uppgifter väntar på att läsning eller skrivning till disken ska bli klar.",
   "3bcac46e6636e88c": [
     [
       "count",
@@ -21046,6 +21487,11 @@
   "4845d80ee1fe19a3": "Tills det släpper",
   "8ecce321b138f497": "I 1 timme",
   "ade891d044b9530c": "Till i morgon",
+  "1fe47cf2b7eaac10": "Det gick inte att starta om",
+  "cb10fd59e6b84f85": ["Byggd ", ["time"], ". Starta om för att använda den."],
+  "7c01def1b81014ce": "Startar om…",
+  "cc18f20c8fdbbe81": "Starta om",
+  "eeb40c932825c4ca": "Ny version klar",
   "7737f15cc36390b8": ", behöver dig",
   "47b0ec14afc8d78e": ", misslyckades",
   "d65c42826207b5ea": ", klar",
@@ -21091,6 +21537,14 @@
   "5b43574dce682f85": "Ett fel uppstod",
   "f923e3ed6cf7fd31": "Snooza tråd",
   "9440a93941cd8f94": "Konfigurerar",
+  "6080895dc1e822de": "Konfigurationen är klar",
+  "38934f9eb0c2e491": "Kontrollerar om roboten är redo",
+  "75337541a35fab57": "Övervakar om roboten är redo",
+  "29dee37f2f93f5d4": "Avbruten",
+  "c92fba200f7723d6": "Installationsanvisningarna är inte tillgängliga.",
+  "3cf16f568717d277": "Konfigurationen misslyckades.",
+  "e1fb2dcf0d7b25d6": "Kontrollen av om roboten är redo misslyckades.",
+  "2c4453b6aee131f2": "Sessionen avbröts.",
   "9d97a7f9e1151ede": "Mål",
   "a64bf8a49e0b84ca": "Arbetar",
   "9842880493c5d4b3": "Väntar",
@@ -21322,6 +21776,7 @@
   "3d9a2f6b9c114039": "Leverantörer",
   "f4baf8deafbb227d": "Överhoppad",
   "f938bb483eb3d189": "startar om sist",
+  "2fe917491ca0ae60": "uppdatera Robot Code på den datorn",
   "4a537961b4c9ed6d": "inte ansluten",
   "b65827a0bb2842d9": "behöver uppdateras manuellt",
   "034c3b83bc55849a": ["på kanalen ", ["channel"]],
@@ -21592,6 +22047,13 @@
   "ef55990f7990c126": [["machine"], ": ", ["failure"]],
   "a7be9c004ebea0fa": ["Inte tillbaka efter ", ["minutes"], " minuter"],
   "2d7f09fb99b5c4a9": "Uppdateringen tillämpades inte",
+  "84d0eac00a35d4f5": [
+    "Robot Code har fortfarande ",
+    ["current"],
+    ". Installera ",
+    ["version"],
+    " igen med uppdateringsknappen."
+  ],
   "9e415f0ae5ad30e1": "Leverantörsuppdateringen avbröts",
   "aed147971ae54e39": "Kunde inte kopiera",
   "6f1987ad33d55517": ["Mättnad och ljusstyrka för ", ["label"]],
@@ -22316,6 +22778,7 @@
   "16f1a3f1b6ae2035": "Den här tråden finns inte längre.",
   "4963c6955bddfb92": "Läser in tråden…",
   "11dd359b78813cb2": "Brödsmulor för arbetsflöden",
+  "c1cb090e0a824497": "Miljö",
   "1cc2901cea59419c": "Visning av arbetsflöden",
   "5a91caa9e89d9378": "Definitioner",
   "97c2f81dfd3f97c7": "Arbetsflöden är avstängda",
@@ -22570,8 +23033,12 @@
   "b71568956ab7ff02": ["Fäst ", ["label"]],
   "4b3c32488aeb6888": ["Den här enhetens session på ", ["host"], " har gått ut"],
   "4f999b756625e3c9": ["Den här enhetens åtkomst till ", ["host"], " har återkallats"],
+  "75add0a7aa75821f": ["Robot Code på ", ["host"], " tog inte emot den här enhetens inloggning"],
   "96b19540d3b0d48b": "T3 Connect avvisade den här enhetens inloggningsbevis",
+  "80c9721f002a1dd4": ["Robot Code på ", ["host"], " avvisade den här enhetens inloggningsbevis"],
   "99764ff16fb386f2": ["Den här enheten har inte behörighet att komma åt ", ["host"]],
+  "15fbc6821ec176fe": ["Robot Code på ", ["host"], " godtog inte den här enheten"],
+  "35438cb747e0f3ef": ["Robot Code på ", ["host"], " svarade inte"],
   "f121312ffb55e385": [
     "Den här enhetens session på ",
     ["host"],
@@ -22623,11 +23090,17 @@
     ["host"],
     " som ger de behörigheter som behövs."
   ],
+  "b16dc8291344037d": [
+    "Robot Code på ",
+    ["host"],
+    " godtog inte den här enhetens inloggning. Försök igen, eller logga ut från T3 Connect och logga in igen."
+  ],
   "57b997ea239b01eb": "Miljön tog inte emot några autentiseringsuppgifter för den här begäran.",
   "4e35f20768655e8d": "Miljösessionen har gått ut.",
   "3db2fe8775c0c11c": "Miljösessionen har återkallats.",
   "dfed99393c514126": "Den här miljösessionen har gått ut. Uppdatera sidan eller parkoppla den här enheten igen.",
   "e86e515f1ecc08b7": "Den här miljösessionen har återkallats. Parkoppla den här enheten igen för att återställa åtkomsten.",
+  "1d2b5a915f31496a": "Den här miljösessionen är inte längre giltig (invalid_credential). Uppdatera sidan eller avsluta och öppna Robot Code igen.",
   "34bb5bc6948a02bf": [
     "Kunde inte läsa in aktivitet för ",
     [
@@ -22660,6 +23133,9 @@
   "dad537d19fd2b20d": [["free"], " ledigt av ", ["total"]],
   "5e392fe6184a9cfd": [["percent"], "% använt"],
   "41301931ddd142c7": [["used"], " av ", ["total"], " använt, ", ["free"], " ledigt"],
+  "1e8399e4f616e26d": "Disk-I/O",
+  "e8b1eff0331c7115": "Lång väntetid",
+  "4c87b38125336ea7": "Förhöjd väntetid",
   "8c4d63afc3ec27fc": "Ont om diskutrymme",
   "efe351f7ec99eea8": "Det gick inte att läsa upp det här svaret.",
   "15dd6ee655517763": "Det gick inte att återuppta uppläsningen.",
@@ -23180,452 +23656,5 @@
   ],
   "1d39176684bf17b3": "Det gick inte att infoga färdighetens instruktioner. Välj en fullständig, läsbar lokal färdighetsfil.",
   "215ec8bfe5df602c": "Infogar fortfarande färdighetens instruktioner i det här meddelandet.",
-  "3f03e263cdc77407": "Skicka igen när de visas i utkastet.",
-  "1aa156725690e7c8": [["organization"], " hanterar uppdateringar av Robot Code."],
-  "248d571dc3f699a3": [
-    ["organization"],
-    " hanterar uppdateringar av Robot Code. Bara stabila versioner kan installeras."
-  ],
-  "5b9ad7442be646ea": "Ge Robot Code Full skivåtkomst i Systeminställningar → Integritet och säkerhet och försök sedan igen.",
-  "ddbc84accf09c801": [
-    "Den här klienten kräver en nyare server. Uppdatera Robot Code på ",
-    ["host"],
-    " för att ansluta."
-  ],
-  "80f77cb7391ae629": [["host"], " kör en äldre Robot Code"],
-  "75add0a7aa75821f": ["Robot Code på ", ["host"], " tog inte emot den här enhetens inloggning"],
-  "80c9721f002a1dd4": ["Robot Code på ", ["host"], " avvisade den här enhetens inloggningsbevis"],
-  "dd8f2edad43ad244": ["Tunneln fungerar, men Robot Code på ", ["host"], " svarade inte"],
-  "dee8242a7e378b1f": ["Robot Code på ", ["host"], " skickade ett oväntat svar"],
-  "15fbc6821ec176fe": ["Robot Code på ", ["host"], " godtog inte den här enheten"],
-  "35438cb747e0f3ef": ["Robot Code på ", ["host"], " svarade inte"],
-  "28bf10276364e7bf": "Anslut den här enheten till internet. Robot Code återansluter av sig själv.",
-  "ec0b1684996f8cf2": "Vänta en stund. Robot Code försöker igen av sig själv.",
-  "b47390837ed33e57": "Om den fortsätter att vänta, läs in igen eller starta om Robot Code på den här enheten.",
-  "4c1d8c5f69ca17ee": ["Uppdatera Robot Code på ", ["host"], "."],
-  "6d02590d5bf5f807": "Vänta en minut. Robot Code försöker igen av sig själv.",
-  "41ead0ede057c852": "Vänta några minuter. Robot Code försöker igen av sig själv.",
-  "a1d05ae2c00e06d0": ["Se till att ", ["host"], " är vaken och att Robot Code körs på den."],
-  "e867fefdc5c1dfca": ["Öppna eller starta om Robot Code på ", ["host"], "."],
-  "0f387d8c781fd1e2": "Starta om Robot Code på den här enheten.",
-  "b16dc8291344037d": [
-    "Robot Code på ",
-    ["host"],
-    " godtog inte den här enhetens inloggning. Försök igen, eller logga ut från T3 Connect och logga in igen."
-  ],
-  "4108842cca8afe6a": ["Se till att Robot Code körs på ", ["host"], "."],
-  "ab002141af716a0a": ["Robot Code på ", ["host"]],
-  "cdad54610407986e": [
-    "Den här adressen kör nu en annan Robot Code-installation (",
-    ["actual"],
-    ", inte ",
-    ["expected"],
-    "). Ta bort anslutningen och lägg till den igen."
-  ],
-  "4771b203611ed675": ["Robot Code på ", ["host"], " var för upptagen för att svara."],
-  "86d8bd8622189cd7": [
-    "Uppdatera Robot Code på ",
-    ["host"],
-    " manuellt; det kan inte uppdatera sig självt."
-  ],
-  "a579ef2327dc7855": [["host"], " kom inte tillbaka med en kompatibel version av Robot Code."],
-  "df88d5f148111465": "Har varit offline ett tag, så dess T3 Connect-tunnel togs bort. Starta Robot Code på den datorn och uppdatera till den senaste versionen för att återansluta.",
-  "6b395775e978d95f": "De trådarna och eventuella arkiverade trådar tas bort från Robot Code. Leverantörssessioner behålls.",
-  "6e48035c2acc3d79": "Eventuella arkiverade trådar tas bort från Robot Code. Leverantörssessioner behålls.",
-  "1d2b5a915f31496a": "Den här miljösessionen är inte längre giltig (invalid_credential). Uppdatera sidan eller avsluta och öppna Robot Code igen.",
-  "c4955b010c0c6a0a": "Frånkopplad",
-  "e5937b9445e6360f": "Beredskap ej verifierad",
-  "983b2b056cdc3088": "Nedsatt funktion",
-  "e2409a74e480d0c1": "Blockerad",
-  "ef6ecb8ad28bb18a": "Läser in installationsanvisningar",
-  "6080895dc1e822de": "Konfigurationen är klar",
-  "38934f9eb0c2e491": "Kontrollerar om roboten är redo",
-  "75337541a35fab57": "Övervakar om roboten är redo",
-  "29dee37f2f93f5d4": "Avbruten",
-  "c92fba200f7723d6": "Installationsanvisningarna är inte tillgängliga.",
-  "3cf16f568717d277": "Konfigurationen misslyckades.",
-  "e1fb2dcf0d7b25d6": "Kontrollen av om roboten är redo misslyckades.",
-  "2c4453b6aee131f2": "Sessionen avbröts.",
-  "3a3192b4f69b108a": "Full åtkomst hoppar över godkännanden, men agenten stannar ändå för några egna säkerhetskontroller som ingen inställning kan hoppa över, till exempel en radering vars sökväg den inte kan verifiera. Robot Code kan inte stänga av dem, så kontrollera begäran och godkänn den om den är vad du väntar dig.",
-  "bc5b735e33e137ad": [
-    "Den här prompten är längre än ",
-    ["maxLength"],
-    " tecken, så Robot Code öppnade den inte."
-  ],
-  "1cef64036372c24d": "Den här prompten innehöll bara dolda tecken, så den kan vara skadlig. Robot Code öppnade den inte.",
-  "6ebc0052c1edcd4d": "Den här länken pekar på en pull request som Robot Code inte kan läsa.",
-  "1314cf9348f5b36e": "Den här länken pekar på ett repo som Robot Code inte kan läsa.",
-  "2b72610cef09692c": "Versionerna matchar inte. Försök synka klienten och servern till samma Robot Code-version.",
-  "eeba85d5cf87b718": [
-    "Robot Code kan inte installera reläklienten automatiskt på ",
-    ["platform"],
-    "-",
-    ["arch"],
-    "."
-  ],
-  "6efa10a498781e43": "Uppdatera den här miljöns Robot Code-server för att använda sidochattar.",
-  "3e7e52a6fd5345b3": "En agent undersöker ett problem i Robot Code och hjälper till att skapa ett ärende",
-  "6bd3bb698ceb4425": "Använd Robot Code i en annan app (MCP)",
-  "8bb7d82625a58927": "Robotik",
-  "36433db60206bc98": "Utvärderingar",
-  "c41eab423006ca7b": "Robot Code-miljö",
-  "62cc2807001c756a": "Det hjälper verkligen Robot Code att växa.",
-  "32acfd3c02c0bb69": "Gillar du Robot Code?",
-  "234c2748cdbd5d08": "Dina agenter körs på din dator. Starta Robot Code där först.",
-  "f4d30a902bbab70b": "Kör i din lokala kopia av Robot Code:",
-  "c8d3153ff8e72a06": "Bygg Robot Code från källkoden",
-  "be2af5efbacb6cff": "Webbläsarförhandsvisningar finns bara i skrivbordsappen Robot Code.",
-  "8f190ed00c9fd9dd": [
-    "Uppdatera Robot Code-skrivbordsapparna på ",
-    ["servers"],
-    "? De stängs och startas om på de datorerna."
-  ],
-  "30a241e1c0f03c0d": [
-    "Uppdatera Robot Code-skrivbordsappen som kör ",
-    ["serverLabel"],
-    "? Den stängs och startas om på den datorn."
-  ],
-  "a3f3c6a1318e65c7": "Den här Macen har Apple Silicon, men Robot Code kör fortfarande Intel-versionen under Rosetta. Ladda ned den tillgängliga uppdateringen för att byta till den inbyggda Apple Silicon-versionen.",
-  "3be619e39ba60599": "Den här Macen har Apple Silicon, men Robot Code kör fortfarande Intel-versionen under Rosetta. Starta om för att installera den nedladdade Apple Silicon-versionen.",
-  "8b70ff8462c2ddee": "Den här Macen har Apple Silicon, men Robot Code kör fortfarande Intel-versionen under Rosetta. Nästa appuppdatering ersätter den med den inbyggda Apple Silicon-versionen.",
-  "65b627bb3441965a": [
-    "Installera uppdateringen ",
-    ["version"],
-    " och starta om Robot Code?\n\nPågående uppgifter avbryts. Se till att du är redo innan du fortsätter."
-  ],
-  "c6bfaa76c87c5730": "Installera uppdateringen och starta om Robot Code?\n\nPågående uppgifter avbryts. Se till att du är redo innan du fortsätter.",
-  "aadddd859bcc0a56": [
-    ["label"],
-    " kör Robot Code ",
-    ["serverVersion"],
-    ", men den här skrivbordsappen är ",
-    ["appVersion"],
-    ", och servern kunde inte ta emot parkopplingen. Starta om T3-servern på ",
-    ["label"],
-    " så att den kör ",
-    ["appVersion"],
-    " och försök sedan igen."
-  ],
-  "0a08b1fa4a151649": "Robot Code kunde inte lägga till projektet.",
-  "3f540f1e101abce0": "Robot Code kunde inte öppna en ny tråd.",
-  "687b2ba366f6cbee": "Öppna Robot Code i skrivbordsappen för att använda förhandsvisningen i appen.",
-  "a8c1fed4bef8bcca": [
-    "Hämta en från Använd Robot Code i en annan app (MCP), Inställningar → Delning och åtkomst eller",
-    " ",
-    {
-      "t": "code",
-      "i": 1,
-      "c": "t3 auth pairing create"
-    },
-    " på den här datorn."
-  ],
-  "dd8f599c8289832c": "Skickat av Robot Code",
-  "2391a8b0392842d7": "Uppdatera den här miljöns Robot Code-server för att bläddra bland pull requests.",
-  "74a4f0913fefe1a1": "Uppdatera Robot Code-servern i den här miljön för att bläddra bland ärenden.",
-  "a908e45dfd6e304b": "Agenten läser Robot Codes loggar och källkod här och frågar innan den tillämpar en åtgärd eller publicerar något.",
-  "da957b042123237f": "Sammanfatta sessionens framsteg och agenternas resultat",
-  "54758cc74588262c": "server",
-  "fd336fc349cbaf6d": "Installera Robot Code på telefonen och logga in på T3 Connect för att få push-aviseringar och liveaktiviteter.",
-  "304d3c9f65c99c86": "Robot Code förbereder den här miljön för säker åtkomst via T3 Connect.",
-  "ba2ead02b48bd814": "Robot Code behöver reläklienten för att göra den här miljön tillgänglig via T3 Connect.",
-  "fe56a254bebbbaec": "Håll Robot Code öppet medan reläklienten installeras.",
-  "0b618da728f09b3b": [
-    "Robot Code will download and install version",
-    " ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " locally."
-  ],
-  "7c1b8201e6e7a8cd": [
-    "Enter the password or verification code required by",
-    " ",
-    {
-      "t": "code",
-      "i": 1,
-      "c": {
-        "i": 2,
-        "v": "v"
-      }
-    },
-    ". Robot Code passes your response to the local SSH process and keeps it in memory to reuse for this host. Robot Code does not write it to disk."
-  ],
-  "9533a27c98bd38bb": "Referensresultat",
-  "985b45f036d923e6": "Spela upp inspelning",
-  "27cfe63acdff2608": "Close recording",
-  "d48d7b60fc42b329": "Positionen saknas i inspelningen.",
-  "2d8b26dc9e89d676": "Kunde inte läsa in Rerun-inspelningen.",
-  "117bd7be8017fb11": "Inspelningen skiljer sig från det publicerade underlaget.",
-  "53b87033c6ba4739": "Verifierar inspelningen…",
-  "4601cdf8ee6d82b9": "Verifierad inspelning",
-  "f8be9f2e7fa61f7a": "Experimenthistorik",
-  "8a66857c4c1ce642": "Alla resultat",
-  "0dec32339c3069ce": "Projektet är otillgängligt eller kan inte läsas.",
-  "3f0c16a04255717e": "Utvärderingsresultat",
-  "026d69beaee4eae5": "Hitta ett resultat",
-  "166c1f02f8df7e07": "Sök efter namn, kategori eller ID",
-  "0a81d1d4f3627067": "Det gick inte att läsa in utvärderingsresultaten.",
-  "9a516443c5a878fc": "Inga matchande resultat.",
-  "a893f07e0b504606": ["Publicera ditt första resultat från projektmappen med ", ["command"], "."],
-  "dbf54ed6f27d0b41": "Physical",
-  "beeca109b959e204": "Simulering",
-  "063352c2f0c55494": "Ursprung",
-  "a41c418d590a3712": "Inspelat",
-  "8d43672c2b87a805": "Revision",
-  "e4a8231595b1df3b": "Underlag",
-  "e6cc01b243ec27c5": "Resultatet saknas eller så stämmer innehållet inte längre överens med dess ID.",
-  "2b340bdaa64be7bd": "Referenskörningen är inte tillgänglig",
-  "38617e808aa79a15": "Vissa resultat kunde inte tas med i historiken.",
-  "fa4a16f8edebf632": "Tillagt i chatten",
-  "d79bec055fd6c992": "Kommentar om inspelningen",
-  "fabc7c9420a5b1cc": "Kunde inte spara positionen i inspelningen.",
-  "09a33527993bc059": "Markeringen i inspelningen är för stor för att läggas till i chatten.",
-  "1efd8892c8bc247d": "Öppna inspelningen",
-  "473478efd7d0357b": "Kommentera inspelningen",
-  "d9e8ffe9b3a12b96": "Close recording",
-  "70f6ee197071776c": ["Uppdatera Robot Code på ", ["environment"]],
-  "0c4683849a56de76": [
-    "Restart Robot Code on ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    "."
-  ],
-  "138f64e8b4703180": "Robot Code kunde inte bekräfta den här arbetsytan.",
-  "56c27e765ffcb468": "Bygguide för Robot Code på mobilen",
-  "408d3df53e099761": "Användningsdata och hur du väljer bort insamlingen",
-  "af78d4108bf18092": "Använd Robot Code på telefonen",
-  "006a99b30c707357": "Skanna för att öppna bygguiden för mobilen.",
-  "f0d96425168b7f13": "Förhandsvisning finns bara i skrivbordsappen Robot Code.",
-  "8b768b0144baf8b8": "Den här fliken är öppen i skrivbordsappen Robot Code.",
-  "34cb062d3dd072f8": "Den öppnas i Robot Code om du är ansluten till datorn den körs på.",
-  "5e87a7e5d4d43d71": [
-    [
-      "count",
-      "plural",
-      {
-        "one": [
-          "Robot Code tog bort ",
-          ["count"],
-          " dolt tecken. Läs prompten innan du skickar den."
-        ],
-        "other": [
-          "Robot Code tog bort ",
-          ["count"],
-          " dolda tecken. Läs prompten innan du skickar den."
-        ]
-      }
-    ]
-  ],
-  "8cfcbb191d95c43a": "Skaffa Robot Code",
-  "90cc1a9abb35f4e9": "Den här datorn kan inte klona från en länk. Uppdatera Robot Code på den eller klona repot från kommandopaletten.",
-  "8768297cbb4bdd26": "Uppdatera dina Robot Code-servrar för att bläddra bland pull requests.",
-  "3c2275aa319b9998": ["Livevy för ", ["robot"]],
-  "ca53520d91fe56b5": "Det gick inte att öppna liveströmmen.",
-  "b50c3d2e7811ff78": "Väntar på liveströmmen…",
-  "181d324d73d09ce3": [
-    "Robotens brygga måste vara igång och leverera Rerun ",
-    ["version"],
-    " på en adress som den här enheten kan nå."
-  ],
-  "3223d7f6d17b1456": "Stäng livevyn",
-  "da6816afcd536244": "Inga projekt med åtkomst till robotik är tillgängliga.",
-  "52ef93d7391b8654": "Åtkomst krävs fortfarande. Avsluta och öppna Robot Code igen om du precis tillät det, och försök sedan importera igen.",
-  "cf0e99c1f300b46b": "Om åtkomsten inte uppdateras efter att du har tillåtit den, avsluta och öppna Robot Code igen och försök sedan importera igen.",
-  "ff511b1864bac255": [
-    "Let Robot Code read ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    "’s cookies"
-  ],
-  "be7c1c8a3ad77200": [
-    "To import cookies from ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    ", Robot Code needs Full Disk Access. Turn it on in System Settings, then come back to finish the import. You can revoke it again once the import is done."
-  ],
-  "73f680ad631f13f7": "Starta om Robot Code för att slutföra anslutningen av ditt kortkommando.",
-  "237ad4e08aa697c8": "Låt Robot Code läsa dina skrivbordsinställningar. Du granskar eventuella ändringar här innan de sparas.",
-  "3a78355848597cab": "Robot Code läser också alla filer som den här filen inkluderar.",
-  "425cb6850f1fdbe8": [
-    "Turn capture off in Robot Code to stop it. Remove the shortcut from",
-    " ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " to free up the keys."
-  ],
-  "40aa1a3205fd9ef9": "Kvalificerad användning i Robot Code använder ditt ChatGPT-abonnemang. Hantera din delade användning och eventuella kreditinställningar i ChatGPT.",
-  "3f3afb140fde4823": [
-    "En annan t3 i ",
-    ["path"],
-    " körs först i en ny terminal. Ta bort den för att använda Robot Codes."
-  ],
-  "52ace2389371f043": "Kör Robot Codes CLI som `t3` från valfri terminal.",
-  "97a2ab80310d2dff": ["Hanteras av Robot Code · v", ["version"], "."],
-  "a48a3fac21d2b4c5": "Hanteras av Robot Code.",
-  "b7f563d43bfaa385": "Robot Code laddar ned och hanterar Codex åt dig.",
-  "52fc6b0b0df01951": "Vald av Robot Code.",
-  "627821b67df9d29c": "Om inloggningen inte återvänder till Robot Code, klistra in URL:en från den sista localhost-sidan.",
-  "c7c3befb5dafbb16": "Kör bara WSL-backenden. Robot Code startar om när detta ändras.",
-  "c975b47322fd5c7e": "Låt dina andra enheter ansluta till Robot Code via nätverket. Parkoppla enheter för att ge dem åtkomst. Robot Code startas om.",
-  "e37fae57d15af46e": "Enheter som är anslutna via ditt lokala nätverk kopplas från. Befintliga tunnlar, som T3 Connect eller Tailscale HTTPS, fortsätter att fungera. Robot Code startas om.",
-  "5b1c01062ec704ee": "Robot Code startar om med Windows-backenden. Trådar och projekt som öppnats mot WSL finns kvar säkert i distributionen och blir tillgängliga igen när du aktiverar WSL igen.",
-  "d7edba8cd21247f7": "WSL-backenden stoppas. Trådar och projekt som öppnats mot WSL finns kvar säkert i distributionen, men de är inte tillgängliga i Robot Code förrän du aktiverar WSL igen.",
-  "ed0826264cb518ca": "Robot Code startar om WSL-backenden på den nya distributionen. Sessioner som fortfarande körs på den nuvarande distributionen avbryts.",
-  "33b18abd4499b5b5": "Robot Code startar om och startar bara WSL-backenden. Dina projekt på Windows-sidan är inte åtkomliga förrän du stänger av det här igen.",
-  "1c19e2e9ad165582": "Robot Code startar om och startar Windows-backenden igen parallellt med WSL.",
-  "5e0f25be9cc656c0": "Robot Code startar om den lokala backenden utan Tailscale Serve.",
-  "125cd0c28485305d": "Robot Code startar om den lokala backenden med Tailscale Serve aktiverat och ber Tailscale att vidarebefordra HTTPS-trafik till den här backenden.",
-  "69b03cda4a8ed7c7": ["Robot Code där startar om och är tillbaka om cirka ", ["minutes"], " min."],
-  "7a7a3977d9ca4646": ["Startar om Robot Code där. Det är offline i cirka ", ["minutes"], " min."],
-  "5624888547357e99": [
-    "Robot Code on ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " stops, rebuilds its database, and starts again. It will be offline for about ",
-    {
-      "i": 2,
-      "v": "v"
-    },
-    " min. Running agents stop when it restarts."
-  ],
-  "60370652109bb663": "När du klickar på en länk till en pull request öppnas den i Robot Code. Stäng av för att öppna länkar till pull requests som vanliga länkar, hos din Git-värd.",
-  "8c31719480eb1af0": "Återställ Öppna pull requests i Robot Code till standard",
-  "27e89072d73dbfdf": "Öppna pull requests i Robot Code",
-  "6abf14d90fe3bf8f": "Robot Code känner inte igen det här villkoret än. Det kan ändå sparas, men det kanske inte matchar om inte körmiljön tillhandahåller det.",
-  "a7cdfc9abc4aea88": "När du ber om det visar agenter en kort rapport om Robot Code och skickar den till T3-teamet om du godkänner den.",
-  "0e1e4e082d703496": "Agenter rapporterar även problem med Robot Code som de själva stöter på, till exempel ett T3-verktyg som misslyckats.",
-  "a9b2e7a9b01ca14a": [
-    "Låt enhetspanelen hyra simulatorer och emulatorer från din egen",
-    " ",
-    {
-      "t": "a",
-      "i": 1,
-      "c": "Simlock"
-    },
-    "-",
-    "pool, tillagd under",
-    " ",
-    {
-      "t": "Link",
-      "i": 2,
-      "c": "Enheter"
-    },
-    ". En alfaversion som kan ändras eller sluta fungera. Robot Code installerar aldrig Simlock."
-  ],
-  "7a41632da5782cb8": "Länka en annan dator som kör Robot Code, till exempel en VPS, så att agenter här kan starta och styra trådar där.",
-  "a755f72912635b9a": [
-    "Återkalla ”Robot Code · …” under Delning och åtkomst på ",
-    ["label"],
-    " för att avsluta sessionen där också."
-  ],
-  "40bdff911abdcedc": "Kör agenter på den här datorn. Stäng av för att bara använda Robot Code med fjärrmiljöer.",
-  "8335b6cf100dee0d": "Robot Code startar om utan att köra en server på den här datorn. Agenter och terminaler som körs här stoppas, och andra enheter kan inte längre ansluta till den här datorn. Dina projekt, din historik och dina fjärrmiljöer påverkas inte.",
-  "494fc2cb9ecf307a": "Robot Code startar om och börjar köra en server på den här datorn igen.",
-  "99540278b053e757": "Bygguide för mobilen",
-  "3a906268c06d3408": [
-    "We do not recommend managing multiple ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " accounts in Robot Code.",
-    " ",
-    {
-      "t": "a",
-      "i": 2,
-      "c": "More info"
-    }
-  ],
-  "ba900a6268eb3df1": "Systemaviseringar när en tråd blir klar, misslyckas eller behöver indata eller godkännande. Gäller den här enheten medan Robot Code är öppen.",
-  "502220068fe78511": ["Robotik · ", ["environment"]],
-  "2bcd37cf8c5129c5": "Dölj robotikpanelen",
-  "f2e460e3f675f3a9": "Öppna robotikpanelen",
-  "ed47c80639708b78": "Kunde inte uppdatera robotsessionen.",
-  "9c4efb32c16c7a31": ["Registrera robotar i ", ["file"], " på miljöns värddator."],
-  "d98a41c47d07d4fc": "Avsluta sessionen",
-  "f94d66ed3842cfe9": "Kunde inte uppdatera den hanterade processen.",
-  "4d6bafe7847892ce": "Arkiverade körningar",
-  "567357ae33e3659a": "Aktuella körningar",
-  "1626f443fa02e6cf": ["Se till att ", ["name"], " körs"],
-  "780bffac04dc2139": ["Ange godkända processer i ", ["file"], " på miljöns värddator."],
-  "ad17cd9060bc35ae": "Inga arkiverade körningar.",
-  "11fa54fea9d81885": ["Startad ", ["time"]],
-  "73fd16a10f336c41": ["Konversation ", ["id"]],
-  "46bc53140a0f7bb3": "Robotar",
-  "69aea4b5e6bd2562": "Läser in robotar…",
-  "af79b13d8392fced": "Robotregistret är inte tillgängligt.",
-  "9ee11f76b84e278a": "Inga robotar har konfigurerats för det här projektet.",
-  "7514c9c547e5e5cf": "Livevy",
-  "965c943eed7e2529": "Processer",
-  "0b8c80a684b7fb26": "Processdefinitionerna är inte tillgängliga.",
-  "da8e948098b71362": "Läser in processer…",
-  "fb9ff188e2b3c311": "Processer är inte tillgängliga i den här miljön.",
-  "98de91350a7e7274": "Det finns inga hanterade processer för det här projektet.",
-  "7f41545dc72a20ff": "Loggar",
-  "bd90fd96c98e9c6f": "Starta om",
-  "6780df75f1caf63b": "Newest",
-  "34b440f7dd401997": "Äldre",
-  "a2bd57a93b0033d5": "Läser in loggar…",
-  "755cd3578dd6fa7e": "Loggarna är inte tillgängliga.",
-  "9aa26fe0aa4b2baa": "Äldre loggutdata har tagits bort.",
-  "9315f3f5d8e6c334": "Det finns inga loggutdata än.",
-  "6aca71dbb0264ead": "Lämna tomt för att låta Robot Code starta servern vid behov.",
-  "9117f8b3ed8af365": "Kör `t3 connect link` på värden och starta sedan om Robot Code där.",
-  "0f172299b1565ae2": "Den här miljön kör en äldre version av Robot Code. Uppdatera den för att schemalägga en engångsuppgift, eller välj ett annat schema.",
-  "278ff31dae95df24": [
-    "Update Robot Code on ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " to manage its secret providers."
-  ],
-  "a97059e6d553047d": "Läs om användningsdata och hur du väljer bort insamlingen.",
-  "3b027ee851c9cb10": ["Användningsdata. ", ["telemetryOff"]],
-  "c361477a9587d62f": "Meddelanden för beroenden, resurser och valfria verktyg som Robot Code använder.",
-  "f92db28e7cb91b52": "Robot Code är en inofficiell fork av T3 Code. Projektet underhålls oberoende och är inte knutet till T3 Tools, Inc.",
-  "d7c4f4e4e5680b06": "Visa guiden",
-  "0c6bb46aac31539b": ["Robot Code använder redan detta för ”", ["command"], "”."],
-  "61c365b62013fb92": "Med GNOME-tillägget för Robot Code kan du fånga andra fönster och ta in dem i ditt utkast. Logga ut en gång efter installationen.",
-  "fa721ad595d6661f": "Aktivera Robot Code SnapShots för att börja fånga fönster.",
-  "b576610d10557919": "Kontrollera Robot Code SnapShots i GNOME Extensions och försök sedan igen.",
-  "0ac50ea79304f97a": "Med Robot Codes fångsthjälp kan du fånga andra appar och återgå till ditt utkast. Den ingår i Robot Code.",
-  "fd0f04f3c634d3a1": "Ingår i Robot Code. Ingen nedladdning behövs.",
-  "9765bd34cca656de": "Släpp .json-filer från Robot Code eller VS Code",
-  "a8ed885192962731": "Om Robot Code inte öppnas igen efter omstarten öppnar du det igen.",
-  "8090a76a67a93c5a": "Leverantören är installerad men inaktiverad för nya sessioner i Robot Code.",
-  "b677b31b4cb5bd30": "Den här inställningen finns inte längre i den Robot Code-version som den här miljön kör.",
-  "9b43a21d8d4d5a48": "Miljön stöder inte den här inställningen. Uppdatera Robot Code där.",
-  "bfdd039e63e52460": "Användningsdata",
-  "008918250ea11910": "Robot Code start",
-  "8b305a9a343022dc": "Robot Code kunde inte läsa mappens sökväg.",
-  "cf602f16d38ff926": [
-    ["free"],
-    " kvar där Robot Code sparar sina data och worktrees. Agenterna misslyckas när det är fullt. Ta bort worktrees du inte längre behöver."
-  ],
-  "1fe47cf2b7eaac10": "Det gick inte att starta om",
-  "cb10fd59e6b84f85": ["Byggd ", ["time"], ". Starta om för att använda den."],
-  "7c01def1b81014ce": "Startar om…",
-  "cc18f20c8fdbbe81": "Starta om",
-  "eeb40c932825c4ca": "Ny version klar",
-  "2fe917491ca0ae60": "uppdatera Robot Code på den datorn",
-  "84d0eac00a35d4f5": [
-    "Robot Code har fortfarande ",
-    ["current"],
-    ". Installera ",
-    ["version"],
-    " igen med uppdateringsknappen."
-  ],
-  "c1cb090e0a824497": "Miljö"
+  "3f03e263cdc77407": "Skicka igen när de visas i utkastet."
 }
