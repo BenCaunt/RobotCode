@@ -237,7 +237,10 @@ export function isClearComposerCommand(text: string): boolean {
   return /^\/clear\s*$/i.test(text.trim());
 }
 
-/** `/progress [focus]`, `/side [prompt]`, or its alias `/btw [prompt]`, as the whole message. */
+export function isForkComposerCommand(text: string): boolean {
+  return text.trim().toLowerCase() === "/fork";
+}
+
 export function parseSideChatCommand(text: string): { prompt: string; progress?: true } | null {
   const progress = /^\/progress(?:\s+([\s\S]*))?$/i.exec(text.trim());
   if (progress) return { prompt: progress[1]?.trim() ?? "", progress: true };
