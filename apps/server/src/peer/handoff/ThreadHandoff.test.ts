@@ -682,8 +682,8 @@ it.live("a thread whose subagents were stopped moves with their task and their w
         .pipe(Effect.flip);
       expect(refused.message).toContain("subagents are still working");
 
+      // Dispose before stopping so the completion cannot wake the parent during the move.
       const [task] = (yield* a.orchestrator.getThreadProjection(threadId)).subagents;
-      // Dispose delivery before stopping the child so the completion cannot start a parent turn.
       yield* a.orchestrator.dispatch({
         type: "delegated_task.completion-delivery.dispose",
         commandId: CommandId.make("command:delegate:laptop-login:dispose"),
@@ -695,8 +695,7 @@ it.live("a thread whose subagents were stopped moves with their task and their w
         commandId: CommandId.make("command:delegate:laptop-login:stop"),
       });
       // The subagent worked in a checkout of its own, and left a file there.
-      const child = (yield* a.orchestrator.getThreadProjection(threadId)).subagents[0]!
-        .childThreadId!;
+      const child = task!.childThreadId!;
       const own = path.join(root, "laptop-subagent");
       yield* git(laptopRepo, ["worktree", "add", "--quiet", "-b", "sub/bisect", own]);
       // Only the subagent branch uses LFS.
