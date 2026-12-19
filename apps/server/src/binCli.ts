@@ -41,6 +41,7 @@ import type { triageCommand } from "./cli/triage.ts";
 import type { uninstallCommand } from "./cli/uninstall.ts";
 import type { connectCommand, statusCommand, upCommand } from "./cli/up.ts";
 import type { updateCommand } from "./cli/update.ts";
+import type { usageCommand } from "./cli/usage.ts";
 import type { workflowCommand } from "./cli/workflow.ts";
 import { hasCloudPublicConfig } from "./cloud/hasCloudPublicConfig.ts";
 import { extendConnectionAttemptTimeout, keepOutboundFetchOnHttp1 } from "./outboundHttp.ts";
@@ -129,6 +130,7 @@ type LoadedCliSubcommand =
   | typeof tileCommand
   | typeof evaluationCommand
   | typeof feedbackCommand
+  | typeof usageCommand
   | typeof workflowCommand
   | typeof upCommand
   | typeof statusCommand
@@ -240,6 +242,11 @@ function makeSubcommandEntries(
       name: "evaluation",
       description: "Publish evaluation reports with versioned evidence.",
       load: () => import("./cli/evaluation.ts").then((m) => m.evaluationCommand),
+    },
+    {
+      name: "usage",
+      description: "Read usage and subscription limits as JSON from the running local server.",
+      load: () => import("./cli/usage.ts").then((m) => m.usageCommand),
     },
     {
       name: "feedback",
