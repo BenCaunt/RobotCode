@@ -771,6 +771,7 @@
   "08d3a0126b505350": "Anzahl",
   "08dfe6dcf5ae8c40": "Bestimmten Checkout verwenden",
   "08e2a3703f431839": "Kontrast auf Standard zurücksetzen",
+  "08e4f118ba567126": "Warten auf den nächsten Versuch",
   "08ec49219b8af68b": "Zum Auflisten dieses Disk-Images werden mehr als 128 MB Daten benötigt.",
   "08edaeb8f59af541": ["Nicht authentifiziert · ", ["method"]],
   "08ee131f304c3cfa": "Commit",
@@ -2649,22 +2650,6 @@
   "1ee0928d28ec4af2": "Anmeldeterminal des Anbieters",
   "1ee723c0197d6afc": "Span-Namen werden geladen...",
   "1ef62094cb3f667b": "Backend konnte nicht ausgeschaltet werden",
-  "1ef62b9636671aea": [
-    "Kontext komprimiert: ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    {
-      "t": "ArrowRightIcon",
-      "i": 2
-    },
-    {
-      "i": 3,
-      "v": "v"
-    },
-    " Tokens"
-  ],
   "1ef799371d37970d": "Vorschau der Aufnahme",
   "1efd8892c8bc247d": "Aufzeichnung öffnen",
   "1f04bb13e0cc55da": "Tool",
@@ -4633,6 +4618,7 @@
   "34c43b7f8aa5b66c": "Vorherige Zeilen",
   "34c59c18996e6305": "Der integrierte Browser ist in dieser Laufzeitumgebung nicht verfügbar.",
   "34cb062d3dd072f8": "Er öffnet sich in Robot Code, wenn du mit dem Rechner verbunden bist, auf dem er läuft.",
+  "34cd7ecdba15034c": "Kontext komprimiert",
   "34e472ad2c868a09": "Spracheinstellungen öffnen",
   "34e636c7270974ef": "Auswahl entfernen",
   "34e6a30e96e3a25c": "Projektgruppierung",
@@ -10337,6 +10323,22 @@
     " antworten? Drück"
   ],
   "6e63446be265174c": "Issues öffnen",
+  "6e66ea25a61c51a4": [
+    "(",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    {
+      "t": "ArrowRightIcon",
+      "i": 2
+    },
+    {
+      "i": 3,
+      "v": "v"
+    },
+    " Tokens)"
+  ],
   "6e72b298ef439944": "Aktive Anmeldung verwenden",
   "6e7978865df6e703": "Blau",
   "6e7b13e85e075f50": ["Mit ", ["label"], " verbunden"],
@@ -11681,6 +11683,16 @@
   "7b8a7cd89a22d822": "Als PNG kopieren",
   "7b997d0cd8ace5ec": "Vorwärts",
   "7bab2b82defa0500": "Du kannst hier nicht kommentieren.",
+  "7bac7ac07f4f49f6": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " Thread loslösen?"],
+        "other": [["count"], " Threads loslösen?"]
+      }
+    ]
+  ],
   "7bad506049b1cd9a": [["name"], " bereits hinzugefügt"],
   "7baeba88b961ec4c": "Umgebungsweite Einstellung. Wähle „Alle Projekte“, um sie zu ändern.",
   "7baec0e91cb4ca72": "Nächsten Montag",
@@ -13130,26 +13142,6 @@
     ]
   ],
   "8c1ea46356f640a8": "Intervall der Anbieter-Zustandsprüfung verringern",
-  "8c2d81e40e6a8454": [
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " ",
-    {
-      "i": 2,
-      "v": "v"
-    },
-    {
-      "t": "ArrowRightIcon",
-      "i": 3
-    },
-    {
-      "i": 4,
-      "v": "v"
-    },
-    " Tokens"
-  ],
   "8c31719480eb1af0": "Pull Requests in Robot Code öffnen auf Standard zurücksetzen",
   "8c390d604223f58f": [["via"], " ist nicht mehr mit ", ["label"], " verknüpft"],
   "8c4411e98c9b2ba2": ["Pausiert bei ", ["step"]],
@@ -19306,6 +19298,7 @@
   ],
   "cd7ad8d91a063d09": "Tailscale HTTPS einrichten?",
   "cd7b04b6cf312a8e": "Vor Ablauf des Caches automatisch komprimiert",
+  "cd87cdd348f8dc82": "Issues konnten nicht geladen werden",
   "cd904b1454c70227": "Dieser Client kann ändern, wer Kopplungsdaten ausstellen darf.",
   "cd9b1c1e88f7f0e7": "Bereinigungsmodell",
   "cdac45c7efe1cfcc": "keine",
@@ -20244,6 +20237,7 @@
   "d6b607cda6d4b09c": "Die Umgebung hat eine ungültige Medien-URL zurückgegeben.",
   "d6b9cc301cbf178b": "Energie-Intervall des aktiven Hosts verringern",
   "d6bc87fc6d14aa0f": "Host & Erfassung",
+  "d6c1accd646153b4": "Dadurch werden diese Threads aus deinem Bereich „Angeheftet“ entfernt.",
   "d6c43dfe20214413": "Zum Genehmigen anmelden",
   "d6cc08524015978e": "Wartet auf Genehmigung",
   "d6d2c6d7f90346d7": [

@@ -781,6 +781,7 @@
   "08d3a0126b505350": "Nombre",
   "08dfe6dcf5ae8c40": "Utiliser un checkout précis",
   "08e2a3703f431839": "Réinitialiser le contraste à la valeur par défaut",
+  "08e4f118ba567126": "En attente d’une nouvelle tentative",
   "08ec49219b8af68b": "Lister cette image disque nécessite plus de 128 Mo de données.",
   "08edaeb8f59af541": ["Non authentifié · ", ["method"]],
   "08ee131f304c3cfa": "Commit",
@@ -2677,22 +2678,6 @@
   "1ee0928d28ec4af2": "Terminal de connexion du fournisseur",
   "1ee723c0197d6afc": "Chargement des noms de spans...",
   "1ef62094cb3f667b": "Impossible de désactiver le backend",
-  "1ef62b9636671aea": [
-    "Contexte compacté de ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    {
-      "t": "ArrowRightIcon",
-      "i": 2
-    },
-    {
-      "i": 3,
-      "v": "v"
-    },
-    " tokens"
-  ],
   "1ef799371d37970d": "Enregistrement de l’aperçu",
   "1efd8892c8bc247d": "Ouvrir l’enregistrement",
   "1f04bb13e0cc55da": "Outil",
@@ -4652,6 +4637,7 @@
   "34c43b7f8aa5b66c": "Lignes précédentes",
   "34c59c18996e6305": "Le navigateur intégré n’est pas disponible dans cet environnement d’exécution.",
   "34cb062d3dd072f8": "Il s’ouvre dans Robot Code si vous êtes connecté à la machine sur laquelle il tourne.",
+  "34cd7ecdba15034c": "Contexte compacté",
   "34e472ad2c868a09": "Ouvrir les paramètres vocaux",
   "34e636c7270974ef": "Supprimer le choix",
   "34e6a30e96e3a25c": "Regroupement des projets",
@@ -10359,6 +10345,22 @@
     " ? Appuyez sur"
   ],
   "6e63446be265174c": "Ouvrir les tickets",
+  "6e66ea25a61c51a4": [
+    "(",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    {
+      "t": "ArrowRightIcon",
+      "i": 2
+    },
+    {
+      "i": 3,
+      "v": "v"
+    },
+    " tokens)"
+  ],
   "6e72b298ef439944": "Utiliser l’identifiant actif",
   "6e7978865df6e703": "Bleu",
   "6e7b13e85e075f50": ["Connecté à ", ["label"]],
@@ -11709,6 +11711,16 @@
   "7b8a7cd89a22d822": "Copier en PNG",
   "7b997d0cd8ace5ec": "Suivant",
   "7bab2b82defa0500": "Vous ne pouvez pas commenter ici.",
+  "7bac7ac07f4f49f6": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Désépingler ", ["count"], " fil ?"],
+        "other": ["Désépingler ", ["count"], " fils ?"]
+      }
+    ]
+  ],
   "7bad506049b1cd9a": [["name"], " déjà ajouté"],
   "7baeba88b961ec4c": "Paramètre propre à l’environnement. Sélectionnez Tous les projets pour le modifier.",
   "7baec0e91cb4ca72": "Lundi prochain",
@@ -13169,26 +13181,6 @@
     ]
   ],
   "8c1ea46356f640a8": "Diminuer l’intervalle de vérification de l’état des fournisseurs",
-  "8c2d81e40e6a8454": [
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " ",
-    {
-      "i": 2,
-      "v": "v"
-    },
-    {
-      "t": "ArrowRightIcon",
-      "i": 3
-    },
-    {
-      "i": 4,
-      "v": "v"
-    },
-    " tokens"
-  ],
   "8c31719480eb1af0": "Réinitialiser l’ouverture des pull requests dans Robot Code à la valeur par défaut",
   "8c390d604223f58f": [["via"], " n’est plus associé à ", ["label"]],
   "8c4411e98c9b2ba2": ["En pause à ", ["step"]],
@@ -19323,6 +19315,7 @@
   ],
   "cd7ad8d91a063d09": "Configurer Tailscale HTTPS ?",
   "cd7b04b6cf312a8e": "Compacté automatiquement avant l’expiration du cache",
+  "cd87cdd348f8dc82": "Impossible de charger les tickets",
   "cd904b1454c70227": "Ce client peut modifier les personnes autorisées à émettre des identifiants d’appairage.",
   "cd9b1c1e88f7f0e7": "Modèle de nettoyage",
   "cdac45c7efe1cfcc": "aucun",
@@ -20269,6 +20262,7 @@
   "d6b607cda6d4b09c": "L’environnement a renvoyé une URL de média non valide.",
   "d6b9cc301cbf178b": "Diminuer l’intervalle d’énergie de l’hôte actif",
   "d6bc87fc6d14aa0f": "Hôte et collecte",
+  "d6c1accd646153b4": "Ces fils seront retirés de votre section des épinglés.",
   "d6c43dfe20214413": "Connectez-vous pour approuver",
   "d6cc08524015978e": "En attente d’approbation",
   "d6d2c6d7f90346d7": [

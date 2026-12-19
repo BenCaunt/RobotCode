@@ -766,6 +766,7 @@
   "08d3a0126b505350": "Antal",
   "08dfe6dcf5ae8c40": "Använd en specifik utcheckning",
   "08e2a3703f431839": "Återställ kontrast till standard",
+  "08e4f118ba567126": "Väntar på ett nytt försök",
   "08ec49219b8af68b": "Att lista den här skivavbilden kräver mer än 128 MB data.",
   "08edaeb8f59af541": ["Inte autentiserad · ", ["method"]],
   "08ee131f304c3cfa": "Commit",
@@ -2645,22 +2646,6 @@
   "1ee0928d28ec4af2": "Leverantörens inloggningsterminal",
   "1ee723c0197d6afc": "Läser in spannamn...",
   "1ef62094cb3f667b": "Kunde inte stänga av backenden",
-  "1ef62b9636671aea": [
-    "Kontexten komprimerades ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    {
-      "t": "ArrowRightIcon",
-      "i": 2
-    },
-    {
-      "i": 3,
-      "v": "v"
-    },
-    " token"
-  ],
   "1ef799371d37970d": "Spelar in förhandsvisning",
   "1efd8892c8bc247d": "Öppna inspelningen",
   "1f04bb13e0cc55da": "Verktyg",
@@ -4622,6 +4607,7 @@
   "34c43b7f8aa5b66c": "Föregående rader",
   "34c59c18996e6305": "Den integrerade webbläsaren är inte tillgänglig i den här körmiljön.",
   "34cb062d3dd072f8": "Den öppnas i Robot Code om du är ansluten till datorn den körs på.",
+  "34cd7ecdba15034c": "Kontexten komprimerades",
   "34e472ad2c868a09": "Öppna röstinställningar",
   "34e636c7270974ef": "Ta bort val",
   "34e6a30e96e3a25c": "Projektgruppering",
@@ -10249,6 +10235,22 @@
     "? Tryck på"
   ],
   "6e63446be265174c": "Öppna ärenden",
+  "6e66ea25a61c51a4": [
+    "(",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    {
+      "t": "ArrowRightIcon",
+      "i": 2
+    },
+    {
+      "i": 3,
+      "v": "v"
+    },
+    " token)"
+  ],
   "6e72b298ef439944": "Använd aktiv inloggning",
   "6e7978865df6e703": "Blå",
   "6e7b13e85e075f50": ["Ansluten till ", ["label"]],
@@ -11575,6 +11577,16 @@
   "7b8a7cd89a22d822": "Kopiera som PNG",
   "7b997d0cd8ace5ec": "Framåt",
   "7bab2b82defa0500": "Du kan inte kommentera här.",
+  "7bac7ac07f4f49f6": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Lossa ", ["count"], " tråd?"],
+        "other": ["Lossa ", ["count"], " trådar?"]
+      }
+    ]
+  ],
   "7bad506049b1cd9a": [["name"], " är redan tillagd"],
   "7baeba88b961ec4c": "Inställning för hela miljön. Välj Alla projekt för att ändra den.",
   "7baec0e91cb4ca72": "Nästa måndag",
@@ -13020,26 +13032,6 @@
     ]
   ],
   "8c1ea46356f640a8": "Minska intervall för leverantörens hälsokontroll",
-  "8c2d81e40e6a8454": [
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " ",
-    {
-      "i": 2,
-      "v": "v"
-    },
-    {
-      "t": "ArrowRightIcon",
-      "i": 3
-    },
-    {
-      "i": 4,
-      "v": "v"
-    },
-    " token"
-  ],
   "8c31719480eb1af0": "Återställ Öppna pull requests i Robot Code till standard",
   "8c390d604223f58f": [["via"], " är inte längre länkad till ", ["label"]],
   "8c4411e98c9b2ba2": ["Pausad vid ", ["step"]],
@@ -19105,6 +19097,7 @@
   ],
   "cd7ad8d91a063d09": "Konfigurera Tailscale HTTPS?",
   "cd7b04b6cf312a8e": "Komprimerades automatiskt innan cachen gick ut",
+  "cd87cdd348f8dc82": "Kunde inte läsa in ärenden",
   "cd904b1454c70227": "Den här klienten kan ändra vem som får utfärda parkopplingsuppgifter.",
   "cd9b1c1e88f7f0e7": "Rensningsmodell",
   "cdac45c7efe1cfcc": "inga",
@@ -20040,6 +20033,7 @@
   "d6b607cda6d4b09c": "Miljön returnerade en ogiltig media-URL.",
   "d6b9cc301cbf178b": "Minska strömintervall för aktiv värd",
   "d6bc87fc6d14aa0f": "Värd och insamling",
+  "d6c1accd646153b4": "Det här flyttar dessa trådar från dina fästa trådar.",
   "d6c43dfe20214413": "Logga in för att godkänna",
   "d6cc08524015978e": "Väntar på godkännande",
   "d6d2c6d7f90346d7": [

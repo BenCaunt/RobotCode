@@ -777,6 +777,7 @@
   "08d3a0126b505350": "Count",
   "08dfe6dcf5ae8c40": "Use a specific checkout",
   "08e2a3703f431839": "Reset contrast to default",
+  "08e4f118ba567126": "Waiting to retry",
   "08ec49219b8af68b": "Listing this disk image needs more than 128 MB of data.",
   "08edaeb8f59af541": ["Not authenticated · ", ["method"]],
   "08ee131f304c3cfa": "Commit",
@@ -2631,22 +2632,6 @@
   "1ee0928d28ec4af2": "Provider sign-in terminal",
   "1ee723c0197d6afc": "Loading span names...",
   "1ef62094cb3f667b": "Could not switch backend off",
-  "1ef62b9636671aea": [
-    "Context compacted ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    {
-      "t": "ArrowRightIcon",
-      "i": 2
-    },
-    {
-      "i": 3,
-      "v": "v"
-    },
-    " tokens"
-  ],
   "1ef799371d37970d": "Recording preview",
   "1efd8892c8bc247d": "Open recording",
   "1f04bb13e0cc55da": "Tool",
@@ -4599,6 +4584,7 @@
   "34c43b7f8aa5b66c": "Previous rows",
   "34c59c18996e6305": "The integrated browser is unavailable in this runtime.",
   "34cb062d3dd072f8": "It opens in Robot Code if you're connected to the machine it runs on.",
+  "34cd7ecdba15034c": "Context compacted",
   "34e472ad2c868a09": "Open voice settings",
   "34e636c7270974ef": "Remove choice",
   "34e6a30e96e3a25c": "Project Grouping",
@@ -10193,6 +10179,22 @@
     "? Press"
   ],
   "6e63446be265174c": "Open issues",
+  "6e66ea25a61c51a4": [
+    "(",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    {
+      "t": "ArrowRightIcon",
+      "i": 2
+    },
+    {
+      "i": 3,
+      "v": "v"
+    },
+    " tokens)"
+  ],
   "6e72b298ef439944": "Use active login",
   "6e7978865df6e703": "Blue",
   "6e7b13e85e075f50": ["Connected to ", ["label"]],
@@ -11516,6 +11518,16 @@
   "7b8a7cd89a22d822": "Copy as PNG",
   "7b997d0cd8ace5ec": "Forward",
   "7bab2b82defa0500": "You cannot comment here.",
+  "7bac7ac07f4f49f6": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["Unpin ", ["count"], " thread?"],
+        "other": ["Unpin ", ["count"], " threads?"]
+      }
+    ]
+  ],
   "7bad506049b1cd9a": ["Already added ", ["name"]],
   "7baeba88b961ec4c": "Environment-wide setting. Select All projects to change it.",
   "7baec0e91cb4ca72": "Next Monday",
@@ -12945,26 +12957,6 @@
     ]
   ],
   "8c1ea46356f640a8": "Decrease provider health check interval",
-  "8c2d81e40e6a8454": [
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " ",
-    {
-      "i": 2,
-      "v": "v"
-    },
-    {
-      "t": "ArrowRightIcon",
-      "i": 3
-    },
-    {
-      "i": 4,
-      "v": "v"
-    },
-    " tokens"
-  ],
   "8c31719480eb1af0": "Reset open pull requests in Robot Code to default",
   "8c390d604223f58f": [["via"], " is no longer linked to ", ["label"]],
   "8c4411e98c9b2ba2": ["Paused at ", ["step"]],
@@ -18991,6 +18983,7 @@
   ],
   "cd7ad8d91a063d09": "Set up Tailscale HTTPS?",
   "cd7b04b6cf312a8e": "Auto-compacted before cache expiry",
+  "cd87cdd348f8dc82": "Could not load issues",
   "cd904b1454c70227": "This client can change who can issue pairing credentials.",
   "cd9b1c1e88f7f0e7": "Cleanup model",
   "cdac45c7efe1cfcc": "none",
@@ -19919,6 +19912,7 @@
   "d6b607cda6d4b09c": "The environment returned an invalid media URL.",
   "d6b9cc301cbf178b": "Decrease active host power interval",
   "d6bc87fc6d14aa0f": "Host & collection",
+  "d6c1accd646153b4": "This will move these threads out of your pinned section.",
   "d6c43dfe20214413": "Sign in to approve",
   "d6cc08524015978e": "Waiting for approval",
   "d6d2c6d7f90346d7": [

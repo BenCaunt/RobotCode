@@ -765,6 +765,7 @@
   "08d3a0126b505350": "Recuento",
   "08dfe6dcf5ae8c40": "Usar un checkout concreto",
   "08e2a3703f431839": "Restablecer el contraste al valor predeterminado",
+  "08e4f118ba567126": "Esperando para volver a intentarlo",
   "08ec49219b8af68b": "Para listar esta imagen de disco se necesitan más de 128 MB de datos.",
   "08edaeb8f59af541": ["No autenticado · ", ["method"]],
   "08ee131f304c3cfa": "Commit",
@@ -2651,22 +2652,6 @@
   "1ee0928d28ec4af2": "Terminal de inicio de sesión del proveedor",
   "1ee723c0197d6afc": "Cargando nombres de span...",
   "1ef62094cb3f667b": "No se pudo desactivar el backend",
-  "1ef62b9636671aea": [
-    "Contexto compactado ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    {
-      "t": "ArrowRightIcon",
-      "i": 2
-    },
-    {
-      "i": 3,
-      "v": "v"
-    },
-    " tokens"
-  ],
   "1ef799371d37970d": "Grabando la vista previa",
   "1efd8892c8bc247d": "Abrir grabación",
   "1f04bb13e0cc55da": "Herramienta",
@@ -4629,6 +4614,7 @@
   "34c43b7f8aa5b66c": "Filas anteriores",
   "34c59c18996e6305": "El navegador integrado no está disponible en este entorno de ejecución.",
   "34cb062d3dd072f8": "Se abre en Robot Code si estás conectado a la máquina en la que se ejecuta.",
+  "34cd7ecdba15034c": "Contexto compactado",
   "34e472ad2c868a09": "Abrir ajustes de voz",
   "34e636c7270974ef": "Quitar opción",
   "34e6a30e96e3a25c": "Agrupación de proyectos",
@@ -10313,6 +10299,22 @@
     "? Pulsa"
   ],
   "6e63446be265174c": "Abrir issues",
+  "6e66ea25a61c51a4": [
+    "(",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    {
+      "t": "ArrowRightIcon",
+      "i": 2
+    },
+    {
+      "i": 3,
+      "v": "v"
+    },
+    " tokens)"
+  ],
   "6e72b298ef439944": "Usar el inicio de sesión activo",
   "6e7978865df6e703": "Azul",
   "6e7b13e85e075f50": ["Conectado a ", ["label"]],
@@ -11661,6 +11663,16 @@
   "7b8a7cd89a22d822": "Copiar como PNG",
   "7b997d0cd8ace5ec": "Adelante",
   "7bab2b82defa0500": "No puedes comentar aquí.",
+  "7bac7ac07f4f49f6": [
+    [
+      "count",
+      "plural",
+      {
+        "one": ["¿Desfijar ", ["count"], " hilo?"],
+        "other": ["¿Desfijar ", ["count"], " hilos?"]
+      }
+    ]
+  ],
   "7bad506049b1cd9a": [["name"], " ya está añadido"],
   "7baeba88b961ec4c": "Ajuste de todo el entorno. Selecciona Todos los proyectos para cambiarlo.",
   "7baec0e91cb4ca72": "El próximo lunes",
@@ -13117,26 +13129,6 @@
     ]
   ],
   "8c1ea46356f640a8": "Reducir el intervalo de comprobación de estado de proveedores",
-  "8c2d81e40e6a8454": [
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " ",
-    {
-      "i": 2,
-      "v": "v"
-    },
-    {
-      "t": "ArrowRightIcon",
-      "i": 3
-    },
-    {
-      "i": 4,
-      "v": "v"
-    },
-    " tokens"
-  ],
   "8c31719480eb1af0": "Restablecer abrir pull requests en Robot Code al valor predeterminado",
   "8c390d604223f58f": [["via"], " ya no está vinculado a ", ["label"]],
   "8c4411e98c9b2ba2": ["En pausa en ", ["step"]],
@@ -19251,6 +19243,7 @@
   ],
   "cd7ad8d91a063d09": "¿Configurar HTTPS de Tailscale?",
   "cd7b04b6cf312a8e": "Compactado automáticamente antes de que caducara la caché",
+  "cd87cdd348f8dc82": "No se pudieron cargar las issues",
   "cd904b1454c70227": "Este cliente puede cambiar quién puede emitir credenciales de emparejamiento.",
   "cd9b1c1e88f7f0e7": "Modelo de limpieza",
   "cdac45c7efe1cfcc": "ninguna",
@@ -20186,6 +20179,7 @@
   "d6b607cda6d4b09c": "El entorno devolvió una URL de contenido no válida.",
   "d6b9cc301cbf178b": "Reducir el intervalo de energía del host activo",
   "d6bc87fc6d14aa0f": "Host y recopilación",
+  "d6c1accd646153b4": "Esto sacará estos hilos de tu sección de fijados.",
   "d6c43dfe20214413": "Inicia sesión para aprobar",
   "d6cc08524015978e": "Esperando aprobación",
   "d6d2c6d7f90346d7": [

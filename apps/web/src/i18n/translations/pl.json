@@ -820,6 +820,7 @@
   "08d3a0126b505350": "Liczba",
   "08dfe6dcf5ae8c40": "Użyj konkretnego checkoutu",
   "08e2a3703f431839": "Przywróć domyślny kontrast",
+  "08e4f118ba567126": "Oczekiwanie na ponowną próbę",
   "08ec49219b8af68b": "Wyświetlenie zawartości tego obrazu dysku wymaga ponad 128 MB danych.",
   "08edaeb8f59af541": ["Brak uwierzytelnienia · ", ["method"]],
   "08ee131f304c3cfa": "Commit",
@@ -2800,22 +2801,6 @@
   "1ee0928d28ec4af2": "Terminal logowania dostawcy",
   "1ee723c0197d6afc": "Ładowanie nazw spanów...",
   "1ef62094cb3f667b": "Nie udało się wyłączyć backendu",
-  "1ef62b9636671aea": [
-    "Skompaktowano kontekst ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    {
-      "t": "ArrowRightIcon",
-      "i": 2
-    },
-    {
-      "i": 3,
-      "v": "v"
-    },
-    " tokenów"
-  ],
   "1ef799371d37970d": "Podgląd nagrania",
   "1efd8892c8bc247d": "Open recording",
   "1f04bb13e0cc55da": "Narzędzie",
@@ -4889,6 +4874,7 @@
   "34c43b7f8aa5b66c": "Poprzednie wiersze",
   "34c59c18996e6305": "Zintegrowana przeglądarka jest niedostępna w tym środowisku uruchomieniowym.",
   "34cb062d3dd072f8": "It opens in Robot Code if you're connected to the machine it runs on.",
+  "34cd7ecdba15034c": "Kontekst skompaktowany",
   "34e472ad2c868a09": "Otwórz ustawienia głosu",
   "34e636c7270974ef": "Usuń wybór",
   "34e6a30e96e3a25c": "Grupowanie projektów",
@@ -11004,6 +10990,22 @@
     "? Naciśnij"
   ],
   "6e63446be265174c": "Otwórz zgłoszenia",
+  "6e66ea25a61c51a4": [
+    "(",
+    {
+      "i": 1,
+      "v": "v"
+    },
+    {
+      "t": "ArrowRightIcon",
+      "i": 2
+    },
+    {
+      "i": 3,
+      "v": "v"
+    },
+    " tokenów)"
+  ],
   "6e72b298ef439944": "Użyj aktywnego loginu",
   "6e7978865df6e703": "Niebieski",
   "6e7b13e85e075f50": ["Połączono z ", ["label"]],
@@ -12433,6 +12435,18 @@
   "7b8a7cd89a22d822": "Kopiuj jako PNG",
   "7b997d0cd8ace5ec": "Dalej",
   "7bab2b82defa0500": "Nie możesz tutaj komentować.",
+  "7bac7ac07f4f49f6": [
+    [
+      "count",
+      "plural",
+      {
+        "few": ["Odepnąć ", ["count"], " wątki?"],
+        "many": ["Odepnąć ", ["count"], " wątków?"],
+        "one": ["Odepnąć ", ["count"], " wątek?"],
+        "other": ["Odepnąć ", ["count"], " wątków?"]
+      }
+    ]
+  ],
   "7bad506049b1cd9a": ["Już dodano ", ["name"]],
   "7baeba88b961ec4c": "Ustawienie dla całego środowiska. Wybierz Wszystkie projekty, aby je zmienić.",
   "7baec0e91cb4ca72": "Przyszły poniedziałek",
@@ -13964,26 +13978,6 @@
     ]
   ],
   "8c1ea46356f640a8": "Zmniejsz interwał sprawdzania kondycji dostawcy",
-  "8c2d81e40e6a8454": [
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " ",
-    {
-      "i": 2,
-      "v": "v"
-    },
-    {
-      "t": "ArrowRightIcon",
-      "i": 3
-    },
-    {
-      "i": 4,
-      "v": "v"
-    },
-    " tokenów"
-  ],
   "8c31719480eb1af0": "Reset open pull requests in Robot Code to default",
   "8c390d604223f58f": [["via"], " nie jest już powiązane z ", ["label"]],
   "8c4411e98c9b2ba2": ["Wstrzymano na ", ["step"]],
@@ -20599,6 +20593,7 @@
   ],
   "cd7ad8d91a063d09": "Skonfigurować Tailscale HTTPS?",
   "cd7b04b6cf312a8e": "Automatycznie skompaktowano przed wygaśnięciem cache",
+  "cd87cdd348f8dc82": "Nie udało się wczytać zgłoszeń",
   "cd904b1454c70227": "Ten klient może zmieniać, kto może wystawiać dane parowania.",
   "cd9b1c1e88f7f0e7": "Model czyszczenia",
   "cdac45c7efe1cfcc": "brak",
@@ -21635,6 +21630,7 @@
   "d6b607cda6d4b09c": "Środowisko zwróciło nieprawidłowy adres URL multimediów.",
   "d6b9cc301cbf178b": "Zmniejsz interwał zasilania aktywnego hosta",
   "d6bc87fc6d14aa0f": "Host i zbieranie",
+  "d6c1accd646153b4": "To przeniesie te wątki poza sekcję przypiętych.",
   "d6c43dfe20214413": "Zaloguj się, aby zatwierdzić",
   "d6cc08524015978e": "Oczekiwanie na zatwierdzenie",
   "d6d2c6d7f90346d7": [
