@@ -3788,6 +3788,7 @@
   "2c7c50c2fa083703": "Delete old rotated logs",
   "2c7dd1701c1e4878": "The provider recorded file content without a diff.",
   "2c88228dcf68136f": "Click a choice, or press Esc and pick with a number.",
+  "2c9a9539e606d4fd": "No threads in the selected environments",
   "2c9f15303f6643dd": "Provider",
   "2ca15ba9ec14d00b": "Copy trace ID",
   "2ca22ce96f00d9a1": [["count"], "h ago"],
@@ -14060,6 +14061,7 @@
   "991e292dfcee7568": ["Dismiss (", ["shortcut"], ")"],
   "99203222db28dd1c": "This copy is read-only.",
   "9920fdb274a59504": "Prefer",
+  "9934be8a15d616f3": [["amount"], " (partial)"],
   "993cd6be4bbfd191": [["server"], " app"],
   "993dcd04611f9571": "Save securely",
   "994ab7ae7bbd56f2": "Interrupt the current turn before reverting checkpoints.",
@@ -20579,6 +20581,7 @@
   "dda62607690bac8e": "Code and terminal need a fixed-width font, so the current font was kept.",
   "dda722035074c27b": ["Step ", ["step"], " of ", ["total"]],
   "ddad5f3e1b49fc82": "Titles kept",
+  "ddadb39f4b251309": [["count"], "+ files"],
   "ddb4eff81475fcdd": "Closed elsewhere",
   "ddb7e6f8ce99e657": "Only someone who can run agents on this machine can send or decline it.",
   "ddbc84accf09c801": [
