@@ -421,7 +421,6 @@
   "048f1619c9b7a71d": "Échec de la mise à jour",
   "048f85ecd7dc17b2": "Reconnectez cet appareil pour configurer son fournisseur, ou sélectionnez un autre appareil.",
   "0492d000917ad57f": "Votre prompt contient « ultrathink ». Retirez-le pour modifier cette option.",
-  "0494da6b334ce1dc": [["count"], " j"],
   "04abeda4a56d909d": "Autres dépôts...",
   "04c843c8b869cb4d": "Impossible de charger la dernière exécution.",
   "04c97ae61f290b83": "Les discussions annexes sont disponibles après le premier message.",
@@ -806,7 +805,6 @@
   "095a31bac63ac346": "Impossible de mettre à jour la pull request du fil",
   "095abb3f0fdaa0a3": "Choisissez le son joué au début de la capture.",
   "095fd3460c161958": "Il ne figure plus sur votre compte T3 Connect.",
-  "09699211838572a5": "Connexion requise",
   "096b3d102dab8453": ["Ouvrir ", ["path"], " dans Code"],
   "096c369a6b22480b": "Trier",
   "097214df6550b5b2": "trier projets barre latérale manuel créés récents",
@@ -1799,7 +1797,6 @@
   "14f9582ca9470f21": "La tâche est dans la zone de saisie. Relisez-la, puis envoyez.",
   "14f96c8b70800339": "Impossible de lire les configurations de vos agents",
   "15054a99a0bf2e22": "L’identifiant enregistré a été refusé.",
-  "1513719fec2eab1c": "Connecté",
   "1513a15edb785f58": "Retour à l'exécution",
   "15166c1be00d83be": "Indisponible",
   "1517e82329a0bdd1": ["Supprimer la branche ", ["branch"], " ?"],
@@ -1989,16 +1986,6 @@
   "16aa88bba52da633": "Préparation...",
   "16c02d4e869171fd": "Contexte compacté",
   "16c4d5f3c37666d0": "Réinitialiser le démarrage des nouveaux worktrees depuis le remote à la valeur par défaut",
-  "16c4ec04bb4ced1f": [
-    [
-      "attempt",
-      "plural",
-      {
-        "one": ["Erreur du fournisseur après ", ["progress"], " tentative"],
-        "other": ["Erreur du fournisseur après ", ["progress"], " tentatives"]
-      }
-    ]
-  ],
   "16c7db717f07a9cc": [
     "Vérifiez si un proxy inverse devant ",
     ["host"],
@@ -2250,7 +2237,6 @@
   "19df05d390e2c3ae": "Afficher tous les projets",
   "19e2a9ff13a49122": "Voix",
   "19eaab0f8c742cb5": "La réponse citée est indisponible",
-  "19eb5d33bba23381": "La passerelle MCP est désactivée, les agents n'utilisent donc pas ces connexions.",
   "19ec7f443ee94399": "Mettez à jour T3 Code sur cet environnement pour l’associer directement.",
   "19f2cd6eba241fe0": "Branche mise à jour avec la branche de base",
   "19f516bedbfd712b": ["Impossible de lire ce fil via ", ["via"]],
@@ -3296,7 +3282,6 @@
   "261991dd979b4b5a": "Impossible de copier le lien du prompt",
   "261dc1d79b08bab9": ["Impossible de rediriger le port ", ["port"]],
   "26219f91e1ed3059": ["Depuis ", ["branch"]],
-  "2623428ac6566efa": [["count"], " h"],
   "2628614d596fcd69": "Redémarrer et désactiver",
   "262b629fedc268a3": "Sarcelle",
   "26385d745de3bcb3": "Faire défiler le navigateur d’aperçu",
@@ -3455,7 +3440,6 @@
   ],
   "27cfe63acdff2608": "Fermer l’enregistrement",
   "27e2c59b9e59f246": "Cette connexion ne peut pas importer de projets ni d’historique de fils.",
-  "27e7ad8e58037a82": "La passerelle MCP est désactivée, vous ne pouvez donc pas vous connecter ici.",
   "27e89072d73dbfdf": "Ouvrir les pull requests dans Robot Code",
   "27eaed50af3b806b": "Cette connexion ne peut pas modifier les paramètres de l’environnement.",
   "27ed0fe1082a5cd1": [
@@ -5991,7 +5975,6 @@
     ". Chaque app nécessite toujours votre approbation."
   ],
   "41210f99adeeba78": "Exige un second clic sur le bouton d’archivage du fil avant de l’archiver.",
-  "412211be51fc42c1": "La passerelle MCP est désactivée. Activez-la dans Labs pour utiliser les connexions ici.",
   "4124c529476df32b": [["label"], " ", ["elapsed"]],
   "4125238369262ae7": "Modèle pour les messages de commit, le texte des pull requests et les noms de branche ou de bookmark. Désactivé, le modèle de génération de texte configuré pour cet environnement est utilisé.",
   "4126e9ffcc03ecca": "Autoriser l’exécution des workflows",
@@ -7181,7 +7164,6 @@
   "4cedf35251137750": "Terminal : afficher/masquer",
   "4cf9f622f256004d": "Dossier de travail introuvable",
   "4cfac1a091aae90a": "Tout est terminé",
-  "4cfc9c05b5b568d7": "Autres serveurs",
   "4d039d9988e03605": [
     [
       "count",
@@ -7293,16 +7275,6 @@
   "4e8cd5d0917d4178": "cet appareil",
   "4e9261fd5a8a796f": ["Capture ", ["id"], " : ", ["error"]],
   "4ea34a7a4ea1a5fe": "Tentative de vérification des pull requests associées",
-  "4eabca0c205a03e4": [
-    [
-      "attempt",
-      "plural",
-      {
-        "one": ["Limite d’utilisation atteinte après ", ["progress"], " tentative"],
-        "other": ["Limite d’utilisation atteinte après ", ["progress"], " tentatives"]
-      }
-    ]
-  ],
   "4eb6ec087020ac5a": "Réinitialiser la confirmation avant de désépingler à la valeur par défaut",
   "4eb7f15cce666cb4": "Branche supprimée",
   "4ec0de91eee41e29": ["Utilise le jeton agent-device de cette machine (", ["signedInAs"], ")."],
@@ -10646,7 +10618,7 @@
     ]
   ],
   "71d8b593668d2106": "Aucun langage correspondant.",
-  "71d97f138542bbf4": [["field"], " est requis sur ", ["target"], "."],
+  "71d97f138542bbf4": [["field"], " est requise sur ", ["target"], "."],
   "71eba0368e8e3de1": "Lire les préférences de l’environnement",
   "71ee8b6390cd3633": "Renvoyez quand ce sera prêt.",
   "71ef516a6e88d519": "Impossible de charger la clé de preuve DPoP.",
@@ -11763,7 +11735,6 @@
   "7c2614aa89993513": "Échec de la suppression de la saisie du terminal",
   "7c2af1631c00a70c": "Aucune erreur signalée",
   "7c32d550f0146dc8": "Ouvrir les liens dans",
-  "7c3356f5c9b20257": "<1 min",
   "7c34683f9c12650d": "Supprimer la clé…",
   "7c3adb711cde1998": ["Crée ", ["path"]],
   "7c4076aaba473d60": "Plusieurs modèles nécessitent un nouveau fil dans un projet Git. Chacun a son propre worktree.",
@@ -17680,16 +17651,6 @@
       }
     ]
   ],
-  "bbcaa620cee86923": [
-    [
-      "attempt",
-      "plural",
-      {
-        "one": ["Fournisseur rétabli (", ["progress"], " tentative)"],
-        "other": ["Fournisseur rétabli (", ["progress"], " tentatives)"]
-      }
-    ]
-  ],
   "bbcecf4812943489": "Mettre à jour",
   "bbdf85f06b8cc315": "Le propriétaire voit votre nom et approuve chaque message avant qu’il parvienne à l’agent.",
   "bbe34284050132a0": "Ouvrir le fil créé",
@@ -17885,7 +17846,6 @@
   ],
   "bdf0ae3b21ae39bf": "restaurer rouvrir supprimés historique projets",
   "bdfd50409fc94532": "Fermer l’aperçu flottant",
-  "be0b1613de92e6ea": [["count"], " min"],
   "be1da3273ffdb5bd": "Réessayer",
   "be1e716fc1201e27": "Suivant",
   "be1f3ea0fa490562": "Le raccourci correspondant le plus récent l’emporte quand les deux conditions peuvent s’appliquer.",
@@ -23378,10 +23338,6 @@
   "f8aff030f772cdeb": "Machine sur laquelle continuer",
   "f8b3f2e302dc515d": "Portée des environnements",
   "f8be9f2e7fa61f7a": "Historique des expériences",
-  "f8bfe6b9e3a7d662": [
-    ["target"],
-    " fait correspondre ce modèle. Retirez-le de « Appliquer à » ou effacez d’abord sa correspondance."
-  ],
   "f8c163a469780599": "Le raccourci clavier n’a pas été supprimé.",
   "f8c4463601e2eb2e": "Détails",
   "f8d774cd63910456": "Chargement des échecs...",
@@ -24031,5 +23987,192 @@
     ]
   ],
   "fff4e0dabbb7668d": "Nouveau fil dans le groupe",
-  "fffe0c4762768026": "Tout réinitialiser"
+  "fffe0c4762768026": "Tout réinitialiser",
+  "cbf47c59b0ae22c4": "Connecté",
+  "a41f942a5d5544d7": "Connexion requise",
+  "c7b3ae5f93e6f973": "Autres serveurs",
+  "e68dd637d9cfef4e": "La passerelle MCP est désactivée, vous ne pouvez donc pas vous connecter ici.",
+  "ebdbdde697bb064d": "La passerelle MCP est désactivée, les agents n'utilisent donc pas ces connexions.",
+  "8fe865d8891b046f": "La passerelle MCP est désactivée. Activez-la dans Labs pour utiliser les connexions ici.",
+  "263afa19a3ef31de": [
+    [
+      "attempt",
+      "plural",
+      {
+        "one": ["Fournisseur rétabli (", ["progress"], " tentative)"],
+        "other": ["Fournisseur rétabli (", ["progress"], " tentatives)"]
+      }
+    ]
+  ],
+  "52d574b7f1eaf3ce": [
+    [
+      "attempt",
+      "plural",
+      {
+        "one": ["Limite d’utilisation atteinte après ", ["progress"], " tentative"],
+        "other": ["Limite d’utilisation atteinte après ", ["progress"], " tentatives"]
+      }
+    ]
+  ],
+  "a0b431fe56ba143a": [
+    [
+      "attempt",
+      "plural",
+      {
+        "one": ["Erreur du fournisseur après ", ["progress"], " tentative"],
+        "other": ["Erreur du fournisseur après ", ["progress"], " tentatives"]
+      }
+    ]
+  ],
+  "652e3e4292197762": "Seulement quand un fil a besoin de vous",
+  "80a5a5cada75eaa6": "Approbations, questions et échecs. Les tours terminés restent silencieux.",
+  "500ee9f256ddaf2f": "Certificat non approuvé",
+  "75bda118b81be0be": "T3 Code n'a pas pu vérifier le certificat TLS du serveur MCP lors de la vérification des options de connexion. Si vous utilisez une autorité de certification privée, définissez NODE_EXTRA_CA_CERTS sur le chemin de son fichier PEM et redémarrez le serveur T3 Code.",
+  "0aa70bdc67e51816": "notification son silencieux fin terminé approbation saisie échec",
+  "49a7a4ee4cebf518": "Les correspondances de modèles ne peuvent pas former de cycle.",
+  "479fd7841e2bcf7c": [["field"], " est requise."],
+  "c3de9d2c72180c5a": [
+    [
+      "count",
+      "plural",
+      {
+        "=1": [
+          ["target"],
+          " fait correspondre ce modèle. Retirez-le de « Appliquer à » ou effacez d’abord sa correspondance."
+        ],
+        "other": [
+          ["target"],
+          " font correspondre ce modèle. Retirez-les de « Appliquer à » ou effacez d’abord leurs correspondances."
+        ]
+      }
+    ]
+  ],
+  "9f42ea1a264a99bd": [
+    "Ouvert ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["il y a ", ["count"], " h"],
+        "minutes": ["il y a ", ["count"], " min"],
+        "now": "à l’instant",
+        "other": ["il y a ", ["count"], " j"]
+      }
+    ]
+  ],
+  "dd64ea6549b72a54": [
+    "Fermé ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["il y a ", ["count"], " h"],
+        "minutes": ["il y a ", ["count"], " min"],
+        "now": "à l’instant",
+        "other": ["il y a ", ["count"], " j"]
+      }
+    ]
+  ],
+  "0ae5631a48a3f69f": [
+    "Mis à jour ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["il y a ", ["count"], " h"],
+        "minutes": ["il y a ", ["count"], " min"],
+        "now": "à l’instant",
+        "other": ["il y a ", ["count"], " j"]
+      }
+    ]
+  ],
+  "9da2c420fd6b4f71": [
+    "Demandé ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["il y a ", ["count"], " h"],
+        "minutes": ["il y a ", ["count"], " min"],
+        "now": "à l’instant",
+        "other": ["il y a ", ["count"], " j"]
+      }
+    ]
+  ],
+  "6788f89a9d8b676d": [
+    "demandé ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["il y a ", ["count"], " h"],
+        "minutes": ["il y a ", ["count"], " min"],
+        "now": "à l’instant",
+        "other": ["il y a ", ["count"], " j"]
+      }
+    ]
+  ],
+  "82db057fe2984d62": [
+    "répondu ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["il y a ", ["count"], " h"],
+        "minutes": ["il y a ", ["count"], " min"],
+        "now": "à l’instant",
+        "other": ["il y a ", ["count"], " j"]
+      }
+    ]
+  ],
+  "87b26e723e2264c4": [
+    "par vous, ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["il y a ", ["count"], " h"],
+        "minutes": ["il y a ", ["count"], " min"],
+        "now": "à l’instant",
+        "other": ["il y a ", ["count"], " j"]
+      }
+    ]
+  ],
+  "f1acf6250b2122a1": [
+    "par ",
+    ["who"],
+    ", ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["il y a ", ["count"], " h"],
+        "minutes": ["il y a ", ["count"], " min"],
+        "now": "à l’instant",
+        "other": ["il y a ", ["count"], " j"]
+      }
+    ]
+  ],
+  "0423fedc1a75d222": [
+    ["workflow"],
+    " · démarré ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["il y a ", ["count"], " h"],
+        "minutes": ["il y a ", ["count"], " min"],
+        "now": "à l’instant",
+        "other": ["il y a ", ["count"], " j"]
+      }
+    ]
+  ],
+  "945d51eefb352167": "Un invité a envoyé un message à ce fil. Consultez-le avant de reporter le fil.",
+  "1e7db752035af50b": "Ce fil est encore en train de démarrer un tour. Réessayez une fois qu’il est en cours.",
+  "0a3aced20df43c2c": "Ajouter une machine à T3 Connect ?",
+  "a45e9ac0fee48bf8": "Vérifier",
+  "c92bbabf1eecd3d7": "Demandes d’accès à T3 Connect",
+  "af82430ae1f4707a": "Afficher une notification lorsqu’une machine demande à rejoindre T3 Connect. Fermer la notification ou refuser la demande suspend les notifications pendant 24 heures.",
+  "01a419e11bbdf6df": "Ajouter une machine",
+  "db97f5806fa2df30": "Nom déclaré"
 }

@@ -416,7 +416,6 @@
   "048f1619c9b7a71d": "Falló la actualización",
   "048f85ecd7dc17b2": "Vuelve a conectar este dispositivo para configurar su proveedor o selecciona otro dispositivo.",
   "0492d000917ad57f": "Tu prompt contiene \"ultrathink\" en el texto. Quítalo para cambiar esta opción.",
-  "0494da6b334ce1dc": [["count"], " d"],
   "04abeda4a56d909d": "Otros repositorios...",
   "04c843c8b869cb4d": "No se pudo cargar la última ejecución.",
   "04c97ae61f290b83": "Los chats laterales empiezan después del primer mensaje.",
@@ -790,7 +789,6 @@
   "095a31bac63ac346": "No se puede actualizar la pull request del hilo",
   "095abb3f0fdaa0a3": "Elige el sonido que se reproduce al empezar la captura.",
   "095fd3460c161958": "Ya no está en tu cuenta de T3 Connect.",
-  "09699211838572a5": "Requiere inicio de sesión",
   "096b3d102dab8453": ["Abrir ", ["path"], " en Código"],
   "096c369a6b22480b": "Ordenar",
   "097214df6550b5b2": "ordenar proyectos barra lateral manual creados recientes",
@@ -1781,7 +1779,6 @@
   "14f9582ca9470f21": "La tarea está en el cuadro de mensaje. Revísala y envíala.",
   "14f96c8b70800339": "No se pudieron leer las configuraciones de tus agentes",
   "15054a99a0bf2e22": "Se rechazó la credencial guardada.",
-  "1513719fec2eab1c": "Con sesión iniciada",
   "1513a15edb785f58": "Volver a la ejecución",
   "15166c1be00d83be": "No disponible",
   "1517e82329a0bdd1": ["¿Eliminar la rama ", ["branch"], "?"],
@@ -1971,16 +1968,6 @@
   "16aa88bba52da633": "Preparando...",
   "16c02d4e869171fd": "Contexto compactado",
   "16c4d5f3c37666d0": "Restablecer los worktrees nuevos empiezan desde el remoto al valor predeterminado",
-  "16c4ec04bb4ced1f": [
-    [
-      "attempt",
-      "plural",
-      {
-        "one": ["Error del proveedor tras ", ["progress"], " reintentos"],
-        "other": ["Error del proveedor tras ", ["progress"], " reintentos"]
-      }
-    ]
-  ],
   "16c7db717f07a9cc": [
     "Comprueba si un proxy inverso delante de ",
     ["host"],
@@ -2232,7 +2219,6 @@
   "19df05d390e2c3ae": "Mostrar todos los proyectos",
   "19e2a9ff13a49122": "Voz",
   "19eaab0f8c742cb5": "La respuesta citada no está disponible",
-  "19eb5d33bba23381": "La pasarela MCP está desactivada, así que los agentes no usan estos inicios de sesión.",
   "19ec7f443ee94399": "Actualiza T3 Code en este entorno para emparejar directamente.",
   "19f2cd6eba241fe0": "Rama actualizada con la rama base",
   "19f516bedbfd712b": ["No se pudo leer este hilo a través de ", ["via"]],
@@ -3272,7 +3258,6 @@
   "261991dd979b4b5a": "No se pudo copiar el enlace del prompt",
   "261dc1d79b08bab9": ["No se pudo reenviar el puerto ", ["port"]],
   "26219f91e1ed3059": ["Desde ", ["branch"]],
-  "2623428ac6566efa": [["count"], " h"],
   "2628614d596fcd69": "Reiniciar y desactivar",
   "262b629fedc268a3": "Verde azulado",
   "26385d745de3bcb3": "Desplazar el navegador de vista previa",
@@ -3431,7 +3416,6 @@
   ],
   "27cfe63acdff2608": "Close recording",
   "27e2c59b9e59f246": "Esta conexión no puede importar proyectos ni historial de hilos.",
-  "27e7ad8e58037a82": "La pasarela MCP está desactivada, así que no puedes iniciar sesión aquí.",
   "27e89072d73dbfdf": "Abrir pull requests en Robot Code",
   "27eaed50af3b806b": "Esta conexión no puede cambiar los ajustes del entorno.",
   "27ed0fe1082a5cd1": [
@@ -5966,7 +5950,6 @@
     ". Cada app sigue necesitando tu aprobación."
   ],
   "41210f99adeeba78": "Pide un segundo clic en la acción de archivar antes de archivar un hilo.",
-  "412211be51fc42c1": "La pasarela MCP está desactivada. Actívala en Experimentos para usar los inicios de sesión aquí.",
   "4124c529476df32b": [["label"], " ", ["elapsed"]],
   "4125238369262ae7": "Modelo para los mensajes de commit, el texto de las pull requests y los nombres de ramas o marcadores. Si está desactivado, se usa el modelo de generación de texto configurado para este entorno.",
   "4126e9ffcc03ecca": "Aprobar la ejecución de los flujos de trabajo",
@@ -7144,7 +7127,6 @@
   "4cedf35251137750": "Terminal: alternar",
   "4cf9f622f256004d": "Falta la carpeta de trabajo",
   "4cfac1a091aae90a": "Todo listo",
-  "4cfc9c05b5b568d7": "Otros servidores",
   "4d039d9988e03605": [
     [
       "count",
@@ -7256,16 +7238,6 @@
   "4e8cd5d0917d4178": "este dispositivo",
   "4e9261fd5a8a796f": ["Captura ", ["id"], ": ", ["error"]],
   "4ea34a7a4ea1a5fe": "Intentó consultar las pull requests vinculadas",
-  "4eabca0c205a03e4": [
-    [
-      "attempt",
-      "plural",
-      {
-        "one": ["Límite de uso alcanzado tras ", ["progress"], " reintentos"],
-        "other": ["Límite de uso alcanzado tras ", ["progress"], " reintentos"]
-      }
-    ]
-  ],
   "4eb6ec087020ac5a": "Restablecer la confirmación al desfijar al valor predeterminado",
   "4eb7f15cce666cb4": "Rama eliminada",
   "4ec0de91eee41e29": ["Usando el token de agent-device de esta máquina (", ["signedInAs"], ")."],
@@ -10600,7 +10572,7 @@
     ]
   ],
   "71d8b593668d2106": "No hay lenguajes que coincidan.",
-  "71d97f138542bbf4": [["field"], " es obligatorio en ", ["target"], "."],
+  "71d97f138542bbf4": [["field"], " es obligatoria en ", ["target"], "."],
   "71eba0368e8e3de1": "Leer las preferencias del entorno",
   "71ee8b6390cd3633": "Vuelve a enviar cuando esté listo.",
   "71ef516a6e88d519": "No se pudo cargar la clave de prueba DPoP.",
@@ -11715,7 +11687,6 @@
   "7c2614aa89993513": "No se pudo eliminar la entrada de la terminal",
   "7c2af1631c00a70c": "No se han notificado errores",
   "7c32d550f0146dc8": "Abrir enlaces en",
-  "7c3356f5c9b20257": "<1 min",
   "7c34683f9c12650d": "Quitar clave…",
   "7c3adb711cde1998": ["Crea ", ["path"]],
   "7c4076aaba473d60": "Varios modelos necesitan un hilo nuevo en un proyecto Git. Cada uno tiene su propio worktree.",
@@ -17611,16 +17582,6 @@
       }
     ]
   ],
-  "bbcaa620cee86923": [
-    [
-      "attempt",
-      "plural",
-      {
-        "one": ["El proveedor se recuperó (", ["progress"], " reintentos)"],
-        "other": ["El proveedor se recuperó (", ["progress"], " reintentos)"]
-      }
-    ]
-  ],
   "bbcecf4812943489": "Actualizar",
   "bbdf85f06b8cc315": "El propietario ve tu nombre y aprueba cada mensaje antes de que le llegue al agente.",
   "bbe34284050132a0": "Abrir el hilo creado",
@@ -17815,7 +17776,6 @@
   ],
   "bdf0ae3b21ae39bf": "restaurar reabrir historial eliminado proyectos",
   "bdfd50409fc94532": "Cerrar la vista previa flotante",
-  "be0b1613de92e6ea": [["count"], " min"],
   "be1da3273ffdb5bd": "Volver a intentar",
   "be1e716fc1201e27": "Adelante",
   "be1f3ea0fa490562": "Si ambas condiciones pueden aplicarse, gana el atajo coincidente más reciente.",
@@ -23274,10 +23234,6 @@
   "f8aff030f772cdeb": "Máquina en la que continuar",
   "f8b3f2e302dc515d": "Ámbito de entornos",
   "f8be9f2e7fa61f7a": "Historial de experimentos",
-  "f8bfe6b9e3a7d662": [
-    ["target"],
-    " asigna este modelo. Quítalo de \"Aplicar a\" o borra antes su asignación."
-  ],
   "f8c163a469780599": "No se quitó el atajo de teclado.",
   "f8c4463601e2eb2e": "Detalles",
   "f8d774cd63910456": "Cargando fallos...",
@@ -23923,5 +23879,192 @@
     ]
   ],
   "fff4e0dabbb7668d": "Nuevo hilo en el grupo",
-  "fffe0c4762768026": "Restablecer todo"
+  "fffe0c4762768026": "Restablecer todo",
+  "cbf47c59b0ae22c4": "Sesión iniciada",
+  "a41f942a5d5544d7": "Requiere inicio de sesión",
+  "c7b3ae5f93e6f973": "Otros servidores",
+  "e68dd637d9cfef4e": "La pasarela MCP está desactivada, así que no puedes iniciar sesión aquí.",
+  "ebdbdde697bb064d": "La pasarela MCP está desactivada, así que los agentes no usan estos inicios de sesión.",
+  "8fe865d8891b046f": "La pasarela MCP está desactivada. Actívala en Experimentos para usar los inicios de sesión aquí.",
+  "263afa19a3ef31de": [
+    [
+      "attempt",
+      "plural",
+      {
+        "one": ["El proveedor se recuperó (", ["progress"], " reintento)"],
+        "other": ["El proveedor se recuperó (", ["progress"], " reintentos)"]
+      }
+    ]
+  ],
+  "52d574b7f1eaf3ce": [
+    [
+      "attempt",
+      "plural",
+      {
+        "one": ["Límite de uso alcanzado tras ", ["progress"], " reintento"],
+        "other": ["Límite de uso alcanzado tras ", ["progress"], " reintentos"]
+      }
+    ]
+  ],
+  "a0b431fe56ba143a": [
+    [
+      "attempt",
+      "plural",
+      {
+        "one": ["Error del proveedor tras ", ["progress"], " reintento"],
+        "other": ["Error del proveedor tras ", ["progress"], " reintentos"]
+      }
+    ]
+  ],
+  "652e3e4292197762": "Solo cuando un hilo te necesita",
+  "80a5a5cada75eaa6": "Aprobaciones, preguntas y fallos. Los turnos terminados no avisan.",
+  "500ee9f256ddaf2f": "Certificado no confiable",
+  "75bda118b81be0be": "T3 Code no pudo verificar el certificado TLS del servidor MCP al comprobar las opciones de inicio de sesión. Si usas una autoridad de certificación privada, asigna la ruta de su archivo PEM a NODE_EXTRA_CA_CERTS y reinicia el servidor de T3 Code.",
+  "0aa70bdc67e51816": "notificación sonido silencio finalización terminado aprobación respuesta fallo",
+  "49a7a4ee4cebf518": "Las asignaciones de modelos no pueden formar un ciclo.",
+  "479fd7841e2bcf7c": [["field"], " es obligatoria."],
+  "c3de9d2c72180c5a": [
+    [
+      "count",
+      "plural",
+      {
+        "=1": [
+          ["target"],
+          " asigna este modelo. Quítalo de \"Aplicar a\" o borra antes su asignación."
+        ],
+        "other": [
+          ["target"],
+          " asignan este modelo. Quítalos de \"Aplicar a\" o borra antes sus asignaciones."
+        ]
+      }
+    ]
+  ],
+  "9f42ea1a264a99bd": [
+    "Abierto ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["hace ", ["count"], " h"],
+        "minutes": ["hace ", ["count"], " min"],
+        "now": "ahora mismo",
+        "other": ["hace ", ["count"], " d"]
+      }
+    ]
+  ],
+  "dd64ea6549b72a54": [
+    "Cerrado ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["hace ", ["count"], " h"],
+        "minutes": ["hace ", ["count"], " min"],
+        "now": "ahora mismo",
+        "other": ["hace ", ["count"], " d"]
+      }
+    ]
+  ],
+  "0ae5631a48a3f69f": [
+    "Actualizado ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["hace ", ["count"], " h"],
+        "minutes": ["hace ", ["count"], " min"],
+        "now": "ahora mismo",
+        "other": ["hace ", ["count"], " d"]
+      }
+    ]
+  ],
+  "9da2c420fd6b4f71": [
+    "Solicitado ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["hace ", ["count"], " h"],
+        "minutes": ["hace ", ["count"], " min"],
+        "now": "ahora mismo",
+        "other": ["hace ", ["count"], " d"]
+      }
+    ]
+  ],
+  "6788f89a9d8b676d": [
+    "preguntado ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["hace ", ["count"], " h"],
+        "minutes": ["hace ", ["count"], " min"],
+        "now": "ahora mismo",
+        "other": ["hace ", ["count"], " d"]
+      }
+    ]
+  ],
+  "82db057fe2984d62": [
+    "respondido ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["hace ", ["count"], " h"],
+        "minutes": ["hace ", ["count"], " min"],
+        "now": "ahora mismo",
+        "other": ["hace ", ["count"], " d"]
+      }
+    ]
+  ],
+  "87b26e723e2264c4": [
+    "por ti, ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["hace ", ["count"], " h"],
+        "minutes": ["hace ", ["count"], " min"],
+        "now": "ahora mismo",
+        "other": ["hace ", ["count"], " d"]
+      }
+    ]
+  ],
+  "f1acf6250b2122a1": [
+    "por ",
+    ["who"],
+    ", ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["hace ", ["count"], " h"],
+        "minutes": ["hace ", ["count"], " min"],
+        "now": "ahora mismo",
+        "other": ["hace ", ["count"], " d"]
+      }
+    ]
+  ],
+  "0423fedc1a75d222": [
+    ["workflow"],
+    " · iniciado ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": ["hace ", ["count"], " h"],
+        "minutes": ["hace ", ["count"], " min"],
+        "now": "ahora mismo",
+        "other": ["hace ", ["count"], " d"]
+      }
+    ]
+  ],
+  "945d51eefb352167": "Un invitado envió un mensaje a este hilo. Revísalo antes de posponer el hilo.",
+  "1e7db752035af50b": "Este hilo aún está iniciando un turno. Vuelve a intentarlo cuando esté en ejecución.",
+  "0a3aced20df43c2c": "¿Añadir máquina a T3 Connect?",
+  "a45e9ac0fee48bf8": "Revisar",
+  "c92bbabf1eecd3d7": "Solicitudes de acceso a T3 Connect",
+  "af82430ae1f4707a": "Recibe una notificación cuando una máquina solicite unirse. Si descartas la notificación o rechazas la solicitud, se silenciarán las notificaciones durante 24 horas.",
+  "01a419e11bbdf6df": "Añadir máquina",
+  "db97f5806fa2df30": "Nombre declarado"
 }

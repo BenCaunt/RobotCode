@@ -271,7 +271,6 @@
   "048e5d07e2ae001e": "Your transcription choice changed.",
   "048f1619c9b7a71d": "Update failed",
   "0492d000917ad57f": "Your prompt contains \"ultrathink\" in the text. Remove it to change this option.",
-  "0494da6b334ce1dc": [["count"], "d"],
   "04999b7c7a17727c": "settle",
   "04a8f57c0ec439e9": "Could not change this browser tab",
   "04c01f2b2fd9f85e": "Send this report to the T3 team?",
@@ -1123,14 +1122,6 @@
   ],
   "18040c4f55f3b533": "Version",
   "181a346ebbedf4a6": "Couldn't advance the list. Try again.",
-  "182751b6ee839a4a": [
-    "answered",
-    " ",
-    {
-      "i": 1,
-      "v": "v"
-    }
-  ],
   "182f9f0359f6e72d": [["denial"], " Switch this thread's mode to continue."],
   "18457433acb0b0d5": ["Retry ", ["host"]],
   "18472ab165b6dce3": ["No threads matching \"", ["query"], "\"."],
@@ -1597,7 +1588,6 @@
     ]
   ],
   "1f20368626cd44e0": ["Could not update the environment's Live Activity preference: ", ["detail"]],
-  "1f2a1a01291a134d": ["Closed ", ["time"], " ago"],
   "1f2a2df3d9d79339": [["section"], " (", ["count"], ")"],
   "1f38fd1449f594cc": "This video couldn't be loaded or played. Check the connection, or touch and hold the video to save or share the original.",
   "1f3a6f6c78a5fedc": [
@@ -1995,7 +1985,6 @@
     ]
   ],
   "26192bf14d0bf04d": ["Set up ", ["provider"], " on web or desktop, or choose another model."],
-  "2623428ac6566efa": [["count"], "h"],
   "262b629fedc268a3": "Teal",
   "26323b7aa6213dd0": [
     [
@@ -2345,7 +2334,6 @@
   "2c35be7a859941f0": ["Creating ", ["label"]],
   "2c4453b6aee131f2": "Session canceled.",
   "2c4482a559531ded": "Could not remove the API key.",
-  "2c48d0c6ee3cc9ec": "now",
   "2c4a1f91841daf05": "One thread, same conversation",
   "2c5ad3233c3687d6": "Signed in",
   "2c5bf0d0534bc852": "Could not load diff. Select the file to retry.",
@@ -2469,7 +2457,6 @@
     ]
   ],
   "2ef0a0cae25e2ffd": "Queue paused",
-  "2f09590a7f4f03e3": ["by ", ["who"], ", ", ["time"]],
   "2f203d694df1d443": "Update the server and control environment processes.",
   "2f23198e53411826": [
     "Everyone using ",
@@ -2896,7 +2883,6 @@
   "363c45212a7c270b": [["count"], " machines are overloaded"],
   "36433db60206bc98": "Evaluations",
   "3643c52a8a8c82e8": "Read process diagnostics, resource history, and usage totals.",
-  "366e81c3514df129": ["by you, ", ["time"]],
   "366f45c9a43941f7": "Opens this agent's thread. Long press to copy.",
   "3676d2dcea905d5c": "On an environment",
   "367d4cec8b4a20cd": "Device tool versions",
@@ -3814,14 +3800,6 @@
     ]
   ],
   "46f608cd8fa95054": "Worktree ready, setup script failed",
-  "4706e84535c91ec9": [
-    "by you,",
-    " ",
-    {
-      "i": 1,
-      "v": "v"
-    }
-  ],
   "470973131e369710": "That extension package expands beyond the safe import limit.",
   "470e06009bb38fb8": "Unavailable · tap play to retry",
   "47108fe98735eb17": [
@@ -4572,14 +4550,6 @@
   "55d3e5896e6959d2": "Available · Relay status unknown",
   "55e1dbf06069a49a": "Tab order",
   "55ea72d3bd6f2b84": ["Force stop kills ", ["name"], "'s processes and ends its turn."],
-  "5609160185fd6322": [
-    "asked",
-    " ",
-    {
-      "i": 1,
-      "v": "v"
-    }
-  ],
   "561e086ad1cd4960": "word break",
   "561f8e3097bf9636": ["Collapse details for ", ["environment"]],
   "5622387b1ada1068": "last project",
@@ -5175,7 +5145,6 @@
     ]
   ],
   "632bb9aa6f51568a": "card",
-  "635cf59a04929016": ["Updated ", ["time"], " ago"],
   "635dac88b4f0e978": ["Cancel ", ["name"], " download"],
   "6371c4980ed6d89a": [["provider"], " token"],
   "63765670d612e2c0": [
@@ -6067,7 +6036,6 @@
   "71c594e13438765f": "bar direction",
   "71c5c59d780cc21a": "Voice transcription failed.",
   "71c90c732af1b506": "Git controls",
-  "71c95a5976a3f601": ["answered ", ["time"]],
   "71df4cafb61178c6": "No reviewers available",
   "71eba0368e8e3de1": "Read environment preferences",
   "71ed2e273170fb9a": "Allow microphone access",
@@ -6194,7 +6162,6 @@
       }
     ]
   ],
-  "740d0e527a516259": [["count"], "w"],
   "7421576012c25066": [
     "This action will commit and push changes on \"",
     ["branch"],
@@ -6739,7 +6706,6 @@
     ["max"],
     " attachments."
   ],
-  "7c3356f5c9b20257": "<1m",
   "7c3adb711cde1998": ["Creates ", ["path"]],
   "7c5a779c141d3cb2": [
     [
@@ -8363,19 +8329,6 @@
   "9689a1f05388dacc": "This browser cannot play this device's WebRTC stream.",
   "9689e15f797be904": "pair",
   "968bcc4426330d6d": "This connection can no longer change it.",
-  "9697d26849df3c8d": [
-    "by ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    ",",
-    " ",
-    {
-      "i": 2,
-      "v": "v"
-    }
-  ],
   "969bb2ebedd0a18d": "Worktree ready",
   "969c326dfa29e816": "Other repositories…",
   "96abb2b9f5588524": "Write files",
@@ -8828,7 +8781,6 @@
   "9c239cd8bbce4799": "Account name",
   "9c285087ff3b7120": "Edit task",
   "9c33342ba974af10": "done",
-  "9c37dfce9fdbb448": [["workflow"], " · started ", ["time"]],
   "9c4efb32c16c7a31": ["Register robots in ", ["file"], " on the environment host."],
   "9c628cb3fde9da73": "Videos over 50 MB cannot be shared directly. Save it to your device instead, or share a temporary link (recipients must be able to reach this server).",
   "9c707077ee352c90": [
@@ -9221,16 +9173,6 @@
         "stopped": "Stopped getting preview browser status"
       }
     ]
-  ],
-  "a2660cb34c30e67d": [
-    "Opened",
-    " ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " ",
-    "ago"
   ],
   "a26f876cc8f667d8": [["window"], " · ", ["remaining"], "% left"],
   "a271445be61b4592": "Filter usage environments",
@@ -9832,7 +9774,6 @@
   "adfbaeb670de7c00": "Drafts are kept in this session, but could not be saved on this device.",
   "ae0851d12d2bdf5d": "Issues from your environments' projects appear here.",
   "ae0871f26313fba4": "30d",
-  "ae12614ead202764": ["Requested ", ["time"]],
   "ae12c2b2be63ee1b": "Or type a custom answer",
   "ae183d0f5f35342f": "Route",
   "ae211d5b43d0bd29": "Hides the project from project pickers. Threads and files are kept.",
@@ -10602,7 +10543,6 @@
   "bde787813659d239": "The ZIP wasn't downloaded. Try again to list its files.",
   "bded2f25f574dd1f": "Host",
   "bdfd50409fc94532": "Close floating preview",
-  "be0b1613de92e6ea": [["count"], "m"],
   "be2197bb95c9f6f6": [
     [
       "status",
@@ -11822,7 +11762,6 @@
   "d43bc620c41b02e2": ["Local model · ", ["size"]],
   "d4471bc42477dbff": "Searched the web",
   "d45c9b60b0f0ab3d": "Could not enable cloud dictation",
-  "d468c34ed4d4c170": ["asked ", ["time"]],
   "d475e4e108c9d838": [
     "Work on ",
     [
@@ -12417,16 +12356,6 @@
       }
     ]
   ],
-  "dd9fcfe87ea82d44": [
-    "Closed",
-    " ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " ",
-    "ago"
-  ],
   "dda0b75fc5854fda": "Delete",
   "dda9fdfd76d93cca": ["Running for ", ["elapsed"], "s"],
   "ddb7e6f8ce99e657": "Only someone who can run agents on this machine can send or decline it.",
@@ -12438,18 +12367,6 @@
   "ddc0929c7efc970d": "Restart turn",
   "ddec2a75ea2105f3": "No widgets yet.",
   "de082c52595ec918": "hide tabs",
-  "de0fac3298075778": [
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " · started",
-    " ",
-    {
-      "i": 2,
-      "v": "v"
-    }
-  ],
   "de1ad9640b872c27": "Built-in microphone",
   "de1ce76602af2a2d": "Another account",
   "de336a36ed3702e1": "Applies to the composer when a hardware keyboard is connected.",
@@ -12986,7 +12903,6 @@
   "e6923dd37872e51a": "Gray",
   "e69cef7d18483f7d": "Custom font size",
   "e6a12b29a5c2e085": "Search packages",
-  "e6b4b5bdcd6e1fdd": ["Opened ", ["time"], " ago"],
   "e6b6d7c2d3ae4edf": ["Checks, ", ["summary"]],
   "e6ba1e177afbaf94": "It expired or was answered elsewhere.",
   "e6bbd3172ca966b4": "System",
@@ -13455,16 +13371,6 @@
   "eeb8a7b783677172": "Replace",
   "eebba08e4433c901": "Add review comment",
   "eecfd4350888a86f": "Post comment",
-  "eee7d2e73ea2c1eb": [
-    "Updated",
-    " ",
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " ",
-    "ago"
-  ],
   "eef2e73fa6620cea": "pinned by the markdown fork",
   "eef86042b35e9374": "Select threads",
   "eefdd9873a20f627": "Tap a line to move the draft",
@@ -14420,5 +14326,258 @@
   ],
   "fff1c3d17603f394": "This provider accepts a reviewer ID but cannot list candidates.",
   "fffe0c4762768026": "Reset all",
-  "fffee9da1a1944db": "The device preference was saved. Update older environment servers to apply the setting there."
+  "fffee9da1a1944db": "The device preference was saved. Update older environment servers to apply the setting there.",
+  "55d6547d5a55c878": "This audio could not be played. Try again or save it to open in another app.",
+  "e7f5f1c91048079e": "Open it in your browser or share it to another app.",
+  "7a5fe3b80532692e": "Snooze group",
+  "41a56c46e2dd681d": "Unpin group",
+  "4da8560a17b4d404": "Pin group",
+  "11808094777900f8": "Reopen group",
+  "6e8a03b314b28718": "Settle group",
+  "66029954dc3532cb": "MCP servers",
+  "889c35cc22f62748": "MCP gateway",
+  "4674823505f89562": "Agents reach HTTP MCP servers through T3 Code, which signs them in and keeps the sign-in out of the agent's config. Servers signed in elsewhere sign in again here. Open threads switch over when their agent restarts.",
+  "6c58d7f5133ae3a8": "Start from an example",
+  "ab8c13ed56c1c28b": "Suggest next prompt",
+  "8c876bf61f962449": "Show a predicted next message in the empty composer after a turn, for providers that support it. Tab uses it on web and desktop, Space on mobile. Each is an extra cached request on your plan. Open threads may need a restart to pick up a change.",
+  "df8a013dbb54d56e": "suggest next prompt",
+  "a68b70b8c6e78dfc": "tab complete",
+  "04e194d3cc7ae81e": "autocomplete",
+  "6d094f19f872ffda": "Tools",
+  "ee8e6f38359d106a": "MCP servers",
+  "5eaae12d8b0208db": "gateway",
+  "57f61620a52a9a16": "connector",
+  "eeb001ea5e6cefc8": "Could not unload the model",
+  "dc6f407ba5e69d41": "Model memory",
+  "64b7380f4187297c": "The speech engine is busy.",
+  "0f9626425493a0bf": "No speech model is loaded.",
+  "7a04546cd84a02fd": "The model reloads the next time you transcribe.",
+  "4e571ddcd370f1fc": "Unload now",
+  "0019e97b2f3494a0": "Turn on",
+  "10ebf59714ace649": "Servers from your agents' own configs. Add one to T3 Code from web or desktop.",
+  "9f91196ac3d30cab": "Reading your agents' configs…",
+  "8deba54eb5e045d1": "Couldn't read your agents' configs",
+  "c0de756bfd28035a": "No MCP servers found",
+  "db6d9be9e4adf903": "None of Claude, Codex, Grok Build, Kiro, Antigravity or fx names one in its config.",
+  "5b58929ccaaf1135": "SSE transport",
+  "e24849f4b9104688": "Added",
+  "cef1b6a90a93731d": "Unsupported",
+  "cbf47c59b0ae22c4": "Signed in",
+  "a41f942a5d5544d7": "Needs sign-in",
+  "c7b3ae5f93e6f973": "Other servers",
+  "e68dd637d9cfef4e": "The MCP gateway is off, so you can't sign in here.",
+  "ebdbdde697bb064d": "The MCP gateway is off, so agents don't use these sign-ins.",
+  "8fe865d8891b046f": "The MCP gateway is off. Turn it on in Labs to use sign-ins here.",
+  "62f675cebd956a18": "Turned off",
+  "e2ee6e4a9f2bcaaa": "Turned off in settings. T3 Code still holds its sign-in.",
+  "0462bb0803bc46c8": "Local",
+  "cc1a9b02fe13c9a9": "Runs on this machine. T3 Code still holds its sign-in.",
+  "4fb23f60717d69d3": "Plain HTTP",
+  "507dc2d8e54de112": "Plain HTTP to another machine; T3 Code won't send it a sign-in. T3 Code still holds its sign-in.",
+  "500ee9f256ddaf2f": "Untrusted certificate",
+  "75bda118b81be0be": "T3 Code couldn't verify the MCP server's TLS certificate when checking for sign-in. If you use a private CA, set NODE_EXTRA_CA_CERTS to its PEM file and restart the T3 Code server.",
+  "eb18941d08cbd941": "Unreachable",
+  "56f2dbd498ad43c7": "Couldn't reach it to check for a sign-in.",
+  "6e26e63dc5feafca": "Uses headers",
+  "2c61b7165fa9c4bb": "Uses the headers set here. Every agent in this project gets it.",
+  "f32721eb9465ffc3": "Uses the headers set here. Every agent gets it.",
+  "599789f783e8fee1": "No sign-in",
+  "c81395b5770debd2": "Needs no sign-in. Every agent in this project gets it.",
+  "9eac33b5dfe37339": "Needs no sign-in. Every agent gets it.",
+  "df44fd2648fe2216": "Runs on this machine; agents start it themselves.",
+  "9707bea3eb79cb1a": "Plain HTTP to another machine; T3 Code won't send it a sign-in.",
+  "87f474254f5564fe": "Turned off in settings.",
+  "945d51eefb352167": "A guest sent this thread a message. Review it before snoozing the thread.",
+  "8d7d4c2cb1e435e6": ["Retrying provider (", ["progress"], ")"],
+  "263afa19a3ef31de": [
+    [
+      "attempt",
+      "plural",
+      {
+        "one": ["Provider recovered (", ["progress"], " retry)"],
+        "other": ["Provider recovered (", ["progress"], " retries)"]
+      }
+    ]
+  ],
+  "52d574b7f1eaf3ce": [
+    [
+      "attempt",
+      "plural",
+      {
+        "one": ["Usage limit reached after ", ["progress"], " retry"],
+        "other": ["Usage limit reached after ", ["progress"], " retries"]
+      }
+    ]
+  ],
+  "a0b431fe56ba143a": [
+    [
+      "attempt",
+      "plural",
+      {
+        "one": ["Provider error after ", ["progress"], " retry"],
+        "other": ["Provider error after ", ["progress"], " retries"]
+      }
+    ]
+  ],
+  "aa136a6a72e0aa8b": ["Provider retry stopped (", ["progress"], ")"],
+  "e30ed48a0b98a0ca": ["Retrying in ", ["delay"], "ms."],
+  "6a566abbb26c0730": ["Retrying in ", ["delay"], "s."],
+  "0a669d9783403000": "Open diff",
+  "a36c546f930bd744": "Start from an example",
+  "44b60fcd0e8fdf12": "This connection lacks permission to change settings on the selected environment.",
+  "a9a28873cfcc18bd": "These servers apply to the whole environment. Select All projects to change them.",
+  "b8b32c36a22b96b2": [["title"], " · ", ["label"]],
+  "ed16b7112186fcee": "Found in your agents",
+  "8459848bb2b3b3ec": "Checking your MCP servers…",
+  "01d3bf21b276a7dc": "Couldn't check your MCP servers",
+  "ab2634e4754978dc": "No MCP servers",
+  "474caea13d8fc842": "No MCP servers configured on this environment.",
+  "68175de4e6df4d1d": ["Remove ", ["server"], "?"],
+  "b29ec552c308203a": "T3 Code signs out unless another configuration uses this sign-in.",
+  "4f168b63675a02e1": "Agents stop getting it from T3 Code.",
+  "3945df5ce3096fc9": ["Sign out of ", ["server"]],
+  "ca1bdac0c5379462": ["Check ", ["server"], " again"],
+  "2354a8fa6832f30f": ["Turn ", ["server"], " back on for agents in T3 Code"],
+  "961326a902d7b9df": ["Remove ", ["server"], " from T3 Code"],
+  "dabce79473702a2b": "Wake group",
+  "eb14d290369ac632": "Snooze group…",
+  "4c8a1ee83d5e3939": "Could not snooze group",
+  "e91952ce5869d80c": "now",
+  "a97d902d2ae15d65": [["count"], "m"],
+  "0cb3ef0a31d378bd": [["count"], "h"],
+  "1c5bbc27975de5fd": [["count"], "d"],
+  "b14f3ea04823081f": "just now",
+  "e8218ab1e3f848fe": [["count"], "m ago"],
+  "2ca22ce96f00d9a1": [["count"], "h ago"],
+  "fa500368c74b6c98": [["count"], "d ago"],
+  "72cd46bcad05b934": "ago",
+  "9f42ea1a264a99bd": [
+    "Opened ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], "h ago"],
+        "minutes": [["count"], "m ago"],
+        "now": "just now",
+        "other": [["count"], "d ago"]
+      }
+    ]
+  ],
+  "dd64ea6549b72a54": [
+    "Closed ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], "h ago"],
+        "minutes": [["count"], "m ago"],
+        "now": "just now",
+        "other": [["count"], "d ago"]
+      }
+    ]
+  ],
+  "0ae5631a48a3f69f": [
+    "Updated ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], "h ago"],
+        "minutes": [["count"], "m ago"],
+        "now": "just now",
+        "other": [["count"], "d ago"]
+      }
+    ]
+  ],
+  "9da2c420fd6b4f71": [
+    "Requested ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], "h ago"],
+        "minutes": [["count"], "m ago"],
+        "now": "just now",
+        "other": [["count"], "d ago"]
+      }
+    ]
+  ],
+  "6788f89a9d8b676d": [
+    "asked ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], "h ago"],
+        "minutes": [["count"], "m ago"],
+        "now": "just now",
+        "other": [["count"], "d ago"]
+      }
+    ]
+  ],
+  "82db057fe2984d62": [
+    "answered ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], "h ago"],
+        "minutes": [["count"], "m ago"],
+        "now": "just now",
+        "other": [["count"], "d ago"]
+      }
+    ]
+  ],
+  "87b26e723e2264c4": [
+    "by you, ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], "h ago"],
+        "minutes": [["count"], "m ago"],
+        "now": "just now",
+        "other": [["count"], "d ago"]
+      }
+    ]
+  ],
+  "f1acf6250b2122a1": [
+    "by ",
+    ["who"],
+    ", ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], "h ago"],
+        "minutes": [["count"], "m ago"],
+        "now": "just now",
+        "other": [["count"], "d ago"]
+      }
+    ]
+  ],
+  "0423fedc1a75d222": [
+    ["workflow"],
+    " · started ",
+    [
+      "unit",
+      "select",
+      {
+        "hours": [["count"], "h ago"],
+        "minutes": [["count"], "m ago"],
+        "now": "just now",
+        "other": [["count"], "d ago"]
+      }
+    ]
+  ],
+  "e28153207f21dbf5": "Daily at 02:00",
+  "c7ad0565a997b609": "Nightly dependency check",
+  "a9578aef80c2bf95": "Update outdated dependencies and open a PR if tests pass.",
+  "e8026bc1ecebaeb9": "Weekdays at 09:30",
+  "6e3e60deba762662": "Triage new issues",
+  "4d9fd9a664938601": "Label and summarize issues opened since yesterday.",
+  "3a213909e52af774": "Every 6 hours",
+  "6cb54d08789d796f": "Watch flaky tests",
+  "0b56144cfba079e9": "Rerun the flaky suite and report tests that failed twice."
 }
