@@ -3350,6 +3350,7 @@
   "2735bf6ac16b6be7": "This rich text code page is not supported.",
   "2738331b829934c0": "Could not pin environment",
   "273bbf3c4e0ccbe3": "Relative path",
+  "27418c5d14b935cf": "Use letters, digits and underscores, starting with a letter or underscore.",
   "27462e1470f4846e": "Preparing voice input",
   "27476552e042a3c1": ["wakes in ", ["duration"]],
   "274e087f814611a7": "View instructions",
@@ -4566,6 +4567,7 @@
   "34a4998e4c2bc901": ["Option ", ["position"], " has a choice without a value."],
   "34a59f5a86403a52": "Could not turn thread into a project",
   "34a97cfcb55a8a1b": ["This app: ", ["failure"]],
+  "34aabf4a37fed1e5": "Add a secret",
   "34b2fc1931b046b5": "The font could not be decoded.",
   "34b440f7dd401997": "Older",
   "34bb5bc6948a02bf": [
@@ -6895,7 +6897,6 @@
   ],
   "4b4f2abe09e6fc61": "Decrease Git fetch interval",
   "4b53176b7af3d87a": "Snooze thread",
-  "4b560e8031503fc3": "Attach files or a folder",
   "4b615738deb70c94": "Update all",
   "4b79ca149209a529": "Use each machine's worktree cleanup settings.",
   "4b7dbf58080ff51b": "Resize browser viewport from bottom edge",
@@ -8093,6 +8094,7 @@
   "584160a2f4e6cbc8": ["Could not load the desktop primary credential: ", ["cause"]],
   "58515932773d9d0e": [["name"], " models"],
   "58561d3d6e47f44c": "Select icon",
+  "5862b59a59f2ffb3": "Your draft will stay here. If you forget this attempt, sending again starts a separate side chat.",
   "587680cf8c576047": ["More actions for ", ["label"]],
   "588527e04795422a": "Marking...",
   "5887433c45d03e78": "Thread copied",
@@ -9849,6 +9851,7 @@
       }
     ]
   ],
+  "6b9a9acebe42c1e4": "Attach",
   "6b9b6ebc5d641bc1": "Your ChatGPT plan is connected",
   "6b9d2b7e175ebfa0": "Checking stack membership…",
   "6bb2c8872392ed0c": "App ID",
@@ -10333,6 +10336,7 @@
   "705d2c620bd5c963": "Thread deleted, but navigation failed",
   "70637b2572ccdabd": "Limited permissions",
   "706a381ab54273c1": "No in-app sign-in advertised. Follow the provider's docs to finish setup.",
+  "706af922fb7e59d9": "This message already has a key with that name.",
   "706cecbec562025a": "Approved, before the latest commits",
   "707019ccc7785f68": "Loading refs...",
   "707775b217e0ff0b": "Send shortcut",
@@ -13013,6 +13017,7 @@
   "8cfcbb191d95c43a": "Get Robot Code",
   "8d048506cc1c0046": "Expo project",
   "8d085c9ed0273724": "Stop entire workflow",
+  "8d152cc8a5489b5d": "Value",
   "8d197b81c6f5e184": ["Connecting to ", ["provider"]],
   "8d21a36c50817d28": "Commit & push to default ref?",
   "8d28dd7db37deb81": "Could not create a guest link.",
@@ -13775,6 +13780,7 @@
   "95ed222ecd6d69b3": "Installed · Sign-in not checked",
   "95edd468c7119d8f": "Could not reopen view",
   "95f022c48452dc26": "Unknown IndexedDB remove error",
+  "95f6e6eb39eb739a": "Delivery is unconfirmed. The original message may still arrive.",
   "95fcf13ff18f4fd5": "Model picker is disabled",
   "95fdc73f6ac30759": "Remote access is already configured. Change network exposure where the server starts.",
   "9601411b66e0e2a4": "Revoke all other clients?",
@@ -16551,6 +16557,7 @@
   "b2ca78e944d7f42b": "Could not update automation",
   "b2cfab07692c7974": ["Undo reset for ", ["model"]],
   "b2d8f33a1225dbf3": [["provider"], " write-only headers JSON"],
+  "b2df1f5aabfaddb7": "Add to message",
   "b2e270059d7496e5": "This browser has no fonts in workers",
   "b2e5cee0a962b3a5": [
     [
@@ -18714,6 +18721,7 @@
   "caaf2ca5395728f5": "Don't show this again",
   "cab08d42617e77cc": "Enter the path of the checkout to run in.",
   "caba0d2991f8a230": "Advanced",
+  "cabc718fa1a5c436": "Value",
   "cabd8a3de13ec801": "Any local files",
   "cac09e9841b2fb51": "Plan preview unavailable.",
   "cac6fd72a138de86": "e.g. --chrome",
@@ -19359,6 +19367,7 @@
   "d06916c7f844b313": ["Delete ", ["file"], "? The workflows it defines can no longer be started."],
   "d06cdbf2d15062e4": "Pick a time.",
   "d07e2b7e8fb4477a": "The file could not be loaded. Reconnect and try again.",
+  "d081e3732b61a373": "Add a key or password, kept out of chat",
   "d08ccb18ce9f350f": "The environment HTTP connection is not ready.",
   "d09775b3946ffc98": "Assembly",
   "d09966287c279086": "Sidebar thread rows",
@@ -19835,6 +19844,7 @@
   ],
   "d5fd2016193915a0": [["label"], " (Local)"],
   "d5fee41d56b41893": "File excerpt",
+  "d6064ab3de2ceb9b": "Forget this send attempt?",
   "d614e1263207ab30": [
     [
       "count",
@@ -21190,6 +21200,7 @@
   "e5b62c3f63ffccc9": "Attach a recording instead of transcribing it when the model supports audio.",
   "e5ba045957d50f0e": "No threads found.",
   "e5c53813e256fccc": "today",
+  "e5c66582b2bd9e12": "Attach files or a secret",
   "e5cfa2ed817ba430": "Reply to this conversation",
   "e5d2c41a59c3848f": "Remove selected",
   "e5d6452f7cc33d19": "Save image",
@@ -23143,6 +23154,7 @@
   "fa8a5a7ee922e4dc": "Portrait",
   "fa8c2a354a92a66a": ["This thread continues on ", ["machine"]],
   "fa8fc2599c4baea4": ["Declined ", ["program"]],
+  "faa1b39d65f7cb62": "Secret…",
   "faa445c38ffaeb3f": "Dismiss feedback notice",
   "faa750474945192c": [
     [

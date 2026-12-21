@@ -264,6 +264,7 @@
   "04312581589c000a": "Keine geänderten Dateien zum Committen.",
   "04455cce34bd64d6": "Gespeicherte Kommentare sind privat, bis du dein Review absendest.",
   "0449dbaf4b856fcd": "Aufnahme des Vorschaubrowsers starten",
+  "045c9363e47784ef": "Secret konnte nicht gespeichert werden. Versuche es erneut.",
   "0470729a34dd357e": [
     "Belegt ",
     ["usage"],
@@ -1690,6 +1691,7 @@
     ]
   ],
   "1ff116090cdf42cb": "Füge sie hinzu, um diesen Thread zu öffnen.",
+  "2006d0a0a9f8ebcb": "Name",
   "2006e6c5be04829c": "neue zeile",
   "200b118f02777c45": "Hinzufügen",
   "200b4b8a0e780bff": "Dieses Projekt wurde nicht geladen. Prüfe, ob seine Umgebung verbunden ist.",
@@ -2162,9 +2164,9 @@
   "28494052dfb4647a": [
     "Tippe auf ",
     {
-      "c": "+",
+      "t": "Text",
       "i": 1,
-      "t": "Text"
+      "c": "+"
     },
     ", um eine hinzuzufügen."
   ],
@@ -2387,6 +2389,7 @@
   "2c9688a7e941d0c6": "Zitat kopieren",
   "2ca15ba9ec14d00b": "Trace-ID kopieren",
   "2cab5cc58b8bf952": "Die Versionen der Geräte-Tools wurden nicht geprüft.",
+  "2cb9e12025a5b275": "Diese Schlüssel privat speichern?",
   "2cbc00fbd0a5f4eb": "Workflow stoppen?",
   "2cbe9321e5d8acd4": "Inaktive Threads automatisch erledigen",
   "2cc08647bf57a097": [
@@ -3389,6 +3392,7 @@
   "3dfb6a8ee0838fb4": "Desktop",
   "3e12875cfcd4c782": ["Nach ", ["branch"], " pushen"],
   "3e1325a7c4923f84": "Braucht dich",
+  "3e18133e696d7e8c": "Als Text einfügen",
   "3e1fb0fa426dd629": "Kopiere ihn stattdessen.",
   "3e2baa73d40b4fe6": "Diese Adresse konnte nicht geöffnet werden",
   "3e2bfa1bf4ad5551": "Eine Produktentscheidung",
@@ -4744,6 +4748,7 @@
       }
     ]
   ],
+  "5862b59a59f2ffb3": "Dein Entwurf bleibt hier. Wenn du diesen Versuch vergisst, startet ein erneutes Senden einen separaten Nebenchat.",
   "5867d500a13a9f32": [["share"], " der beobachteten Eingabe"],
   "5875fe560386f2e8": "bildskalierung",
   "5876a5055aedbd50": "Verknüpfen und verschieben",
@@ -5201,6 +5206,7 @@
   "6229a06c98d4204f": "Gleiche Höhe",
   "6242a11a71a13faf": "client-speicher",
   "624da266e73f125b": "Wähle eine aktuelle Zeile und dann „Entwurf in diese Zeile verschieben“ in ihrem Menü.",
+  "624eea0e74492d5d": "Diese Datei wird im Dateibetrachter geöffnet.",
   "6262bd719c6b7cbc": "Agenten-Benachrichtigungen konnten nicht aktiviert werden.",
   "62665fcc9d0035d5": "Loslösen konnte nicht rückgängig gemacht werden",
   "627487be0e11d5fd": "Umgebung",
@@ -5597,6 +5603,7 @@
   "69aea4b5e6bd2562": "Roboter werden geladen…",
   "69b2b255571329bf": "Thread konnte nicht aufgeweckt werden",
   "69b4919df47f81df": "Prüfe die Verbindung und versuche es erneut.",
+  "69b9a667f6add019": ["Referenz in ", ["source"]],
   "69cb2e4ce24a942c": "Repository klonen",
   "69d9229628160937": ["Er ist nicht mehr in deinem ", ["connect"], "-Konto."],
   "69da2e5010a95425": "Agentenarbeit läuft",
@@ -5901,6 +5908,7 @@
     ]
   ],
   "6d49600afc9dede2": "Keine wartenden Nachrichten in dieser Warteschlange.",
+  "6d55f7af5d5b5d2c": "Öffnen",
   "6d57d44e56da252c": [
     [
       "count",
@@ -6002,6 +6010,7 @@
   "6e83fbbb615c4c51": "Lange drücken, um von diesem Gerät zu entfernen",
   "6e8b9059989646de": "Öffnet das Diagramm im Vollbild",
   "6e92f493282cda43": [["labels"], " konnte nicht entfernt werden"],
+  "6ea1dcffff0db492": "Diese Nachricht hat bereits einen Schlüssel mit diesem Namen.",
   "6eb1047712a33b30": [
     [
       "status",
@@ -6072,6 +6081,7 @@
   "6fe3385a8943d5ae": [["host"], " wurde getrennt."],
   "6fe4f3dc8564a2e4": "Weitere Issues werden geladen",
   "701803815df46b6e": "Öffnet den Browser-Tab im Vollbild",
+  "701a74d85479226f": "Secret hinzufügen",
   "701de6101d333379": ["hat hierauf aus ", ["source"], " verwiesen"],
   "7024bd53353723a1": ["Entwurfsanhang · ", ["size"]],
   "702686f194689cec": "Nicht mehr fragen",
@@ -7558,6 +7568,7 @@
     ]
   ],
   "892bb98d33e1ccf2": "Der Thread konnte nicht als ungelesen markiert werden.",
+  "8952c7b5414527c2": "Zur Nachricht hinzufügen",
   "895ce63c150664bc": "Auszüge sind ausgeblendet, bis der Leitfaden für den aktuellen Head neu geschrieben ist.",
   "895fa5806e9d7771": ["Audio · ", ["size"]],
   "89607fc089432360": ["Cache für ", ["environment"], " leeren?"],
@@ -7825,6 +7836,7 @@
     ]
   ],
   "8d035762fcba998e": "Tabelle auf die ersten 100 Zeilen und 30 Spalten begrenzt. „Quelltext“ zeigt den Rest.",
+  "8d152cc8a5489b5d": "Wert",
   "8d197b81c6f5e184": ["Verbindung zu ", ["provider"], " wird hergestellt"],
   "8d24ceefd60e376d": [["url"], " fehlgeschlagen: ", ["detail"]],
   "8d28dd7db37deb81": "Gastlink konnte nicht erstellt werden.",
@@ -8227,17 +8239,17 @@
   "926484cbb3c88023": "Dieses Issue liegt außerhalb des Bereichs aller Projekte und ist hier daher schreibgeschützt.",
   "928d3424675dfce4": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " hat genehmigt",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " hat genehmigt"
     }
   ],
   "9291d0f6e8eeb956": "Fotomediathek",
@@ -8459,6 +8471,7 @@
   "95be9183d2878d55": "Vorschau beenden",
   "95d4efeeb910db27": "Die Verknüpfung mit T3 Chat konnte nicht gestartet werden.",
   "95e2dbc011342486": [["label"], " verringern"],
+  "95f6e6eb39eb739a": "Die Zustellung wurde nicht bestätigt. Die ursprüngliche Nachricht kann noch ankommen.",
   "95f83c7a8fca3def": "Zurück in die Quelle mergen",
   "96049c45cbd5f0e5": "Frühere Runden konnten nicht geladen werden. Versuche es erneut.",
   "960c41b8acd78b7a": "wird jetzt zurückgesetzt",
@@ -8681,6 +8694,8 @@
       "v": "v"
     },
     {
+      "t": "Text",
+      "i": 2,
       "c": [
         " ",
         "von ",
@@ -8688,9 +8703,7 @@
           "i": 3,
           "v": "v"
         }
-      ],
-      "i": 2,
-      "t": "Text"
+      ]
     }
   ],
   "98c8a37e64c214c8": "Diese Verbindung kann keine Projekte klonen.",
@@ -8822,12 +8835,12 @@
     },
     " ",
     {
+      "t": "Text",
+      "i": 2,
       "c": {
         "i": 3,
         "v": "v"
-      },
-      "i": 2,
-      "t": "Text"
+      }
     },
     " ",
     "(",
@@ -10688,6 +10701,7 @@
   "bb65b41e1b95fb8b": "Direkt",
   "bb69bfede12c1c8b": "Löschen",
   "bb794d9162d42d48": "Iris",
+  "bb79a7ca8beeecaf": "Secret hinzufügen",
   "bb85590a7cccb3ff": "Kein Git-Repository",
   "bb92b468263bf828": "Der Autorisierungsschlüssel der Umgebung konnte nicht geladen werden.",
   "bb9c3e90a29d5145": "This device caches each environment's thread list, opened threads and server config in the app cache directory so threads paint before they load. Clearing it keeps your environments, sign-ins and settings; the cache refills as you use the app. Android may also clear it when storage runs low.",
@@ -10820,6 +10834,10 @@
       }
     ]
   ],
+  "be73d131bed13c80": [
+    ["names"],
+    " sieht wie ein API-Schlüssel aus. Speichere ihn in einer privaten Datei, dann zeigt der Chat nur seinen Namen. Die Befehle des Agenten können ihn 24 Stunden lang lesen."
+  ],
   "be81ceabbb653b72": [["label"], " wird bearbeitet"],
   "be83fe1c42b81898": "Oder gib Adresse und Code ein",
   "be844013061314d2": [
@@ -10856,6 +10874,7 @@
       }
     ]
   ],
+  "be8d454af1a073e6": "Der Schlüssel wurde aus deinem Entwurf entfernt. Füge ihn erneut ein, um es noch einmal zu versuchen.",
   "be92b27f88d00bca": "antwort-streaming",
   "be9c037310085460": [
     "Die Anmeldung dieses Geräts bei ",
@@ -11517,6 +11536,7 @@
   "cc1e7cb932c643db": "Schritte der Ausführung werden geladen…",
   "cc219dda86f357ab": "Unterbrochene Threads nach einem Update oder Neustart fortsetzen.",
   "cc274ca68179cb42": "Browserzugriff für Agenten",
+  "cc40fa7b1a0a2f5b": "Diesen Schlüssel privat speichern?",
   "cc499174112e9433": "Fehlgeschlagen",
   "cc49f30722bb861a": "Die Sprachtranskription unterstützt keine deiner Sprachen.",
   "cc4f9fbfd2386384": [
@@ -11810,6 +11830,7 @@
   "d0711f8d3fc5ae83": ["Alle ", ["duration"]],
   "d07aa654ac2eba29": ["Review von ", ["logins"], " konnte nicht angefordert werden"],
   "d07e2b7e8fb4477a": "Die Datei konnte nicht geladen werden. Verbinde dich erneut und versuch es noch einmal.",
+  "d081e3732b61a373": "Schlüssel oder Passwort hinzufügen, außerhalb des Chats gespeichert",
   "d0851f9b44862d3e": "Widget konnte nicht gelöscht werden",
   "d08ab04f7b784240": "Umgebungen im Cache",
   "d08ccb18ce9f350f": "Die HTTP-Verbindung der Umgebung ist nicht bereit.",
@@ -12099,22 +12120,23 @@
   "d5fc26bc0e251a53": "Im Hintergrund läuft nichts.",
   "d5fee41d56b41893": "Dateiauszug",
   "d600a23042aca16a": {
+    "t": "Select",
+    "i": 1,
     "d": {
       "b": {
+        "singular": "Ein Tab geöffnet",
         "other": [
           {
             "i": 2,
             "v": "v"
           },
           " Tabs geöffnet"
-        ],
-        "singular": "Ein Tab geöffnet"
+        ]
       },
       "t": "s"
-    },
-    "i": 1,
-    "t": "Select"
+    }
   },
+  "d6064ab3de2ceb9b": "Diesen Sendeversuch vergessen?",
   "d614e1263207ab30": [
     [
       "count",
@@ -12296,17 +12318,17 @@
   "d8c2d73904ed6464": "Schreiben von Review-Leitfäden gestartet",
   "d8c589a7b99420a2": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " hat kommentiert",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " hat kommentiert"
     }
   ],
   "d8d33036a2394ac1": "Pull Requests aus den Projekten der ausgewählten Umgebungen erscheinen hier.",
@@ -12674,21 +12696,21 @@
   "de1ce76602af2a2d": "Weiteres Konto",
   "de336a36ed3702e1": "Gilt für das Eingabefeld, wenn eine Hardware-Tastatur verbunden ist.",
   "de3efe0728808a78": {
+    "t": "Select",
+    "i": 1,
     "d": {
       "b": {
+        "singular": "Ein Gerät geöffnet",
         "other": [
           {
             "i": 2,
             "v": "v"
           },
           " Geräte geöffnet"
-        ],
-        "singular": "Ein Gerät geöffnet"
+        ]
       },
       "t": "s"
-    },
-    "i": 1,
-    "t": "Select"
+    }
   },
   "de4527462589ccca": ["Keine Threads in ", ["project"]],
   "de47f523169f904e": "Zitatquelle auswählen",
@@ -12982,17 +13004,17 @@
   "e2255e49d1938b75": "Dieser Server unterstützt keine Dateianhänge.",
   "e22ef57cbb035e7f": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " hat Änderungen angefordert",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " hat Änderungen angefordert"
     }
   ],
   "e23b66ef9bf17fd7": "Die Spracherkennung auf dem Gerät ist beschäftigt. Warte, bis sie fertig ist, und wiederhole dann das Diktieren.",
@@ -13304,17 +13326,17 @@
   "e81ec06986c421be": "Labels suchen…",
   "e8209ed8444d2a47": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " hat eine Diskussion gestartet",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " hat eine Diskussion gestartet"
     }
   ],
   "e821adbeb7085e2f": "Später",
@@ -14055,6 +14077,7 @@
   "f585190f86076b05": "Branch wird gewechselt",
   "f58539dda26ef3a3": "Thread verschoben",
   "f59949f88261d67a": "Klappt den Workflow ein",
+  "f5a4f5ff72463432": "Verwende Buchstaben, Ziffern und Unterstriche, beginnend mit einem Buchstaben oder Unterstrich.",
   "f5ab5f07f6647836": ["Verbindungsprofil ", ["connectionId"], " ist nicht verfügbar."],
   "f5abe37d221769d7": "Neue Gruppe…",
   "f5d52ecc6e4e824d": ["Melde dich bei ", ["product"], " an, um Agenten zu sehen"],
@@ -14085,6 +14108,7 @@
   ],
   "f685b6f885e3b148": "Zurück zum Chat",
   "f68c98020a1dcb99": "Es gibt mehr Personen, als hier aufgeführt sind.",
+  "f68ff0d3f701cb10": "Privat speichern",
   "f6984f01415c7949": "Open VSX hat unlesbare Design-Details zurückgegeben.",
   "f6a09d428343a9b9": [["shortLabel"], " anzeigen"],
   "f6aa056be674d440": [
@@ -14426,6 +14450,10 @@
   "fc064ca26ee7531b": "Optionalen Kommentar hinzufügen…",
   "fc080539514cc277": "Befehle, Projekte und Threads durchsuchen",
   "fc09b2c29743bc12": "Zeilenauswahl aufheben",
+  "fc14e544fd463669": [
+    ["names"],
+    " sehen wie API-Schlüssel aus. Speichere sie in privaten Dateien, dann zeigt der Chat nur ihre Namen. Die Befehle des Agenten können sie 24 Stunden lang lesen."
+  ],
   "fc1c573f44c6329b": "Der Thread konnte nicht gestartet werden.",
   "fc230b458d2e6847": ["Kein ", ["channel"], "-Release gefunden."],
   "fc262e20cab5e51e": [

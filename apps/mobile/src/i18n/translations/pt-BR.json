@@ -267,6 +267,7 @@
   "04312581589c000a": "Nenhum arquivo alterado para fazer commit.",
   "04455cce34bd64d6": "Os comentários salvos são privados até você enviar sua revisão.",
   "0449dbaf4b856fcd": "Iniciar a gravação do navegador de pré-visualização",
+  "045c9363e47784ef": "Não foi possível salvar o segredo. Tente novamente.",
   "0470729a34dd357e": [
     "Usando ",
     ["usage"],
@@ -1690,6 +1691,7 @@
     ]
   ],
   "1ff116090cdf42cb": "Adicione-o para abrir esta thread.",
+  "2006d0a0a9f8ebcb": "Nome",
   "2006e6c5be04829c": "nova linha",
   "200b118f02777c45": "Adicionar",
   "200b4b8a0e780bff": "Esse projeto não carregou. Verifique se o ambiente dele está conectado.",
@@ -2168,9 +2170,9 @@
   "28494052dfb4647a": [
     "Toque em ",
     {
-      "c": "+",
+      "t": "Text",
       "i": 1,
-      "t": "Text"
+      "c": "+"
     },
     " para adicionar um."
   ],
@@ -2393,6 +2395,7 @@
   "2c9688a7e941d0c6": "Copiar citação",
   "2ca15ba9ec14d00b": "Copiar ID de rastreamento",
   "2cab5cc58b8bf952": "As versões das ferramentas de dispositivo não foram verificadas.",
+  "2cb9e12025a5b275": "Salvar estas chaves de forma privada?",
   "2cbc00fbd0a5f4eb": "Parar o workflow?",
   "2cbe9321e5d8acd4": "Concluir automaticamente threads inativas",
   "2cc08647bf57a097": [
@@ -3393,6 +3396,7 @@
   "3dfb6a8ee0838fb4": "Desktop",
   "3e12875cfcd4c782": ["Push em ", ["branch"]],
   "3e1325a7c4923f84": "Precisa de você",
+  "3e18133e696d7e8c": "Colar como texto",
   "3e1fb0fa426dd629": "Copie o link em vez disso.",
   "3e2baa73d40b4fe6": "Não foi possível abrir este endereço",
   "3e2bfa1bf4ad5551": "Uma decisão de produto",
@@ -4725,6 +4729,7 @@
       }
     ]
   ],
+  "5862b59a59f2ffb3": "Seu rascunho ficará aqui. Se você esquecer esta tentativa, o próximo envio iniciará outro chat lateral.",
   "5867d500a13a9f32": [["share"], " da entrada observada"],
   "5875fe560386f2e8": "redimensionamento de imagem",
   "5876a5055aedbd50": "Vincular e mover",
@@ -5183,6 +5188,7 @@
   "6229a06c98d4204f": "Mesma altura",
   "6242a11a71a13faf": "armazenamento do cliente",
   "624da266e73f125b": "Selecione uma linha atual e escolha “Mover rascunho para esta linha” no menu dela.",
+  "624eea0e74492d5d": "Este arquivo abre no visualizador de arquivos.",
   "6262bd719c6b7cbc": "Não foi possível ativar as notificações de agentes.",
   "62665fcc9d0035d5": "Não foi possível desfazer o desafixar",
   "627487be0e11d5fd": "Ambiente",
@@ -5580,6 +5586,7 @@
   "69aea4b5e6bd2562": "Carregando robôs…",
   "69b2b255571329bf": "Não foi possível despertar a thread",
   "69b4919df47f81df": "Verifique a conexão e tente novamente.",
+  "69b9a667f6add019": ["Referência em ", ["source"]],
   "69cb2e4ce24a942c": "Clonar um repositório",
   "69d9229628160937": ["Ele não está mais na sua conta ", ["connect"], "."],
   "69da2e5010a95425": "Trabalho de agentes em andamento",
@@ -5877,6 +5884,7 @@
     ]
   ],
   "6d49600afc9dede2": "Nenhuma mensagem aguardando nesta fila.",
+  "6d55f7af5d5b5d2c": "Abrir",
   "6d57d44e56da252c": [
     [
       "count",
@@ -5978,6 +5986,7 @@
   "6e83fbbb615c4c51": "Mantenha pressionado para remover deste dispositivo",
   "6e8b9059989646de": "Abre o diagrama em tela cheia",
   "6e92f493282cda43": ["Não foi possível remover ", ["labels"]],
+  "6ea1dcffff0db492": "Esta mensagem já tem uma chave com esse nome.",
   "6eb1047712a33b30": [
     [
       "status",
@@ -6048,6 +6057,7 @@
   "6fe3385a8943d5ae": [["host"], " desconectou."],
   "6fe4f3dc8564a2e4": "Carregando mais issues",
   "701803815df46b6e": "Abre a aba do navegador em tela cheia",
+  "701a74d85479226f": "Adicionar um segredo",
   "701de6101d333379": ["referenciou esta issue em ", ["source"]],
   "7024bd53353723a1": ["Anexo do rascunho · ", ["size"]],
   "702686f194689cec": "Não perguntar novamente",
@@ -7528,6 +7538,7 @@
     " no provedor para ver todas as alterações."
   ],
   "892bb98d33e1ccf2": "Não foi possível marcar a thread como não lida.",
+  "8952c7b5414527c2": "Adicionar à mensagem",
   "895ce63c150664bc": "Os trechos ficam ocultos até o guia ser reescrito para o head atual.",
   "895fa5806e9d7771": ["Áudio · ", ["size"]],
   "89607fc089432360": ["Limpar o cache de ", ["environment"], "?"],
@@ -7797,6 +7808,7 @@
     ]
   ],
   "8d035762fcba998e": "Tabela limitada às primeiras 100 linhas e 30 colunas. Código-fonte mostra o restante.",
+  "8d152cc8a5489b5d": "Valor",
   "8d197b81c6f5e184": ["Conectando ao ", ["provider"]],
   "8d24ceefd60e376d": [["url"], " falhou: ", ["detail"]],
   "8d28dd7db37deb81": "Não foi possível criar um link de convidado.",
@@ -8200,17 +8212,17 @@
   "926484cbb3c88023": "Esta issue está fora do escopo de todos os projetos, então aqui ela é somente leitura.",
   "928d3424675dfce4": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " aprovou",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " aprovou"
     }
   ],
   "9291d0f6e8eeb956": "Biblioteca de Fotos",
@@ -8442,6 +8454,7 @@
   "95be9183d2878d55": "Parar prévia",
   "95d4efeeb910db27": "Não foi possível iniciar a vinculação com o T3 Chat.",
   "95e2dbc011342486": ["Diminuir ", ["label"]],
+  "95f6e6eb39eb739a": "A entrega não foi confirmada. A mensagem original ainda pode chegar.",
   "95f83c7a8fca3def": "Mesclar de volta na origem",
   "96049c45cbd5f0e5": "Não foi possível carregar os turnos anteriores. Tente novamente.",
   "960c41b8acd78b7a": "renova agora",
@@ -8668,6 +8681,8 @@
       "v": "v"
     },
     {
+      "t": "Text",
+      "i": 2,
       "c": [
         " ",
         "de ",
@@ -8675,9 +8690,7 @@
           "i": 3,
           "v": "v"
         }
-      ],
-      "i": 2,
-      "t": "Text"
+      ]
     }
   ],
   "98c8a37e64c214c8": "Esta conexão não pode clonar projetos.",
@@ -8809,12 +8822,12 @@
     },
     " ",
     {
+      "t": "Text",
+      "i": 2,
       "c": {
         "i": 3,
         "v": "v"
-      },
-      "i": 2,
-      "t": "Text"
+      }
     },
     " ",
     "(",
@@ -10657,6 +10670,7 @@
   "bb65b41e1b95fb8b": "Direta",
   "bb69bfede12c1c8b": "Excluir",
   "bb794d9162d42d48": "Íris",
+  "bb79a7ca8beeecaf": "Adicionar segredo",
   "bb85590a7cccb3ff": "Não é um repositório git",
   "bb92b468263bf828": "Não foi possível carregar a chave de autorização do ambiente.",
   "bb9c3e90a29d5145": "This device caches each environment's thread list, opened threads and server config in the app cache directory so threads paint before they load. Clearing it keeps your environments, sign-ins and settings; the cache refills as you use the app. Android may also clear it when storage runs low.",
@@ -10790,6 +10804,10 @@
       }
     ]
   ],
+  "be73d131bed13c80": [
+    ["names"],
+    " parece uma chave de API. Salve-a em um arquivo privado e o chat mostra apenas o nome. Os comandos do agente podem lê-la por 24 horas."
+  ],
   "be81ceabbb653b72": ["Editando ", ["label"]],
   "be83fe1c42b81898": "Ou digite o endereço e o código",
   "be844013061314d2": [
@@ -10826,6 +10844,7 @@
       }
     ]
   ],
+  "be8d454af1a073e6": "A chave foi removida do seu rascunho. Cole-a de novo para tentar outra vez.",
   "be92b27f88d00bca": "streaming de respostas",
   "be9c037310085460": [
     "O login deste dispositivo em ",
@@ -11488,6 +11507,7 @@
   "cc1e7cb932c643db": "Carregando as etapas da execução…",
   "cc219dda86f357ab": "Retoma as threads interrompidas após uma atualização ou reinicialização.",
   "cc274ca68179cb42": "Acesso dos agentes ao navegador",
+  "cc40fa7b1a0a2f5b": "Salvar esta chave de forma privada?",
   "cc499174112e9433": "Falhando",
   "cc49f30722bb861a": "A transcrição de voz não suporta nenhum dos seus idiomas.",
   "cc4f9fbfd2386384": [
@@ -11773,6 +11793,7 @@
   "d0711f8d3fc5ae83": ["A cada ", ["duration"]],
   "d07aa654ac2eba29": ["Não foi possível solicitar uma revisão de ", ["logins"]],
   "d07e2b7e8fb4477a": "Não foi possível carregar o arquivo. Reconecte e tente novamente.",
+  "d081e3732b61a373": "Adicionar uma chave ou senha, mantida fora do chat",
   "d0851f9b44862d3e": "Não foi possível excluir o widget",
   "d08ab04f7b784240": "Ambientes em cache",
   "d08ccb18ce9f350f": "A conexão HTTP do ambiente não está pronta.",
@@ -12064,22 +12085,23 @@
   "d5fc26bc0e251a53": "Nada em execução em segundo plano.",
   "d5fee41d56b41893": "Trecho do arquivo",
   "d600a23042aca16a": {
+    "t": "Select",
+    "i": 1,
     "d": {
       "b": {
+        "singular": "Uma aba aberta",
         "other": [
           {
             "i": 2,
             "v": "v"
           },
           " abas abertas"
-        ],
-        "singular": "Uma aba aberta"
+        ]
       },
       "t": "s"
-    },
-    "i": 1,
-    "t": "Select"
+    }
   },
+  "d6064ab3de2ceb9b": "Esquecer esta tentativa de envio?",
   "d614e1263207ab30": [
     [
       "count",
@@ -12257,17 +12279,17 @@
   "d8c2d73904ed6464": "Começou a escrever guias de revisão",
   "d8c589a7b99420a2": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " comentou",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " comentou"
     }
   ],
   "d8d33036a2394ac1": "Os pull requests dos projetos dos ambientes selecionados aparecem aqui.",
@@ -12625,21 +12647,21 @@
   "de1ce76602af2a2d": "Outra conta",
   "de336a36ed3702e1": "Vale para o editor de mensagens quando um teclado físico está conectado.",
   "de3efe0728808a78": {
+    "t": "Select",
+    "i": 1,
     "d": {
       "b": {
+        "singular": "Um dispositivo aberto",
         "other": [
           {
             "i": 2,
             "v": "v"
           },
           " dispositivos abertos"
-        ],
-        "singular": "Um dispositivo aberto"
+        ]
       },
       "t": "s"
-    },
-    "i": 1,
-    "t": "Select"
+    }
   },
   "de4527462589ccca": ["Nenhuma thread em ", ["project"]],
   "de47f523169f904e": "Escolha a fonte da citação",
@@ -12933,17 +12955,17 @@
   "e2255e49d1938b75": "Este servidor não aceita anexos de arquivo.",
   "e22ef57cbb035e7f": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " solicitou alterações",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " solicitou alterações"
     }
   ],
   "e23b66ef9bf17fd7": "A fala no dispositivo está ocupada. Aguarde terminar e tente o ditado novamente.",
@@ -13256,17 +13278,17 @@
   "e81ec06986c421be": "Pesquisar rótulos…",
   "e8209ed8444d2a47": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " iniciou uma discussão",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " iniciou uma discussão"
     }
   ],
   "e821adbeb7085e2f": "Depois",
@@ -13997,6 +14019,7 @@
   "f585190f86076b05": "Trocando de branch",
   "f58539dda26ef3a3": "Thread movida",
   "f59949f88261d67a": "Recolhe o workflow",
+  "f5a4f5ff72463432": "Use letras, dígitos e sublinhados, começando com uma letra ou sublinhado.",
   "f5ab5f07f6647836": ["O perfil de conexão ", ["connectionId"], " não está disponível."],
   "f5abe37d221769d7": "Novo grupo…",
   "f5d52ecc6e4e824d": ["Entre no ", ["product"], " para ver os agentes"],
@@ -14027,6 +14050,7 @@
   ],
   "f685b6f885e3b148": "Voltar ao chat",
   "f68c98020a1dcb99": "Há mais pessoas do que as listadas aqui.",
+  "f68ff0d3f701cb10": "Salvar de forma privada",
   "f6984f01415c7949": "O Open VSX retornou detalhes de tema ilegíveis.",
   "f6a09d428343a9b9": ["Ver ", ["shortLabel"]],
   "f6aa056be674d440": [
@@ -14372,6 +14396,10 @@
   "fc064ca26ee7531b": "Adicione um comentário opcional…",
   "fc080539514cc277": "Pesquisar comandos, projetos e threads",
   "fc09b2c29743bc12": "Limpar seleção de linhas",
+  "fc14e544fd463669": [
+    ["names"],
+    " parecem chaves de API. Salve-as em arquivos privados e o chat mostra apenas os nomes. Os comandos do agente podem lê-las por 24 horas."
+  ],
   "fc1c573f44c6329b": "Não foi possível iniciar a thread.",
   "fc230b458d2e6847": ["Nenhuma versão ", ["channel"], " foi encontrada."],
   "fc262e20cab5e51e": [

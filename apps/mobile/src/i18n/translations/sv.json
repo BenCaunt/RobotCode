@@ -264,6 +264,7 @@
   "04312581589c000a": "Inga ändrade filer att committa.",
   "04455cce34bd64d6": "Sparade kommentarer är privata tills du skickar din granskning.",
   "0449dbaf4b856fcd": "Starta inspelning av förhandsvisningswebbläsaren",
+  "045c9363e47784ef": "Det gick inte att spara hemligheten. Försök igen.",
   "0470729a34dd357e": [
     "Använder ",
     ["usage"],
@@ -1674,6 +1675,7 @@
     ]
   ],
   "1ff116090cdf42cb": "Lägg till den för att öppna tråden.",
+  "2006d0a0a9f8ebcb": "Namn",
   "2006e6c5be04829c": "ny rad",
   "200b118f02777c45": "Lägg till",
   "200b4b8a0e780bff": "Projektet lästes inte in. Kontrollera att dess miljö är ansluten.",
@@ -2150,9 +2152,9 @@
   "28494052dfb4647a": [
     "Tryck på ",
     {
-      "c": "+",
+      "t": "Text",
       "i": 1,
-      "t": "Text"
+      "c": "+"
     },
     " för att lägga till en."
   ],
@@ -2375,6 +2377,7 @@
   "2c9688a7e941d0c6": "Kopiera citat",
   "2ca15ba9ec14d00b": "Kopiera spårnings-ID",
   "2cab5cc58b8bf952": "Versionerna av enhetsverktygen har inte kontrollerats.",
+  "2cb9e12025a5b275": "Spara de här nycklarna privat?",
   "2cbc00fbd0a5f4eb": "Stoppa arbetsflödet?",
   "2cbe9321e5d8acd4": "Markera inaktiva trådar som klara automatiskt",
   "2cc08647bf57a097": [
@@ -3367,6 +3370,7 @@
   "3dfb6a8ee0838fb4": "Skrivbord",
   "3e12875cfcd4c782": ["Pusha till ", ["branch"]],
   "3e1325a7c4923f84": "Behöver dig",
+  "3e18133e696d7e8c": "Klistra in som text",
   "3e1fb0fa426dd629": "Kopiera den i stället.",
   "3e2baa73d40b4fe6": "Kunde inte öppna den här adressen",
   "3e2bfa1bf4ad5551": "Ett produktbeslut",
@@ -4679,6 +4683,7 @@
       }
     ]
   ],
+  "5862b59a59f2ffb3": "Ditt utkast finns kvar här. Om du glömmer det här försöket startar en ny sidochatt nästa gång du skickar meddelandet.",
   "5867d500a13a9f32": [["share"], " av observerad indata"],
   "5875fe560386f2e8": "bildskalning",
   "5876a5055aedbd50": "Länka och flytta",
@@ -5130,6 +5135,7 @@
   "6229a06c98d4204f": "Samma höjd",
   "6242a11a71a13faf": "klientlagring",
   "624da266e73f125b": "Välj en aktuell rad och välj sedan ”Flytta utkastet till den här raden” i dess meny.",
+  "624eea0e74492d5d": "Den här filen öppnas i filvisaren.",
   "6262bd719c6b7cbc": "Kunde inte aktivera agentaviseringar.",
   "62665fcc9d0035d5": "Kunde inte ångra lossningen",
   "627487be0e11d5fd": "Miljö",
@@ -5520,6 +5526,7 @@
   "69aea4b5e6bd2562": "Läser in robotar…",
   "69b2b255571329bf": "Kunde inte väcka tråden",
   "69b4919df47f81df": "Kontrollera anslutningen och försök igen.",
+  "69b9a667f6add019": ["Referens i ", ["source"]],
   "69cb2e4ce24a942c": "Klona ett repo",
   "69d9229628160937": ["Den finns inte längre på ditt ", ["connect"], "-konto."],
   "69da2e5010a95425": "Agentarbete pågår",
@@ -5823,6 +5830,7 @@
     ]
   ],
   "6d49600afc9dede2": "Inga meddelanden väntar i kön.",
+  "6d55f7af5d5b5d2c": "Öppna",
   "6d57d44e56da252c": [
     [
       "count",
@@ -5924,6 +5932,7 @@
   "6e83fbbb615c4c51": "Tryck länge för att ta bort från den här enheten",
   "6e8b9059989646de": "Öppnar diagrammet i helskärm",
   "6e92f493282cda43": ["Kunde inte ta bort ", ["labels"]],
+  "6ea1dcffff0db492": "Det här meddelandet har redan en nyckel med det namnet.",
   "6eb1047712a33b30": [
     [
       "status",
@@ -5994,6 +6003,7 @@
   "6fe3385a8943d5ae": [["host"], " kopplades från."],
   "6fe4f3dc8564a2e4": "Läser in fler ärenden",
   "701803815df46b6e": "Öppnar webbläsarfliken i helskärm",
+  "701a74d85479226f": "Lägg till en hemlighet",
   "701de6101d333379": ["refererade till det här från ", ["source"]],
   "7024bd53353723a1": ["Utkastbilaga · ", ["size"]],
   "702686f194689cec": "Fråga inte igen",
@@ -7465,6 +7475,7 @@
     " hos leverantören för att se alla ändringar."
   ],
   "892bb98d33e1ccf2": "Tråden kunde inte markeras som oläst.",
+  "8952c7b5414527c2": "Lägg till i meddelandet",
   "895ce63c150664bc": "Utdrag är dolda tills guiden har skrivits om för det aktuella huvudet.",
   "895fa5806e9d7771": ["Ljud · ", ["size"]],
   "89607fc089432360": ["Rensa cache för ", ["environment"], "?"],
@@ -7734,6 +7745,7 @@
     ]
   ],
   "8d035762fcba998e": "Tabellen är begränsad till de första 100 raderna och 30 kolumnerna. Källa visar resten.",
+  "8d152cc8a5489b5d": "Värde",
   "8d197b81c6f5e184": ["Ansluter till ", ["provider"]],
   "8d24ceefd60e376d": [["url"], " misslyckades: ", ["detail"]],
   "8d28dd7db37deb81": "Kunde inte skapa en gästlänk.",
@@ -8137,17 +8149,17 @@
   "926484cbb3c88023": "Det här ärendet ligger utanför alla projekts eget omfång, så det är skrivskyddat här.",
   "928d3424675dfce4": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " godkände",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " godkände"
     }
   ],
   "9291d0f6e8eeb956": "Bildbibliotek",
@@ -8371,6 +8383,7 @@
   "95be9183d2878d55": "Stoppa förhandsvisningen",
   "95d4efeeb910db27": "Kunde inte starta länkning av T3 Chat.",
   "95e2dbc011342486": ["Minska ", ["label"]],
+  "95f6e6eb39eb739a": "Leveransen har inte bekräftats. Det ursprungliga meddelandet kan fortfarande komma fram.",
   "95f83c7a8fca3def": "Merga tillbaka till källan",
   "96049c45cbd5f0e5": "Kunde inte läsa in tidigare omgångar. Försök igen.",
   "960c41b8acd78b7a": "återställs nu",
@@ -8597,6 +8610,8 @@
       "v": "v"
     },
     {
+      "t": "Text",
+      "i": 2,
       "c": [
         " ",
         "av ",
@@ -8604,9 +8619,7 @@
           "i": 3,
           "v": "v"
         }
-      ],
-      "i": 2,
-      "t": "Text"
+      ]
     }
   ],
   "98c8a37e64c214c8": "Den här anslutningen kan inte klona projekt.",
@@ -8738,12 +8751,12 @@
     },
     " ",
     {
+      "t": "Text",
+      "i": 2,
       "c": {
         "i": 3,
         "v": "v"
-      },
-      "i": 2,
-      "t": "Text"
+      }
     },
     " ",
     "(",
@@ -10569,6 +10582,7 @@
   "bb65b41e1b95fb8b": "Direkt",
   "bb69bfede12c1c8b": "Ta bort",
   "bb794d9162d42d48": "Iris",
+  "bb79a7ca8beeecaf": "Lägg till hemlighet",
   "bb85590a7cccb3ff": "Inte ett Git-repo",
   "bb92b468263bf828": "Kunde inte läsa in miljöns auktoriseringsnyckel.",
   "bb9c3e90a29d5145": "This device caches each environment's thread list, opened threads and server config in the app cache directory so threads paint before they load. Clearing it keeps your environments, sign-ins and settings; the cache refills as you use the app. Android may also clear it when storage runs low.",
@@ -10698,6 +10712,10 @@
       }
     ]
   ],
+  "be73d131bed13c80": [
+    ["names"],
+    " ser ut som en API-nyckel. Spara den i en privat fil så visar chatten bara dess namn. Agentens kommandon kan läsa den i 24 timmar."
+  ],
   "be81ceabbb653b72": ["Redigerar ", ["label"]],
   "be83fe1c42b81898": "Eller ange adress och kod",
   "be844013061314d2": [
@@ -10734,6 +10752,7 @@
       }
     ]
   ],
+  "be8d454af1a073e6": "Nyckeln togs bort från ditt utkast. Klistra in den igen för att försöka på nytt.",
   "be92b27f88d00bca": "strömning av svar",
   "be9c037310085460": [
     "Den här enhetens inloggning till ",
@@ -11377,6 +11396,7 @@
   "cc1e7cb932c643db": "Läser in körningens steg…",
   "cc219dda86f357ab": "Återuppta avbrutna trådar efter en uppdatering eller omstart.",
   "cc274ca68179cb42": "Agenters webbläsaråtkomst",
+  "cc40fa7b1a0a2f5b": "Spara den här nyckeln privat?",
   "cc499174112e9433": "Misslyckade",
   "cc49f30722bb861a": "Rösttranskribering stöder inte något av dina språk.",
   "cc4f9fbfd2386384": [
@@ -11661,6 +11681,7 @@
   "d0711f8d3fc5ae83": ["Var ", ["duration"]],
   "d07aa654ac2eba29": ["Kunde inte begära granskning från ", ["logins"]],
   "d07e2b7e8fb4477a": "Filen kunde inte läsas in. Återanslut och försök igen.",
+  "d081e3732b61a373": "Lägg till en nyckel eller ett lösenord, hålls utanför chatten",
   "d0851f9b44862d3e": "Det gick inte att ta bort widgeten",
   "d08ab04f7b784240": "Cachade miljöer",
   "d08ccb18ce9f350f": "Miljöns HTTP-anslutning är inte klar.",
@@ -11952,22 +11973,23 @@
   "d5fc26bc0e251a53": "Inget körs i bakgrunden.",
   "d5fee41d56b41893": "Filutdrag",
   "d600a23042aca16a": {
+    "t": "Select",
+    "i": 1,
     "d": {
       "b": {
+        "singular": "En flik öppen",
         "other": [
           {
             "i": 2,
             "v": "v"
           },
           " flikar öppna"
-        ],
-        "singular": "En flik öppen"
+        ]
       },
       "t": "s"
-    },
-    "i": 1,
-    "t": "Select"
+    }
   },
+  "d6064ab3de2ceb9b": "Glöm det här sändningsförsöket?",
   "d614e1263207ab30": [
     [
       "count",
@@ -12142,17 +12164,17 @@
   "d8c2d73904ed6464": "Började skriva granskningsguider",
   "d8c589a7b99420a2": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " kommenterade",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " kommenterade"
     }
   ],
   "d8d33036a2394ac1": "Pull requests från de valda miljöernas projekt visas här.",
@@ -12511,21 +12533,21 @@
   "de1ce76602af2a2d": "Ett konto till",
   "de336a36ed3702e1": "Gäller inmatningsfältet när ett fysiskt tangentbord är anslutet.",
   "de3efe0728808a78": {
+    "t": "Select",
+    "i": 1,
     "d": {
       "b": {
+        "singular": "En enhet öppen",
         "other": [
           {
             "i": 2,
             "v": "v"
           },
           " enheter öppna"
-        ],
-        "singular": "En enhet öppen"
+        ]
       },
       "t": "s"
-    },
-    "i": 1,
-    "t": "Select"
+    }
   },
   "de4527462589ccca": ["Inga trådar i ", ["project"]],
   "de47f523169f904e": "Välj källa för citatet",
@@ -12812,17 +12834,17 @@
   "e2255e49d1938b75": "Den här servern stöder inte filbilagor.",
   "e22ef57cbb035e7f": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " begärde ändringar",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " begärde ändringar"
     }
   ],
   "e23b66ef9bf17fd7": "Tal på enheten är upptaget. Vänta tills det är klart och försök sedan diktera igen.",
@@ -13126,17 +13148,17 @@
   "e81ec06986c421be": "Sök etiketter…",
   "e8209ed8444d2a47": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " startade en diskussion",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " startade en diskussion"
     }
   ],
   "e821adbeb7085e2f": "Senare",
@@ -13865,6 +13887,7 @@
   "f585190f86076b05": "Byter gren",
   "f58539dda26ef3a3": "Tråd flyttad",
   "f59949f88261d67a": "Fäller ihop arbetsflödet",
+  "f5a4f5ff72463432": "Använd bokstäver, siffror och understreck, och börja med en bokstav eller ett understreck.",
   "f5ab5f07f6647836": ["Anslutningsprofilen ", ["connectionId"], " är inte tillgänglig."],
   "f5abe37d221769d7": "Ny grupp…",
   "f5d52ecc6e4e824d": ["Logga in på ", ["product"], " för att se agenter"],
@@ -13895,6 +13918,7 @@
   ],
   "f685b6f885e3b148": "Tillbaka till chatten",
   "f68c98020a1dcb99": "Det finns fler personer än som listas här.",
+  "f68ff0d3f701cb10": "Spara privat",
   "f6984f01415c7949": "Open VSX returnerade oläsbar temainformation.",
   "f6a09d428343a9b9": ["Visa ", ["shortLabel"]],
   "f6aa056be674d440": [
@@ -14229,6 +14253,10 @@
   "fc064ca26ee7531b": "Lägg till en valfri kommentar…",
   "fc080539514cc277": "Sök kommandon, projekt och trådar",
   "fc09b2c29743bc12": "Rensa radmarkering",
+  "fc14e544fd463669": [
+    ["names"],
+    " ser ut som API-nycklar. Spara dem i privata filer så visar chatten bara deras namn. Agentens kommandon kan läsa dem i 24 timmar."
+  ],
   "fc1c573f44c6329b": "Tråden kunde inte startas.",
   "fc230b458d2e6847": ["Ingen ", ["channel"], "-version hittades."],
   "fc262e20cab5e51e": [

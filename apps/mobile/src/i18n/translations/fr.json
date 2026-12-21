@@ -268,6 +268,7 @@
   "04312581589c000a": "Aucun fichier modifié à commiter.",
   "04455cce34bd64d6": "Les commentaires enregistrés restent privés jusqu’à l’envoi de votre revue.",
   "0449dbaf4b856fcd": "Démarrer l’enregistrement du navigateur d’aperçu",
+  "045c9363e47784ef": "Impossible d’enregistrer le secret. Réessayez.",
   "0470729a34dd357e": [
     "Utilise ",
     ["usage"],
@@ -1696,6 +1697,7 @@
     ]
   ],
   "1ff116090cdf42cb": "Ajoutez-le pour ouvrir ce fil.",
+  "2006d0a0a9f8ebcb": "Nom",
   "2006e6c5be04829c": "nouvelle ligne",
   "200b118f02777c45": "Ajouter",
   "200b4b8a0e780bff": "Ce projet n'a pas été chargé. Vérifiez que son environnement est connecté.",
@@ -2172,9 +2174,9 @@
   "28494052dfb4647a": [
     "Touchez ",
     {
-      "c": "+",
+      "t": "Text",
       "i": 1,
-      "t": "Text"
+      "c": "+"
     },
     " pour en ajouter un."
   ],
@@ -2397,6 +2399,7 @@
   "2c9688a7e941d0c6": "Copier la citation",
   "2ca15ba9ec14d00b": "Copier l’ID de trace",
   "2cab5cc58b8bf952": "Les versions des outils d’appareil n’ont pas été vérifiées.",
+  "2cb9e12025a5b275": "Enregistrer ces clés en privé ?",
   "2cbc00fbd0a5f4eb": "Arrêter le workflow ?",
   "2cbe9321e5d8acd4": "Clore automatiquement les fils inactifs",
   "2cc08647bf57a097": [
@@ -3405,6 +3408,7 @@
   "3dfb6a8ee0838fb4": "Bureau",
   "3e12875cfcd4c782": ["Pousser sur ", ["branch"]],
   "3e1325a7c4923f84": "Attend ton action",
+  "3e18133e696d7e8c": "Coller comme texte",
   "3e1fb0fa426dd629": "Copiez-le à la place.",
   "3e2baa73d40b4fe6": "Impossible d’ouvrir cette adresse",
   "3e2bfa1bf4ad5551": "Une décision produit",
@@ -4745,6 +4749,7 @@
       }
     ]
   ],
+  "5862b59a59f2ffb3": "Votre brouillon restera ici. Si vous oubliez cette tentative, un nouvel envoi ouvrira une autre discussion parallèle.",
   "5867d500a13a9f32": [["share"], " de l’entrée observée"],
   "5875fe560386f2e8": "redimensionnement d’image",
   "5876a5055aedbd50": "Lier et déplacer",
@@ -5203,6 +5208,7 @@
   "6229a06c98d4204f": "Même hauteur",
   "6242a11a71a13faf": "stockage du client",
   "624da266e73f125b": "Sélectionnez une ligne actuelle, puis choisissez « Déplacer le brouillon sur cette ligne » dans son menu.",
+  "624eea0e74492d5d": "Ce fichier s’ouvre dans la visionneuse de fichiers.",
   "6262bd719c6b7cbc": "Impossible d’activer les notifications des agents.",
   "62665fcc9d0035d5": "Impossible d’annuler le désépinglage",
   "627487be0e11d5fd": "Environnement",
@@ -5600,6 +5606,7 @@
   "69aea4b5e6bd2562": "Chargement des robots…",
   "69b2b255571329bf": "Impossible de réveiller le fil",
   "69b4919df47f81df": "Vérifiez la connexion et réessayez.",
+  "69b9a667f6add019": ["Référence dans ", ["source"]],
   "69cb2e4ce24a942c": "Cloner un dépôt",
   "69d9229628160937": ["Il n’est plus sur votre compte ", ["connect"], "."],
   "69da2e5010a95425": "Travail des agents en cours",
@@ -5907,6 +5914,7 @@
     ]
   ],
   "6d49600afc9dede2": "Aucun message en attente dans cette file.",
+  "6d55f7af5d5b5d2c": "Ouvrir",
   "6d57d44e56da252c": [
     [
       "count",
@@ -6008,6 +6016,7 @@
   "6e83fbbb615c4c51": "Appuyez longuement pour retirer de cet appareil",
   "6e8b9059989646de": "Ouvre le diagramme en plein écran",
   "6e92f493282cda43": ["Impossible de retirer ", ["labels"]],
+  "6ea1dcffff0db492": "Ce message contient déjà une clé portant ce nom.",
   "6eb1047712a33b30": [
     [
       "status",
@@ -6078,6 +6087,7 @@
   "6fe3385a8943d5ae": [["host"], " est déconnecté."],
   "6fe4f3dc8564a2e4": "Chargement de tickets supplémentaires",
   "701803815df46b6e": "Ouvre l’onglet du navigateur en plein écran",
+  "701a74d85479226f": "Ajouter un secret",
   "701de6101d333379": ["a référencé ce ticket depuis ", ["source"]],
   "7024bd53353723a1": ["Pièce jointe du brouillon · ", ["size"]],
   "702686f194689cec": "Ne plus demander",
@@ -7569,6 +7579,7 @@
     " chez son fournisseur pour voir toutes les modifications."
   ],
   "892bb98d33e1ccf2": "Le fil n’a pas pu être marqué comme non lu.",
+  "8952c7b5414527c2": "Ajouter au message",
   "895ce63c150664bc": "Les extraits sont masqués jusqu’à ce que le guide soit réécrit pour la tête actuelle.",
   "895fa5806e9d7771": ["Audio · ", ["size"]],
   "89607fc089432360": ["Vider le cache de ", ["environment"], " ?"],
@@ -7838,6 +7849,7 @@
     ]
   ],
   "8d035762fcba998e": "Tableau limité aux 100 premières lignes et 30 premières colonnes. La vue Source affiche le reste.",
+  "8d152cc8a5489b5d": "Valeur",
   "8d197b81c6f5e184": ["Connexion à ", ["provider"]],
   "8d24ceefd60e376d": [["url"], " a échoué : ", ["detail"]],
   "8d28dd7db37deb81": "Impossible de créer un lien invité.",
@@ -8244,17 +8256,17 @@
   "926484cbb3c88023": "Ce ticket est hors du périmètre de chaque projet ; il est donc en lecture seule ici.",
   "928d3424675dfce4": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " a approuvé",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " a approuvé"
     }
   ],
   "9291d0f6e8eeb956": "Photothèque",
@@ -8478,6 +8490,7 @@
   "95be9183d2878d55": "Arrêter l’aperçu",
   "95d4efeeb910db27": "Impossible de lancer l’association à T3 Chat.",
   "95e2dbc011342486": ["Diminuer ", ["label"]],
+  "95f6e6eb39eb739a": "La remise n’est pas confirmée. Le message d’origine peut encore arriver.",
   "95f83c7a8fca3def": "Fusionner dans la source",
   "96049c45cbd5f0e5": "Impossible de charger les tours précédents. Réessayez.",
   "960c41b8acd78b7a": "réinitialisation maintenant",
@@ -8704,6 +8717,8 @@
       "v": "v"
     },
     {
+      "t": "Text",
+      "i": 2,
       "c": [
         " ",
         "sur ",
@@ -8711,9 +8726,7 @@
           "i": 3,
           "v": "v"
         }
-      ],
-      "i": 2,
-      "t": "Text"
+      ]
     }
   ],
   "98c8a37e64c214c8": "Cette connexion ne peut pas cloner de projets.",
@@ -8845,12 +8858,12 @@
     },
     " ",
     {
+      "t": "Text",
+      "i": 2,
       "c": {
         "i": 3,
         "v": "v"
-      },
-      "i": 2,
-      "t": "Text"
+      }
     },
     " ",
     "(",
@@ -10697,6 +10710,7 @@
   "bb65b41e1b95fb8b": "Directe",
   "bb69bfede12c1c8b": "Supprimer",
   "bb794d9162d42d48": "Iris",
+  "bb79a7ca8beeecaf": "Ajouter un secret",
   "bb85590a7cccb3ff": "Pas un dépôt git",
   "bb92b468263bf828": "Impossible de charger la clé d’autorisation de l’environnement.",
   "bb9c3e90a29d5145": "This device caches each environment's thread list, opened threads and server config in the app cache directory so threads paint before they load. Clearing it keeps your environments, sign-ins and settings; the cache refills as you use the app. Android may also clear it when storage runs low.",
@@ -10830,6 +10844,10 @@
       }
     ]
   ],
+  "be73d131bed13c80": [
+    ["names"],
+    " ressemble à une clé d’API. Enregistrez-la dans un fichier privé : le chat n’affichera que son nom. Les commandes de l’agent pourront la lire pendant 24 heures."
+  ],
   "be81ceabbb653b72": ["Modification de ", ["label"]],
   "be83fe1c42b81898": "Ou saisissez l’adresse et le code",
   "be844013061314d2": [
@@ -10864,6 +10882,7 @@
       }
     ]
   ],
+  "be8d454af1a073e6": "La clé a été retirée de votre brouillon. Collez-la à nouveau pour réessayer.",
   "be92b27f88d00bca": "affichage progressif des réponses",
   "be9c037310085460": [
     "La connexion de cet appareil à ",
@@ -11527,6 +11546,7 @@
   "cc1e7cb932c643db": "Chargement des étapes de l’exécution…",
   "cc219dda86f357ab": "Reprend les fils interrompus après une mise à jour ou un redémarrage.",
   "cc274ca68179cb42": "Accès des agents au navigateur",
+  "cc40fa7b1a0a2f5b": "Enregistrer cette clé en privé ?",
   "cc499174112e9433": "En échec",
   "cc49f30722bb861a": "La transcription vocale ne prend en charge aucune de vos langues.",
   "cc4f9fbfd2386384": [
@@ -11814,6 +11834,7 @@
   "d0711f8d3fc5ae83": ["Tous les ", ["duration"]],
   "d07aa654ac2eba29": ["Impossible de demander une revue à ", ["logins"]],
   "d07e2b7e8fb4477a": "Le fichier n’a pas pu être chargé. Reconnectez-vous et réessayez.",
+  "d081e3732b61a373": "Ajouter une clé ou un mot de passe, gardé hors du chat",
   "d0851f9b44862d3e": "Impossible de supprimer le widget",
   "d08ab04f7b784240": "Environnements en cache",
   "d08ccb18ce9f350f": "La connexion HTTP de l’environnement n’est pas prête.",
@@ -12105,22 +12126,23 @@
   "d5fc26bc0e251a53": "Rien ne s’exécute en arrière-plan.",
   "d5fee41d56b41893": "Extrait de fichier",
   "d600a23042aca16a": {
+    "t": "Select",
+    "i": 1,
     "d": {
       "b": {
+        "singular": "Un onglet ouvert",
         "other": [
           {
             "i": 2,
             "v": "v"
           },
           " onglets ouverts"
-        ],
-        "singular": "Un onglet ouvert"
+        ]
       },
       "t": "s"
-    },
-    "i": 1,
-    "t": "Select"
+    }
   },
+  "d6064ab3de2ceb9b": "Oublier cette tentative d’envoi ?",
   "d614e1263207ab30": [
     [
       "count",
@@ -12302,17 +12324,17 @@
   "d8c2d73904ed6464": "Rédaction des guides de revue lancée",
   "d8c589a7b99420a2": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " a commenté",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " a commenté"
     }
   ],
   "d8d33036a2394ac1": "Les pull requests des projets des environnements sélectionnés apparaissent ici.",
@@ -12674,21 +12696,21 @@
   "de1ce76602af2a2d": "Autre compte",
   "de336a36ed3702e1": "S’applique à la zone de saisie quand un clavier physique est connecté.",
   "de3efe0728808a78": {
+    "t": "Select",
+    "i": 1,
     "d": {
       "b": {
+        "singular": "Un appareil ouvert",
         "other": [
           {
             "i": 2,
             "v": "v"
           },
           " appareils ouverts"
-        ],
-        "singular": "Un appareil ouvert"
+        ]
       },
       "t": "s"
-    },
-    "i": 1,
-    "t": "Select"
+    }
   },
   "de4527462589ccca": ["Aucun fil dans ", ["project"]],
   "de47f523169f904e": "Choisir la source de la citation",
@@ -12982,17 +13004,17 @@
   "e2255e49d1938b75": "Ce serveur ne prend pas en charge les pièces jointes.",
   "e22ef57cbb035e7f": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " a demandé des modifications",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " a demandé des modifications"
     }
   ],
   "e23b66ef9bf17fd7": "La reconnaissance vocale sur l’appareil est occupée. Attendez qu’elle termine, puis relancez la dictée.",
@@ -13308,17 +13330,17 @@
   "e81ec06986c421be": "Rechercher des libellés…",
   "e8209ed8444d2a47": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " a lancé une discussion",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " a lancé une discussion"
     }
   ],
   "e821adbeb7085e2f": "Plus tard",
@@ -14057,6 +14079,7 @@
   "f585190f86076b05": "Changement de branche",
   "f58539dda26ef3a3": "Fil déplacé",
   "f59949f88261d67a": "Réduit le workflow",
+  "f5a4f5ff72463432": "Utilisez des lettres, des chiffres et des tirets bas, en commençant par une lettre ou un tiret bas.",
   "f5ab5f07f6647836": ["Le profil de connexion ", ["connectionId"], " n’est pas disponible."],
   "f5abe37d221769d7": "Nouveau groupe…",
   "f5d52ecc6e4e824d": ["Connectez-vous à ", ["product"], " pour voir les agents"],
@@ -14087,6 +14110,7 @@
   ],
   "f685b6f885e3b148": "Retour à la discussion",
   "f68c98020a1dcb99": "Il existe plus de personnes que celles listées ici.",
+  "f68ff0d3f701cb10": "Enregistrer en privé",
   "f6984f01415c7949": "Open VSX a renvoyé des détails de thème illisibles.",
   "f6a09d428343a9b9": ["Voir ", ["shortLabel"]],
   "f6aa056be674d440": [
@@ -14428,6 +14452,10 @@
   "fc064ca26ee7531b": "Ajouter un commentaire (facultatif)…",
   "fc080539514cc277": "Rechercher des commandes, des projets et des fils",
   "fc09b2c29743bc12": "Effacer la sélection de lignes",
+  "fc14e544fd463669": [
+    ["names"],
+    " ressemblent à des clés d’API. Enregistrez-les dans des fichiers privés : le chat n’affichera que leurs noms. Les commandes de l’agent pourront les lire pendant 24 heures."
+  ],
   "fc1c573f44c6329b": "Le fil n’a pas pu être démarré.",
   "fc230b458d2e6847": ["Aucune version ", ["channel"], " trouvée."],
   "fc262e20cab5e51e": [

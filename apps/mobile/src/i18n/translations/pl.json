@@ -241,9 +241,9 @@
       "count",
       "plural",
       {
+        "one": ["Nie udało się cofnąć dokończenia ", ["count"], " wątku"],
         "few": ["Nie udało się cofnąć dokończenia ", ["count"], " wątków"],
         "many": ["Nie udało się cofnąć dokończenia ", ["count"], " wątków"],
-        "one": ["Nie udało się cofnąć dokończenia ", ["count"], " wątku"],
         "other": ["Nie udało się cofnąć dokończenia ", ["count"], " wątków"]
       }
     ]
@@ -274,6 +274,7 @@
   "04312581589c000a": "Brak zmienionych plików do commitowania.",
   "04455cce34bd64d6": "Zapisane komentarze są prywatne, dopóki nie wyślesz przeglądu.",
   "0449dbaf4b856fcd": "Rozpocznij nagrywanie przeglądarki podglądu",
+  "045c9363e47784ef": "Nie udało się zapisać sekretu. Spróbuj ponownie.",
   "0470729a34dd357e": [
     "Zajmuje ",
     ["usage"],
@@ -705,9 +706,9 @@
       "count",
       "plural",
       {
+        "one": ["Nie udało się uśpić ", ["count"], " wątku"],
         "few": ["Nie udało się uśpić ", ["count"], " wątków"],
         "many": ["Nie udało się uśpić ", ["count"], " wątków"],
-        "one": ["Nie udało się uśpić ", ["count"], " wątku"],
         "other": ["Nie udało się uśpić ", ["count"], " wątków"]
       }
     ]
@@ -792,9 +793,9 @@
       "count",
       "plural",
       {
+        "one": ["Nie udało się odpiąć ", ["count"], " wątku"],
         "few": ["Nie udało się odpiąć ", ["count"], " wątków"],
         "many": ["Nie udało się odpiąć ", ["count"], " wątków"],
-        "one": ["Nie udało się odpiąć ", ["count"], " wątku"],
         "other": ["Nie udało się odpiąć ", ["count"], " wątków"]
       }
     ]
@@ -1733,6 +1734,7 @@
     ]
   ],
   "1ff116090cdf42cb": "Dodaj je, aby otworzyć ten wątek.",
+  "2006d0a0a9f8ebcb": "Nazwa",
   "2006e6c5be04829c": "nowa linia",
   "200b118f02777c45": "Dodaj",
   "200b4b8a0e780bff": "Nie udało się wczytać tego projektu. Sprawdź, czy jego środowisko jest połączone.",
@@ -2235,9 +2237,9 @@
   "28494052dfb4647a": [
     "Dotknij ",
     {
-      "c": "+",
+      "t": "Text",
       "i": 1,
-      "t": "Text"
+      "c": "+"
     },
     " aby dodać jedno."
   ],
@@ -2465,6 +2467,7 @@
   "2c9688a7e941d0c6": "Skopiuj cytat",
   "2ca15ba9ec14d00b": "Skopiuj identyfikator trace'a",
   "2cab5cc58b8bf952": "Wersje narzędzi urządzenia nie zostały sprawdzone.",
+  "2cb9e12025a5b275": "Zapisać te klucze prywatnie?",
   "2cbc00fbd0a5f4eb": "Zatrzymać workflow?",
   "2cbe9321e5d8acd4": "Automatycznie dokańczaj nieaktywne wątki",
   "2cc08647bf57a097": [
@@ -2565,9 +2568,9 @@
       "count",
       "plural",
       {
+        "one": ["Dokończono ", ["count"], " wątek"],
         "few": ["Dokończono ", ["count"], " wątki"],
         "many": ["Dokończono ", ["count"], " wątków"],
-        "one": ["Dokończono ", ["count"], " wątek"],
         "other": ["Dokończono ", ["count"], " wątków"]
       }
     ]
@@ -2661,9 +2664,9 @@
       "count",
       "plural",
       {
+        "one": ["Odpięto ", ["count"], " wątek"],
         "few": ["Odpięto ", ["count"], " wątki"],
         "many": ["Odpięto ", ["count"], " wątków"],
-        "one": ["Odpięto ", ["count"], " wątek"],
         "other": ["Odpięto ", ["count"], " wątków"]
       }
     ]
@@ -2904,9 +2907,9 @@
       "count",
       "plural",
       {
+        "one": ["Nie udało się zarchiwizować ", ["count"], " wątku"],
         "few": ["Nie udało się zarchiwizować ", ["count"], " wątków"],
         "many": ["Nie udało się zarchiwizować ", ["count"], " wątków"],
-        "one": ["Nie udało się zarchiwizować ", ["count"], " wątku"],
         "other": ["Nie udało się zarchiwizować ", ["count"], " wątków"]
       }
     ]
@@ -3527,6 +3530,7 @@
   "3dfb6a8ee0838fb4": "Desktop",
   "3e12875cfcd4c782": ["Push na ", ["branch"]],
   "3e1325a7c4923f84": "Czeka na ciebie",
+  "3e18133e696d7e8c": "Wklej jako tekst",
   "3e1fb0fa426dd629": "Skopiuj go zamiast tego.",
   "3e2baa73d40b4fe6": "Nie udało się otworzyć tego adresu",
   "3e2bfa1bf4ad5551": "Decyzja produktowa",
@@ -4014,13 +4018,13 @@
       "count",
       "plural",
       {
+        "one": ["Ten ", ["count"], " wątek zostanie trwale usunięty wraz z historią terminala."],
         "few": ["Te ", ["count"], " wątki zostaną trwale usunięte wraz z historią terminala."],
         "many": [
           "Tych ",
           ["count"],
           " wątków zostanie trwale usuniętych wraz z historią terminala."
         ],
-        "one": ["Ten ", ["count"], " wątek zostanie trwale usunięty wraz z historią terminala."],
         "other": [
           "Tych ",
           ["count"],
@@ -4117,9 +4121,9 @@
       "count",
       "plural",
       {
+        "one": [["shown"], " wątek"],
         "few": [["shown"], " wątki"],
         "many": [["shown"], " wątków"],
-        "one": [["shown"], " wątek"],
         "other": [["shown"], " wątku"]
       }
     ]
@@ -4938,6 +4942,7 @@
       }
     ]
   ],
+  "5862b59a59f2ffb3": "Wersja robocza zostanie tutaj. Jeśli zapomnisz tę próbę, ponowne wysłanie rozpocznie osobny czat boczny.",
   "5867d500a13a9f32": [["share"], " zaobserwowanego wejścia"],
   "5875fe560386f2e8": "zmiana rozmiaru obrazu",
   "5876a5055aedbd50": "Powiąż i przenieś",
@@ -4949,9 +4954,9 @@
       "count",
       "plural",
       {
+        "one": ["Nie udało się przypiąć ", ["count"], " wątku"],
         "few": ["Nie udało się przypiąć ", ["count"], " wątków"],
         "many": ["Nie udało się przypiąć ", ["count"], " wątków"],
-        "one": ["Nie udało się przypiąć ", ["count"], " wątku"],
         "other": ["Nie udało się przypiąć ", ["count"], " wątków"]
       }
     ]
@@ -5279,9 +5284,9 @@
       "count",
       "plural",
       {
+        "one": ["Nie udało się usunąć ", ["count"], " wątku"],
         "few": ["Nie udało się usunąć ", ["count"], " wątków"],
         "many": ["Nie udało się usunąć ", ["count"], " wątków"],
-        "one": ["Nie udało się usunąć ", ["count"], " wątku"],
         "other": ["Nie udało się usunąć ", ["count"], " wątków"]
       }
     ]
@@ -5420,6 +5425,7 @@
   "6229a06c98d4204f": "Ta sama wysokość",
   "6242a11a71a13faf": "pamięć klienta",
   "624da266e73f125b": "Wybierz bieżący wiersz, a następnie wybierz z jego menu “Przenieś szkic do tego wiersza”.",
+  "624eea0e74492d5d": "Ten plik otwiera się w przeglądarce plików.",
   "6262bd719c6b7cbc": "Nie udało się włączyć powiadomień agenta.",
   "62665fcc9d0035d5": "Nie udało się cofnąć odpięcia",
   "627487be0e11d5fd": "Środowisko",
@@ -5672,9 +5678,9 @@
       "count",
       "plural",
       {
+        "one": ["Uśpiono ", ["count"], " wątek"],
         "few": ["Uśpiono ", ["count"], " wątki"],
         "many": ["Uśpiono ", ["count"], " wątków"],
-        "one": ["Uśpiono ", ["count"], " wątek"],
         "other": ["Uśpiono ", ["count"], " wątków"]
       }
     ]
@@ -5736,9 +5742,9 @@
       "count",
       "plural",
       {
+        "one": ["Usunąć ", ["count"], " wątek?"],
         "few": ["Usunąć ", ["count"], " wątki?"],
         "many": ["Usunąć ", ["count"], " wątków?"],
-        "one": ["Usunąć ", ["count"], " wątek?"],
         "other": ["Usunąć ", ["count"], " wątków?"]
       }
     ]
@@ -5837,6 +5843,7 @@
   "69aea4b5e6bd2562": "Loading robots…",
   "69b2b255571329bf": "Nie udało się obudzić wątku",
   "69b4919df47f81df": "Sprawdź połączenie i spróbuj ponownie.",
+  "69b9a667f6add019": ["Odwołanie w ", ["source"]],
   "69cb2e4ce24a942c": "Sklonuj repozytorium",
   "69d9229628160937": ["Nie ma go już na Twoim koncie ", ["connect"], "."],
   "69da2e5010a95425": "Praca agenta w toku",
@@ -6194,6 +6201,7 @@
     ]
   ],
   "6d49600afc9dede2": "Brak wiadomości czekających w tej kolejce.",
+  "6d55f7af5d5b5d2c": "Otwórz",
   "6d57d44e56da252c": [
     [
       "count",
@@ -6305,6 +6313,7 @@
   "6e83fbbb615c4c51": "Przytrzymaj długo, aby usunąć z tego urządzenia",
   "6e8b9059989646de": "Otwiera diagram na pełnym ekranie",
   "6e92f493282cda43": ["Nie udało się usunąć ", ["labels"]],
+  "6ea1dcffff0db492": "Ta wiadomość ma już klucz o tej nazwie.",
   "6eb1047712a33b30": [
     [
       "status",
@@ -6379,6 +6388,7 @@
   "6fe3385a8943d5ae": [["host"], " rozłączył się."],
   "6fe4f3dc8564a2e4": "Wczytywanie kolejnych zgłoszeń",
   "701803815df46b6e": "Otwiera kartę przeglądarki na pełnym ekranie",
+  "701a74d85479226f": "Dodaj sekret",
   "701de6101d333379": ["odwołał się do tego z ", ["source"]],
   "7024bd53353723a1": ["Szkic załącznika · ", ["size"]],
   "702686f194689cec": "Nie pytaj ponownie",
@@ -6739,9 +6749,9 @@
       "count",
       "plural",
       {
+        "one": ["Nie udało się obudzić ", ["count"], " wątku"],
         "few": ["Nie udało się obudzić ", ["count"], " wątków"],
         "many": ["Nie udało się obudzić ", ["count"], " wątków"],
-        "one": ["Nie udało się obudzić ", ["count"], " wątku"],
         "other": ["Nie udało się obudzić ", ["count"], " wątków"]
       }
     ]
@@ -6767,9 +6777,9 @@
       "count",
       "plural",
       {
+        "one": ["Przeszukano narzędzia T3 ", ["count"], " raz"],
         "few": ["Przeszukano narzędzia T3 ", ["count"], " razy"],
         "many": ["Przeszukano narzędzia T3 ", ["count"], " razy"],
-        "one": ["Przeszukano narzędzia T3 ", ["count"], " raz"],
         "other": ["Przeszukano narzędzia T3 ", ["count"], " razy"]
       }
     ]
@@ -7833,9 +7843,9 @@
       "count",
       "plural",
       {
+        "one": ["Zaznaczono ", ["count"]],
         "few": ["Zaznaczono ", ["count"]],
         "many": ["Zaznaczono ", ["count"]],
-        "one": ["Zaznaczono ", ["count"]],
         "other": ["Zaznaczono ", ["count"]]
       }
     ]
@@ -7922,9 +7932,9 @@
       "count",
       "plural",
       {
+        "one": ["Próbowano sprawdzić serwery MCP ", ["count"], " raz"],
         "few": ["Próbowano sprawdzić serwery MCP ", ["count"], " razy"],
         "many": ["Próbowano sprawdzić serwery MCP ", ["count"], " razy"],
-        "one": ["Próbowano sprawdzić serwery MCP ", ["count"], " raz"],
         "other": ["Próbowano sprawdzić serwery MCP ", ["count"], " razy"]
       }
     ]
@@ -7988,6 +7998,7 @@
     " u jego dostawcy, aby zobaczyć pełne zmiany."
   ],
   "892bb98d33e1ccf2": "Nie udało się oznaczyć wątku jako nieprzeczytanego.",
+  "8952c7b5414527c2": "Dodaj do wiadomości",
   "895ce63c150664bc": "Fragmenty są ukryte, dopóki przewodnik nie zostanie przepisany dla bieżącego head.",
   "895fa5806e9d7771": ["Audio · ", ["size"]],
   "89607fc089432360": ["Wyczyścić pamięć podręczną ", ["environment"], "?"],
@@ -8276,6 +8287,7 @@
     ]
   ],
   "8d035762fcba998e": "Tabela ograniczona do pierwszych 100 wierszy i 30 kolumn. Źródło pokazuje resztę.",
+  "8d152cc8a5489b5d": "Wartość",
   "8d197b81c6f5e184": ["Łączenie z ", ["provider"]],
   "8d24ceefd60e376d": [["url"], " failed: ", ["detail"]],
   "8d28dd7db37deb81": "Nie udało się utworzyć linku gościa.",
@@ -8322,9 +8334,9 @@
       "count",
       "plural",
       {
+        "one": ["Próbowano przeszukać narzędzia T3 ", ["count"], " raz"],
         "few": ["Próbowano przeszukać narzędzia T3 ", ["count"], " razy"],
         "many": ["Próbowano przeszukać narzędzia T3 ", ["count"], " razy"],
-        "one": ["Próbowano przeszukać narzędzia T3 ", ["count"], " raz"],
         "other": ["Próbowano przeszukać narzędzia T3 ", ["count"], " razy"]
       }
     ]
@@ -8776,17 +8788,17 @@
   "926484cbb3c88023": "To zgłoszenie jest poza zakresem każdego projektu, więc tutaj jest tylko do odczytu.",
   "928d3424675dfce4": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " zatwierdził",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " zatwierdził"
     }
   ],
   "9291d0f6e8eeb956": "Biblioteka zdjęć",
@@ -9050,6 +9062,7 @@
   "95be9183d2878d55": "Zatrzymaj podgląd",
   "95d4efeeb910db27": "Nie udało się rozpocząć łączenia T3 Chat.",
   "95e2dbc011342486": ["Zmniejsz ", ["label"]],
+  "95f6e6eb39eb739a": "Nie potwierdzono dostarczenia wiadomości. Pierwotna wiadomość może jeszcze dotrzeć.",
   "95f83c7a8fca3def": "Scal z powrotem do źródła",
   "96049c45cbd5f0e5": "Nie udało się wczytać wcześniejszych wymian. Spróbuj ponownie.",
   "960c41b8acd78b7a": "resetuje się teraz",
@@ -9106,9 +9119,9 @@
       "count",
       "plural",
       {
+        "one": [["count"], " wiersz"],
         "few": [["count"], " wiersze"],
         "many": [["count"], " wierszy"],
-        "one": [["count"], " wiersz"],
         "other": [["count"], " wierszy"]
       }
     ]
@@ -9284,6 +9297,8 @@
       "v": "v"
     },
     {
+      "t": "Text",
+      "i": 2,
       "c": [
         " ",
         "z ",
@@ -9291,9 +9306,7 @@
           "i": 3,
           "v": "v"
         }
-      ],
-      "i": 2,
-      "t": "Text"
+      ]
     }
   ],
   "98c8a37e64c214c8": "To połączenie nie może klonować projektów.",
@@ -9431,12 +9444,12 @@
     },
     " ",
     {
+      "t": "Text",
+      "i": 2,
       "c": {
         "i": 3,
         "v": "v"
-      },
-      "i": 2,
-      "t": "Text"
+      }
     },
     " ",
     "(",
@@ -10061,9 +10074,9 @@
       "count",
       "plural",
       {
+        "one": ["Nie udało się oznaczyć ", ["count"], " wątku jako nieprzeczytanego"],
         "few": ["Nie udało się oznaczyć ", ["count"], " wątków jako nieprzeczytanych"],
         "many": ["Nie udało się oznaczyć ", ["count"], " wątków jako nieprzeczytanych"],
-        "one": ["Nie udało się oznaczyć ", ["count"], " wątku jako nieprzeczytanego"],
         "other": ["Nie udało się oznaczyć ", ["count"], " wątków jako nieprzeczytanych"]
       }
     ]
@@ -10310,9 +10323,9 @@
       "count",
       "plural",
       {
+        "one": ["Nie udało się wygenerować ponownie ", ["count"], " tytułu"],
         "few": ["Nie udało się wygenerować ponownie ", ["count"], " tytułów"],
         "many": ["Nie udało się wygenerować ponownie ", ["count"], " tytułów"],
-        "one": ["Nie udało się wygenerować ponownie ", ["count"], " tytułu"],
         "other": ["Nie udało się wygenerować ponownie ", ["count"], " tytułów"]
       }
     ]
@@ -10764,9 +10777,9 @@
       "count",
       "plural",
       {
+        "one": ["Sprawdzono serwery MCP ", ["count"], " raz"],
         "few": ["Sprawdzono serwery MCP ", ["count"], " razy"],
         "many": ["Sprawdzono serwery MCP ", ["count"], " razy"],
-        "one": ["Sprawdzono serwery MCP ", ["count"], " raz"],
         "other": ["Sprawdzono serwery MCP ", ["count"], " razy"]
       }
     ]
@@ -11098,9 +11111,9 @@
       "count",
       "plural",
       {
+        "one": ["Usunięto ", ["count"], " serwer MCP"],
         "few": ["Usunięto ", ["count"], " serwery MCP"],
         "many": ["Usunięto ", ["count"], " serwerów MCP"],
-        "one": ["Usunięto ", ["count"], " serwer MCP"],
         "other": ["Usunięto ", ["count"], " serwera MCP"]
       }
     ]
@@ -11345,9 +11358,9 @@
       "count",
       "plural",
       {
+        "one": ["Próbowano usunąć ", ["count"], " serwer MCP"],
         "few": ["Próbowano usunąć ", ["count"], " serwery MCP"],
         "many": ["Próbowano usunąć ", ["count"], " serwerów MCP"],
-        "one": ["Próbowano usunąć ", ["count"], " serwer MCP"],
         "other": ["Próbowano usunąć ", ["count"], " serwera MCP"]
       }
     ]
@@ -11409,6 +11422,7 @@
   "bb65b41e1b95fb8b": "Bezpośrednio",
   "bb69bfede12c1c8b": "Usuń",
   "bb794d9162d42d48": "Iris",
+  "bb79a7ca8beeecaf": "Dodaj sekret",
   "bb85590a7cccb3ff": "To nie jest repozytorium git",
   "bb92b468263bf828": "Nie udało się wczytać klucza autoryzacji środowiska.",
   "bb9c3e90a29d5145": "This device caches each environment's thread list, opened threads and server config in the app cache directory so threads paint before they load. Clearing it keeps your environments, sign-ins and settings; the cache refills as you use the app. Android may also clear it when storage runs low.",
@@ -11550,6 +11564,10 @@
       }
     ]
   ],
+  "be73d131bed13c80": [
+    ["names"],
+    " wygląda na klucz API. Zapisz go w prywatnym pliku, a czat pokaże tylko jego nazwę. Polecenia agenta mogą go czytać przez 24 godziny."
+  ],
   "be81ceabbb653b72": ["Edytowanie ", ["label"]],
   "be83fe1c42b81898": "Lub wpisz adres i kod",
   "be844013061314d2": [
@@ -11590,6 +11608,7 @@
       }
     ]
   ],
+  "be8d454af1a073e6": "Klucz został usunięty z wersji roboczej. Wklej go ponownie, aby spróbować jeszcze raz.",
   "be92b27f88d00bca": "strumieniowanie odpowiedzi",
   "be9c037310085460": [
     "Logowanie tego urządzenia do ",
@@ -12322,6 +12341,7 @@
   "cc1e7cb932c643db": "Ładowanie kroków uruchomienia…",
   "cc219dda86f357ab": "Wznawiaj przerwane wątki po aktualizacji lub ponownym uruchomieniu.",
   "cc274ca68179cb42": "Dostęp agenta do przeglądarki",
+  "cc40fa7b1a0a2f5b": "Zapisać ten klucz prywatnie?",
   "cc499174112e9433": "Nie przechodzą",
   "cc49f30722bb861a": "Transkrypcja głosowa nie obsługuje żadnego z Twoich języków.",
   "cc4f9fbfd2386384": [
@@ -12653,6 +12673,7 @@
   "d0711f8d3fc5ae83": ["Co ", ["duration"]],
   "d07aa654ac2eba29": ["Nie udało się zażądać przeglądu od ", ["logins"]],
   "d07e2b7e8fb4477a": "Nie udało się wczytać pliku. Połącz się ponownie i spróbuj ponownie.",
+  "d081e3732b61a373": "Dodaj klucz lub hasło, trzymane poza czatem",
   "d0851f9b44862d3e": "Nie udało się usunąć widżetu",
   "d08ab04f7b784240": "Cached environments",
   "d08ccb18ce9f350f": "Połączenie HTTP środowiska nie jest gotowe.",
@@ -12710,9 +12731,9 @@
       "count",
       "plural",
       {
+        "one": ["Napisano ", ["count"], " raport opinii T3"],
         "few": ["Napisano ", ["count"], " raporty opinii T3"],
         "many": ["Napisano ", ["count"], " raportów opinii T3"],
-        "one": ["Napisano ", ["count"], " raport opinii T3"],
         "other": ["Napisano ", ["count"], " raportu opinii T3"]
       }
     ]
@@ -12956,22 +12977,23 @@
   "d5fc26bc0e251a53": "Nic nie działa w tle.",
   "d5fee41d56b41893": "Fragment pliku",
   "d600a23042aca16a": {
+    "t": "Select",
+    "i": 1,
     "d": {
       "b": {
+        "singular": "Jedna karta otwarta",
         "other": [
           {
             "i": 2,
             "v": "v"
           },
           " otwartych kart"
-        ],
-        "singular": "Jedna karta otwarta"
+        ]
       },
       "t": "s"
-    },
-    "i": 1,
-    "t": "Select"
+    }
   },
+  "d6064ab3de2ceb9b": "Zapomnieć tę próbę wysłania?",
   "d614e1263207ab30": [
     [
       "count",
@@ -13062,9 +13084,9 @@
       "count",
       "plural",
       {
+        "one": [["count"], " język"],
         "few": [["count"], " języki"],
         "many": [["count"], " języków"],
-        "one": [["count"], " język"],
         "other": [["count"], " języków"]
       }
     ]
@@ -13167,17 +13189,17 @@
   "d8c2d73904ed6464": "Rozpoczęto pisanie przewodników przeglądu",
   "d8c589a7b99420a2": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " skomentował",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " skomentował"
     }
   ],
   "d8d33036a2394ac1": "Pull requesty z projektów wybranych środowisk pojawiają się tutaj.",
@@ -13571,21 +13593,21 @@
   "de1ce76602af2a2d": "Inne konto",
   "de336a36ed3702e1": "Dotyczy kompozytora, gdy podłączona jest klawiatura sprzętowa.",
   "de3efe0728808a78": {
+    "t": "Select",
+    "i": 1,
     "d": {
       "b": {
+        "singular": "Jedno urządzenie otwarte",
         "other": [
           {
             "i": 2,
             "v": "v"
           },
           " otwartych urządzeń"
-        ],
-        "singular": "Jedno urządzenie otwarte"
+        ]
       },
       "t": "s"
-    },
-    "i": 1,
-    "t": "Select"
+    }
   },
   "de4527462589ccca": ["Brak wątków w ", ["project"]],
   "de47f523169f904e": "Wybierz źródło cytatu",
@@ -13975,17 +13997,17 @@
   "e2255e49d1938b75": "Ten serwer nie obsługuje załączników plików.",
   "e22ef57cbb035e7f": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " zażądał zmian",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " zażądał zmian"
     }
   ],
   "e23b66ef9bf17fd7": "Mowa na urządzeniu jest zajęta. Poczekaj, aż się zakończy, a następnie ponów dyktowanie.",
@@ -14280,9 +14302,9 @@
       "count",
       "plural",
       {
+        "one": ["Próbowano napisać ", ["count"], " raport opinii T3"],
         "few": ["Próbowano napisać ", ["count"], " raporty opinii T3"],
         "many": ["Próbowano napisać ", ["count"], " raportów opinii T3"],
-        "one": ["Próbowano napisać ", ["count"], " raport opinii T3"],
         "other": ["Próbowano napisać ", ["count"], " raportu opinii T3"]
       }
     ]
@@ -14307,17 +14329,17 @@
   "e81ec06986c421be": "Szukaj etykiet…",
   "e8209ed8444d2a47": [
     {
+      "t": "Text",
+      "i": 1,
       "c": {
         "i": 2,
         "v": "v"
-      },
-      "i": 1,
-      "t": "Text"
+      }
     },
     {
-      "c": " rozpoczął dyskusję",
+      "t": "Text",
       "i": 3,
-      "t": "Text"
+      "c": " rozpoczął dyskusję"
     }
   ],
   "e821adbeb7085e2f": "Później",
@@ -14429,9 +14451,9 @@
       "count",
       "plural",
       {
+        "one": ["Skonfigurowano ", ["count"], " serwer MCP"],
         "few": ["Skonfigurowano ", ["count"], " serwery MCP"],
         "many": ["Skonfigurowano ", ["count"], " serwerów MCP"],
-        "one": ["Skonfigurowano ", ["count"], " serwer MCP"],
         "other": ["Skonfigurowano ", ["count"], " serwera MCP"]
       }
     ]
@@ -15026,9 +15048,9 @@
       "count",
       "plural",
       {
+        "one": ["Nie udało się dokończyć ", ["count"], " wątku"],
         "few": ["Nie udało się dokończyć ", ["count"], " wątków"],
         "many": ["Nie udało się dokończyć ", ["count"], " wątków"],
-        "one": ["Nie udało się dokończyć ", ["count"], " wątku"],
         "other": ["Nie udało się dokończyć ", ["count"], " wątków"]
       }
     ]
@@ -15079,6 +15101,7 @@
   "f585190f86076b05": "Przełączanie gałęzi",
   "f58539dda26ef3a3": "Wątek przeniesiony",
   "f59949f88261d67a": "Zwija workflow",
+  "f5a4f5ff72463432": "Użyj liter, cyfr i podkreśleń, zaczynając od litery lub podkreślenia.",
   "f5ab5f07f6647836": ["Profil połączenia ", ["connectionId"], " jest niedostępny."],
   "f5abe37d221769d7": "Nowa grupa…",
   "f5d52ecc6e4e824d": ["Zaloguj się do ", ["product"], ", aby zobaczyć agentów"],
@@ -15109,6 +15132,7 @@
   ],
   "f685b6f885e3b148": "Wróć do czatu",
   "f68c98020a1dcb99": "Istnieje więcej osób, niż jest tu wymienionych.",
+  "f68ff0d3f701cb10": "Zapisz prywatnie",
   "f6984f01415c7949": "Open VSX zwróciło nieczytelne szczegóły motywu.",
   "f6a09d428343a9b9": ["Zobacz ", ["shortLabel"]],
   "f6aa056be674d440": [
@@ -15230,9 +15254,9 @@
       "count",
       "plural",
       {
+        "one": ["Próbowano skonfigurować ", ["count"], " serwer MCP"],
         "few": ["Próbowano skonfigurować ", ["count"], " serwery MCP"],
         "many": ["Próbowano skonfigurować ", ["count"], " serwerów MCP"],
-        "one": ["Próbowano skonfigurować ", ["count"], " serwer MCP"],
         "other": ["Próbowano skonfigurować ", ["count"], " serwera MCP"]
       }
     ]
@@ -15469,6 +15493,10 @@
   "fc064ca26ee7531b": "Dodaj opcjonalny komentarz…",
   "fc080539514cc277": "Szukaj poleceń, projektów i wątków",
   "fc09b2c29743bc12": "Wyczyść zaznaczenie wierszy",
+  "fc14e544fd463669": [
+    ["names"],
+    " wyglądają na klucze API. Zapisz je w prywatnych plikach, a czat pokaże tylko ich nazwy. Polecenia agenta mogą je czytać przez 24 godziny."
+  ],
   "fc1c573f44c6329b": "The thread could not be started.",
   "fc230b458d2e6847": ["Nie znaleziono wydania ", ["channel"], "."],
   "fc262e20cab5e51e": [
@@ -15524,9 +15552,9 @@
       "count",
       "plural",
       {
+        "one": [["count"], " wątku nie udało się zaktualizować"],
         "few": [["count"], " wątków nie udało się zaktualizować"],
         "many": [["count"], " wątków nie udało się zaktualizować"],
-        "one": [["count"], " wątku nie udało się zaktualizować"],
         "other": [["count"], " wątku nie udało się zaktualizować"]
       }
     ]

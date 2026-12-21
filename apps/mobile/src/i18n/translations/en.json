@@ -260,6 +260,7 @@
   "04312581589c000a": "No changed files to commit.",
   "04455cce34bd64d6": "Saved comments are private until you submit your review.",
   "0449dbaf4b856fcd": "Start recording the preview browser",
+  "045c9363e47784ef": "Could not save the secret. Try again.",
   "0470729a34dd357e": [
     "Using ",
     ["usage"],
@@ -1659,6 +1660,7 @@
     ]
   ],
   "1ff116090cdf42cb": "Add it to open this thread.",
+  "2006d0a0a9f8ebcb": "Name",
   "2006e6c5be04829c": "new line",
   "200b118f02777c45": "Add",
   "200b4b8a0e780bff": "That project didn't load. Check that its environment is connected.",
@@ -2352,6 +2354,7 @@
   "2c9688a7e941d0c6": "Copy quote",
   "2ca15ba9ec14d00b": "Copy trace ID",
   "2cab5cc58b8bf952": "Device tool versions have not been checked.",
+  "2cb9e12025a5b275": "Save these keys privately?",
   "2cbc00fbd0a5f4eb": "Stop workflow?",
   "2cbe9321e5d8acd4": "Auto-settle inactive threads",
   "2cc08647bf57a097": [
@@ -3339,6 +3342,7 @@
   "3dfb6a8ee0838fb4": "Desktop",
   "3e12875cfcd4c782": ["Push to ", ["branch"]],
   "3e1325a7c4923f84": "Needs you",
+  "3e18133e696d7e8c": "Paste as text",
   "3e1fb0fa426dd629": "Copy it instead.",
   "3e2baa73d40b4fe6": "Could not open this address",
   "3e2bfa1bf4ad5551": "A product call",
@@ -4659,6 +4663,7 @@
       }
     ]
   ],
+  "5862b59a59f2ffb3": "Your draft will stay here. If you forget this attempt, sending again starts a separate side chat.",
   "5867d500a13a9f32": [["share"], " of observed input"],
   "5875fe560386f2e8": "image resizing",
   "5876a5055aedbd50": "Link and move",
@@ -5113,6 +5118,7 @@
   "6229a06c98d4204f": "Same height",
   "6242a11a71a13faf": "client storage",
   "624da266e73f125b": "Select a current line, then choose “Move draft to this line” from its menu.",
+  "624eea0e74492d5d": "This file opens in the file viewer.",
   "6262bd719c6b7cbc": "Could not enable agent notifications.",
   "62665fcc9d0035d5": "Could not undo unpin",
   "627487be0e11d5fd": "Environment",
@@ -5507,6 +5513,7 @@
   "69aea4b5e6bd2562": "Loading robots…",
   "69b2b255571329bf": "Could not wake thread",
   "69b4919df47f81df": "Check the connection and try again.",
+  "69b9a667f6add019": ["Reference in ", ["source"]],
   "69cb2e4ce24a942c": "Clone a repository",
   "69d9229628160937": ["It's no longer on your ", ["connect"], " account."],
   "69da2e5010a95425": "Agent work in progress",
@@ -5800,6 +5807,7 @@
     ]
   ],
   "6d49600afc9dede2": "No messages waiting in this queue.",
+  "6d55f7af5d5b5d2c": "Open",
   "6d57d44e56da252c": [
     [
       "count",
@@ -5901,6 +5909,7 @@
   "6e83fbbb615c4c51": "Long press to remove from this device",
   "6e8b9059989646de": "Opens the diagram full screen",
   "6e92f493282cda43": ["Couldn't remove ", ["labels"]],
+  "6ea1dcffff0db492": "This message already has a key with that name.",
   "6eb1047712a33b30": [
     [
       "status",
@@ -5971,6 +5980,7 @@
   "6fe3385a8943d5ae": [["host"], " disconnected."],
   "6fe4f3dc8564a2e4": "Loading more issues",
   "701803815df46b6e": "Opens the browser tab full screen",
+  "701a74d85479226f": "Add a secret",
   "701de6101d333379": ["referenced this from ", ["source"]],
   "7024bd53353723a1": ["Draft attachment · ", ["size"]],
   "702686f194689cec": "Don't ask again",
@@ -7415,6 +7425,7 @@
     " on its provider to see the full changes."
   ],
   "892bb98d33e1ccf2": "The thread could not be marked unread.",
+  "8952c7b5414527c2": "Add to message",
   "895ce63c150664bc": "Excerpts are hidden until the guide is rewritten for the current head.",
   "895fa5806e9d7771": ["Audio · ", ["size"]],
   "89607fc089432360": ["Clear cache for ", ["environment"], "?"],
@@ -7684,6 +7695,7 @@
     ]
   ],
   "8d035762fcba998e": "Table limited to the first 100 rows and 30 columns. Source shows the rest.",
+  "8d152cc8a5489b5d": "Value",
   "8d197b81c6f5e184": ["Connecting to ", ["provider"]],
   "8d24ceefd60e376d": [["url"], " failed: ", ["detail"]],
   "8d28dd7db37deb81": "Could not create a guest link.",
@@ -8318,6 +8330,7 @@
   "95be9183d2878d55": "Stop preview",
   "95d4efeeb910db27": "Could not start T3 Chat linking.",
   "95e2dbc011342486": ["Decrease ", ["label"]],
+  "95f6e6eb39eb739a": "Delivery is unconfirmed. The original message may still arrive.",
   "95f83c7a8fca3def": "Merge back to source",
   "96049c45cbd5f0e5": "Could not load earlier turns. Try again.",
   "960c41b8acd78b7a": "resets now",
@@ -10501,6 +10514,7 @@
   "bb65b41e1b95fb8b": "Direct",
   "bb69bfede12c1c8b": "Delete",
   "bb794d9162d42d48": "Iris",
+  "bb79a7ca8beeecaf": "Add Secret",
   "bb85590a7cccb3ff": "Not a git repository",
   "bb92b468263bf828": "Could not load the environment authorization key.",
   "bb9c3e90a29d5145": "This device caches each environment's thread list, opened threads and server config in the app cache directory so threads paint before they load. Clearing it keeps your environments, sign-ins and settings; the cache refills as you use the app. Android may also clear it when storage runs low.",
@@ -10628,6 +10642,10 @@
       }
     ]
   ],
+  "be73d131bed13c80": [
+    ["names"],
+    " looks like an API key. Save it to a private file and the chat shows only its name. The agent's commands can read it for 24 hours."
+  ],
   "be81ceabbb653b72": ["Editing ", ["label"]],
   "be83fe1c42b81898": "Or enter the address and code",
   "be844013061314d2": [
@@ -10664,6 +10682,7 @@
       }
     ]
   ],
+  "be8d454af1a073e6": "The key was taken out of your draft. Paste it again to retry.",
   "be92b27f88d00bca": "response streaming",
   "be9c037310085460": [
     "This device's sign-in to ",
@@ -11311,6 +11330,7 @@
   "cc1e7cb932c643db": "Loading the run's steps…",
   "cc219dda86f357ab": "Resume interrupted threads after an update or restart.",
   "cc274ca68179cb42": "Agent browser access",
+  "cc40fa7b1a0a2f5b": "Save this key privately?",
   "cc499174112e9433": "Failing",
   "cc49f30722bb861a": "Voice transcription does not support any of your languages.",
   "cc4f9fbfd2386384": [
@@ -11595,6 +11615,7 @@
   "d0711f8d3fc5ae83": ["Every ", ["duration"]],
   "d07aa654ac2eba29": ["Couldn't request a review from ", ["logins"]],
   "d07e2b7e8fb4477a": "The file could not be loaded. Reconnect and try again.",
+  "d081e3732b61a373": "Add a key or password, kept out of chat",
   "d0851f9b44862d3e": "Could not delete widget",
   "d08ab04f7b784240": "Cached environments",
   "d08ccb18ce9f350f": "The environment HTTP connection is not ready.",
@@ -11902,6 +11923,7 @@
       "t": "s"
     }
   },
+  "d6064ab3de2ceb9b": "Forget this send attempt?",
   "d614e1263207ab30": [
     [
       "count",
@@ -13776,6 +13798,7 @@
   "f585190f86076b05": "Switching branch",
   "f58539dda26ef3a3": "Thread moved",
   "f59949f88261d67a": "Collapses the workflow",
+  "f5a4f5ff72463432": "Use letters, digits and underscores, starting with a letter or underscore.",
   "f5ab5f07f6647836": ["Connection profile ", ["connectionId"], " is unavailable."],
   "f5abe37d221769d7": "New group…",
   "f5d52ecc6e4e824d": ["Sign in to ", ["product"], " to see agents"],
@@ -13806,6 +13829,7 @@
   ],
   "f685b6f885e3b148": "Back to chat",
   "f68c98020a1dcb99": "More people exist than are listed here.",
+  "f68ff0d3f701cb10": "Save privately",
   "f6984f01415c7949": "Open VSX returned unreadable theme details.",
   "f6a09d428343a9b9": ["View ", ["shortLabel"]],
   "f6aa056be674d440": [
@@ -14143,6 +14167,10 @@
   "fc064ca26ee7531b": "Add an optional comment…",
   "fc080539514cc277": "Search commands, projects, and threads",
   "fc09b2c29743bc12": "Clear line selection",
+  "fc14e544fd463669": [
+    ["names"],
+    " look like API keys. Save them to private files and the chat shows only their names. The agent's commands can read them for 24 hours."
+  ],
   "fc1c573f44c6329b": "The thread could not be started.",
   "fc230b458d2e6847": ["No ", ["channel"], " release was found."],
   "fc262e20cab5e51e": [
