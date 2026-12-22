@@ -21,7 +21,7 @@ import * as HostProcess from "@t3tools/shared/HostProcess";
 import {
   makePosixProcessTreeController,
   posixProcessIsZombie,
-} from "@t3tools/provider-acp/server/AcpSessionRuntime";
+} from "@t3tools/provider-acp/server/posixProcessTree";
 
 import {
   ProjectId,

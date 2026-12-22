@@ -752,6 +752,23 @@ it.effect.each([
       fs.remove(path.join(cwd, "nested/.git"), { recursive: true }),
   },
   {
+    name: "an unpopulated submodule was bumped in HEAD",
+    reuses: true,
+    setup: ({ fs, path, cwd, git }: CaptureIndexChange) =>
+      fs
+        .makeDirectory(path.join(cwd, "sub"))
+        .pipe(
+          Effect.andThen(
+            git(["update-index", "--add", "--cacheinfo", `160000,${"1".repeat(40)},sub`]),
+          ),
+          Effect.andThen(git(["commit", "--quiet", "-m", "add unpopulated submodule"])),
+        ),
+    change: ({ git }: CaptureIndexChange) =>
+      git(["update-index", "--cacheinfo", `160000,${"2".repeat(40)},sub`]).pipe(
+        Effect.andThen(git(["commit", "--quiet", "-m", "bump unpopulated submodule"])),
+      ),
+  },
+  {
     name: "an untracked repository switched to an unborn branch",
     reuses: false,
     setup: makeNestedRepository,
@@ -1815,13 +1832,12 @@ it.effect.each(["ignored", "ordinary", "ignored beside a large import"])(
       const file = path.join(cwd, "fixture.json");
       if (kind === "ignored beside a large import") {
         // Quoted as octal, each set of paths lists more than the 16 MiB output cap: one is
-        // committed and later ignored, the other a staged import.
-        // Keep the real paths below macOS's 1,024-byte limit.
-        const segment = "記事資料集目録".repeat(12);
-        const deep = path.join(segment, segment, segment);
+        // committed and later ignored, the other a staged import. Paths stay under macOS's
+        // 1,024-byte limit.
+        const deep = path.join(...Array.from({ length: 3 }, () => "記事資料集目録".repeat(12)));
         for (const folder of ["committed", "imported"]) {
           yield* fs.makeDirectory(path.join(cwd, folder, deep), { recursive: true });
-          for (let index = 0; index < 5_600; index++) {
+          for (let index = 0; index < 6000; index++) {
             yield* fs.writeFileString(path.join(cwd, folder, deep, `${index}.txt`), "x\n");
           }
           yield* git(["-C", cwd, "add", "--", folder]);
