@@ -644,11 +644,13 @@ describe.skipIf(HostProcess.Platform.defaultValue() === "win32")("Claude CLI pro
           ),
         ),
       );
+      // macOS does not expose the launch environment of protected system binaries such as sleep.
+      const node = `'${process.execPath.replaceAll("'", `'"'"'`)}'`;
       const command = "/bin/sh";
       const args = [
         "-c",
         `read -r line
-        perl -e 'setpgrp(0,0); exec @ARGV' sh -c 'sleep 600 > alive & echo $! > pid'
+        perl -e 'setpgrp(0,0); exec @ARGV' sh -c '"$1" -e "setTimeout(() => {}, 600_000)" > alive & echo $! > pid' sh ${node}
         echo '{"id":1,"result":{"capabilities":{}}}'
         cat >/dev/null`,
       ];
