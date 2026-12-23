@@ -6,7 +6,7 @@ import {
   RouterProvider,
 } from "@tanstack/react-router";
 
-import { EnvironmentId, ProjectId } from "@t3tools/contracts";
+import { EnvironmentId, ProjectId } from "@t3tools/contracts/baseSchemas";
 import { makeThreadFixture } from "../../test-fixtures";
 import { WebViewer } from "@rerun-io/web-viewer";
 import recordingUrl from "../../../test/fixtures/evaluations/dry-ramp.rrd?url";

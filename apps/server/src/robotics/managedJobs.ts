@@ -23,8 +23,8 @@ import {
   posixProcessIsZombie,
 } from "@t3tools/provider-acp/server/posixProcessTree";
 
+import { ProjectId } from "@t3tools/contracts/baseSchemas";
 import {
-  ProjectId,
   RoboticsJobDefinitionSummary,
   RoboticsJobError,
   type RoboticsJob,
@@ -37,7 +37,7 @@ import {
   type RoboticsJobLogsInput,
   type RoboticsJobProjectInput,
   type RoboticsJobRestartInput,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/roboticsJobs";
 
 import * as ServerConfig from "../config.ts";
 import { ManagedJobsStore, type JobRequest, type StoredJob } from "./managedJobsStore.ts";

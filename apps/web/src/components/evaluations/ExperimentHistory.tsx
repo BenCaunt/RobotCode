@@ -1,5 +1,6 @@
 import { useAtomRefresh, useAtomValue } from "@effect/atom-react";
-import type { EnvironmentId, EvaluationHistoryRun } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
+import type { EvaluationHistoryRun } from "@t3tools/contracts/project";
 import { EvaluationMetric } from "./EvaluationMetric";
 import { Link } from "@tanstack/react-router";
 import { useGT } from "gt-react";

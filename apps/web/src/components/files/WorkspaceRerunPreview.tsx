@@ -1,11 +1,7 @@
-import {
-  AuthOrchestrationOperateScope,
-  type EnvironmentId,
-  type ProjectId,
-  type ScopedThreadRef,
-  type ThreadId,
-  WS_METHODS,
-} from "@t3tools/contracts";
+import { AuthOrchestrationOperateScope } from "@t3tools/contracts/auth";
+import type { EnvironmentId, ProjectId, ThreadId } from "@t3tools/contracts/baseSchemas";
+import type { ScopedThreadRef } from "@t3tools/contracts/environment";
+import { WS_METHODS } from "@t3tools/contracts/rpc";
 import { createEnvironmentRpcCommand } from "@t3tools/client-runtime/state/runtime";
 import { workspaceRelativeFilePath } from "@t3tools/shared/path";
 import type { WebViewer } from "@rerun-io/web-viewer";

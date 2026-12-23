@@ -1,4 +1,7 @@
-import { RoboticsAnnotationCreateInput, RoboticsAnnotationCursor } from "@t3tools/contracts";
+import {
+  RoboticsAnnotationCreateInput,
+  RoboticsAnnotationCursor,
+} from "@t3tools/contracts/roboticsAnnotation";
 import * as Schema from "effect/Schema";
 
 const Id = Schema.String.check(Schema.isNonEmpty(), Schema.isMaxLength(256));

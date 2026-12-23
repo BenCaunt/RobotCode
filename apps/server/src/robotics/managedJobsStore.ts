@@ -8,7 +8,7 @@ import {
   type RoboticsJobListInput,
   RoboticsJobLogChunk,
   type RoboticsJobLogsInput,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/roboticsJobs";
 
 const decodeJob = Schema.decodeUnknownSync(Schema.fromJsonString(RoboticsJob));
 const decodeLogChunk = Schema.decodeUnknownSync(RoboticsJobLogChunk);

@@ -1,4 +1,4 @@
-import type { EvaluationPrimaryMetric } from "@t3tools/contracts";
+import type { EvaluationPrimaryMetric } from "@t3tools/contracts/project";
 import { formatEvaluationMetric } from "@t3tools/shared/evaluationReport";
 import { useGT } from "gt-react";
 

@@ -1,4 +1,4 @@
-import { RERUN_VIEWER_VERSION, type RobotSummary } from "@t3tools/contracts";
+import { RERUN_VIEWER_VERSION, type RobotSummary } from "@t3tools/contracts/robotRegistry";
 import { T, useGT } from "gt-react";
 import { useState } from "react";
 

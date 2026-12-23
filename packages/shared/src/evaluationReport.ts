@@ -1,4 +1,4 @@
-import { EvaluationPrimaryMetric } from "@t3tools/contracts";
+import { EvaluationPrimaryMetric } from "@t3tools/contracts/project";
 import { sha256 } from "@noble/hashes/sha2";
 import * as DateTime from "effect/DateTime";
 import * as Hex from "effect/encoding/Hex";

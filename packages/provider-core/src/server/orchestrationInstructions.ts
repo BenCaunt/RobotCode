@@ -1,4 +1,5 @@
-import { RERUN_VIEWER_VERSION, type ProviderInteractionMode } from "@t3tools/contracts";
+import type { ProviderInteractionMode } from "@t3tools/contracts/providerPolicy";
+import { RERUN_VIEWER_VERSION } from "@t3tools/contracts/robotRegistry";
 import type { McpToolExposureMode } from "./mcpSession.ts";
 import { AGENT_FEEDBACK_INSTRUCTIONS } from "./runtimeInstructions.ts";
 

@@ -1,4 +1,4 @@
-import type { DesktopLocalBuildState } from "@t3tools/contracts";
+import type { DesktopLocalBuildState } from "@t3tools/contracts/ipc";
 import { useSyncExternalStore } from "react";
 
 // The build is staged from a terminal, outside the app, so there is no event to wait on.

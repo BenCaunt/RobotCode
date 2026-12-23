@@ -10,7 +10,8 @@ import * as Path from "effect/Path";
 import * as Ref from "effect/Ref";
 import * as References from "effect/References";
 import * as Schema from "effect/Schema";
-import { ChildProcess, ChildProcessSpawner } from "effect/process";
+import * as ChildProcess from "effect/process/ChildProcess";
+import * as ChildProcessSpawner from "effect/process/ChildProcessSpawner";
 
 import * as Sqlite from "../src/persistence/Sqlite.ts";
 import * as RobotTelemetry from "../src/robotics/RobotTelemetry.ts";

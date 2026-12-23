@@ -1,5 +1,5 @@
 import type { WebViewer } from "@rerun-io/web-viewer";
-import type { EnvironmentId, ProjectId } from "@t3tools/contracts";
+import type { EnvironmentId, ProjectId } from "@t3tools/contracts/baseSchemas";
 
 import { formatReviewCommentFence } from "~/reviewCommentContext";
 

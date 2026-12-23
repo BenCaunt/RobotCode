@@ -5,7 +5,8 @@ import * as Effect from "effect/Effect";
 import * as FileSystem from "effect/FileSystem";
 import * as Path from "effect/Path";
 import * as Schema from "effect/Schema";
-import { Argument, Command } from "effect/cli";
+import * as Argument from "effect/cli/Argument";
+import * as Command from "effect/cli/Command";
 import { TileManifest, TileSources, tileIssue } from "../tiles/tile.ts";
 
 class TileBuildError extends Schema.TaggedError<TileBuildError>()("TileBuildError", {

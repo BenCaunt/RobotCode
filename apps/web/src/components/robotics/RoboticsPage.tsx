@@ -1,5 +1,5 @@
 import { scopedProjectKey } from "@t3tools/client-runtime/environment";
-import { AuthOrchestrationReadScope, AuthTerminalReadScope } from "@t3tools/contracts";
+import { AuthOrchestrationReadScope, AuthTerminalReadScope } from "@t3tools/contracts/auth";
 import { useNavigate, useSearch } from "@tanstack/react-router";
 import { useGT } from "gt-react";
 import { BotIcon, ServerIcon } from "lucide-react";

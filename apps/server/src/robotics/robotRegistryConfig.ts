@@ -1,5 +1,6 @@
 import * as Schema from "effect/Schema";
-import { ProjectId, RobotId, RobotLiveView, TrimmedNonEmptyString } from "@t3tools/contracts";
+import { ProjectId, TrimmedNonEmptyString } from "@t3tools/contracts/baseSchemas";
+import { RobotId, RobotLiveView } from "@t3tools/contracts/robotRegistry";
 
 const ProbeUrl = Schema.URLFromString.check(
   Schema.makeFilter(

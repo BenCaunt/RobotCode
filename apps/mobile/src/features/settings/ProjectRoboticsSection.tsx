@@ -8,13 +8,12 @@ import {
 } from "@t3tools/client-runtime/state/robotics";
 import { squashAtomCommandFailure } from "@t3tools/client-runtime/state/runtime";
 import {
-  isActiveRobotSession,
   AuthOrchestrationReadScope,
   AuthTerminalOperateScope,
   AuthTerminalReadScope,
-  type EnvironmentId,
-  type ProjectId,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/auth";
+import type { EnvironmentId, ProjectId } from "@t3tools/contracts/baseSchemas";
+import { isActiveRobotSession } from "@t3tools/contracts/robotRegistry";
 import { T, useGT, useMessages } from "gt-react-native";
 import { useState } from "react";
 import { View } from "react-native";

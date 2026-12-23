@@ -1,5 +1,5 @@
 import { StackActions, useNavigation, type StaticScreenProps } from "@react-navigation/native";
-import { AuthOrchestrationReadScope, AuthTerminalReadScope } from "@t3tools/contracts";
+import { AuthOrchestrationReadScope, AuthTerminalReadScope } from "@t3tools/contracts/auth";
 import { useGT } from "gt-react-native";
 import { View } from "react-native";
 

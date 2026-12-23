@@ -1,4 +1,4 @@
-import { RERUN_VIEWER_VERSION } from "@t3tools/contracts";
+import { RERUN_VIEWER_VERSION } from "@t3tools/contracts/robotRegistry";
 import { expect, it } from "vite-plus/test";
 
 import manifest from "../../../package.json" with { type: "json" };

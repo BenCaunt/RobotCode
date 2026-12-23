@@ -1,9 +1,6 @@
-import {
-  AuthTerminalReadScope,
-  EnvironmentId,
-  ProjectId,
-  type RoboticsJobListInput,
-} from "@t3tools/contracts";
+import { AuthTerminalReadScope } from "@t3tools/contracts/auth";
+import { EnvironmentId, ProjectId } from "@t3tools/contracts/baseSchemas";
+import type { RoboticsJobListInput } from "@t3tools/contracts/roboticsJobs";
 import { expect, it, vi } from "vite-plus/test";
 
 import { render } from "../../../test/render";

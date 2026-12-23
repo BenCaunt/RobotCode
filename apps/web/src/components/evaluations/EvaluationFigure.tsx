@@ -1,4 +1,4 @@
-import type { EnvironmentId } from "@t3tools/contracts";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
 import type { EvaluationReport } from "@t3tools/shared/evaluationReport";
 import { workspaceRelativeFilePath } from "@t3tools/shared/path";
 import { useGT } from "gt-react";

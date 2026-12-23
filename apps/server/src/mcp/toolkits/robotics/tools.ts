@@ -1,10 +1,10 @@
+import { OrchestratorMcpFailure } from "@t3tools/contracts/orchestratorMcp";
+import { RobotListResult, RobotSessionInput, RobotSummary } from "@t3tools/contracts/robotRegistry";
 import {
-  OrchestratorMcpFailure,
-  RobotListResult,
-  RobotSessionInput,
-  RobotSummary,
   RoboticsAnnotation,
   RoboticsAnnotationGetInput,
+} from "@t3tools/contracts/roboticsAnnotation";
+import {
   RoboticsJob,
   RoboticsJobDefinitions,
   RoboticsJobEnsureInput,
@@ -14,9 +14,11 @@ import {
   RoboticsJobLogs,
   RoboticsJobLogsInput,
   RoboticsJobRestartInput,
-} from "@t3tools/contracts";
+} from "@t3tools/contracts/roboticsJobs";
 import * as Schema from "effect/Schema";
-import { McpSchema, Tool, Toolkit } from "effect/ai";
+import * as McpSchema from "effect/ai/McpSchema";
+import * as Tool from "effect/ai/Tool";
+import * as Toolkit from "effect/ai/Toolkit";
 
 import * as ThreadManagementService from "../../../orchestration-v2/ThreadManagementService.ts";
 import * as ManagedJobs from "../../../robotics/managedJobs.ts";

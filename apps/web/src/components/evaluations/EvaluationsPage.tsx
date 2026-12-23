@@ -1,6 +1,7 @@
 import { useAtomRefresh, useAtomValue } from "@effect/atom-react";
 import { scopedProjectKey } from "@t3tools/client-runtime/environment";
-import { AuthFilesystemReadScope, type EnvironmentId } from "@t3tools/contracts";
+import { AuthFilesystemReadScope } from "@t3tools/contracts/auth";
+import type { EnvironmentId } from "@t3tools/contracts/baseSchemas";
 import { resolveWorkspaceFilePath } from "@t3tools/shared/path";
 import { evaluationDirectory, groupEvaluationEntries } from "@t3tools/shared/evaluationReport";
 import { Link, useNavigate, useSearch } from "@tanstack/react-router";
