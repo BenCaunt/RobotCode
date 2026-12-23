@@ -8276,5 +8276,8 @@
   "f2e460e3f675f3a9": "Open robotics panel",
   "f92db28e7cb91b52": "Robot Code is an unofficial fork of T3 Code, independently maintained and unaffiliated with T3 Tools, Inc.",
   "f94d66ed3842cfe9": "Could not update managed process.",
-  "fb9ff188e2b3c311": "Processes are unavailable on this environment."
+  "fb9ff188e2b3c311": "Processes are unavailable on this environment.",
+  "1c4e7e2f24933ff0": ["T3 Code na ", ["host"], " zwrócił błąd"],
+  "4f2ace4d4e73132b": ["Spróbuj ponownie. Jeśli nadal się nie udaje, uruchom ponownie T3 Code na ", ["host"], "."],
+  "559fd34749ff5eb2": ["Jeśli to nie pomoże, skopiuj diagnostykę i poszukaj Trace ID w dzienniku T3 Code na ", ["host"], "."]
 }

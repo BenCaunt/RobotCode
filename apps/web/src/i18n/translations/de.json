@@ -6689,7 +6689,6 @@
   "9d82ebf35bfb4043": "Hier ist noch nichts passiert.",
   "72676bb6ee0259c2": "Status",
   "b41dac24853bef0c": "Beteiligung",
-  "eeb78eea8e8a26a5": [["hidden", "plural", { "other": [["hidden"], " ausgeblendet"] }]],
   "e339f34bb2e4ad66": "Beliebig",
   "2b234896c0ffea22": [["count", "plural", { "one": [["count"], " Label"], "other": [["count"], " Labels"] }]],
   "c6cd4fa0f73cfbee": "Beliebig",
@@ -7030,7 +7029,6 @@
   "d6383e4d9c5818ca": "Mehr",
   "9a4b206f464e2a69": "Auf der Seite suchen",
   "ca25cfeda6c731f5": "Hart neu laden",
-  "7632e576bfdde552": "DevTools öffnen",
   "a1f05362e8741905": "Darstellung",
   "b9bc0e4256a4f6a5": "Zoom",
   "c3f240817daeb15f": ["Profil: ", { "i": 1, "v": "v" }],
@@ -8420,7 +8418,6 @@
   "23f769dd2971059d": "Jetzt erneut versuchen",
   "0d67a123a8dd869d": "Diagnosedaten kopieren",
   "6d8afa770f773281": "Direkte Route hinzufügen",
-  "cc02b788b6488cf4": "Aktiviere den Netzwerkzugriff, um Tailscale zu erkennen.",
   "0c2a66276421595f": "Starte Tailscale, um HTTPS-Zugriff über MagicDNS einzurichten.",
   "7435b85fbb6eabfe": ["Update ", ["version"], " wird heruntergeladen"],
   "ebe3d7c09c1fc470": ["Update ", ["version"], " heruntergeladen"],
@@ -13116,5 +13113,10 @@
   "fd0f04f3c634d3a1": "In Robot Code enthalten. Kein Download nötig.",
   "fd336fc349cbaf6d": "Installiere Robot Code auf deinem Smartphone und melde dich bei T3 Connect an, um Push-Benachrichtigungen und Live-Aktivitäten zu erhalten.",
   "fe56a254bebbbaec": "Lass Robot Code geöffnet, während der Relay-Client installiert wird.",
-  "ff511b1864bac255": ["Let Robot Code read ", { "i": 1, "v": "v" }, "’s cookies"]
+  "ff511b1864bac255": ["Let Robot Code read ", { "i": 1, "v": "v" }, "’s cookies"],
+  "1c4e7e2f24933ff0": ["T3 Code auf ", ["host"], " hat einen Fehler zurückgegeben"],
+  "4f2ace4d4e73132b": ["Versuche es erneut. Wenn es weiter fehlschlägt, starte T3 Code auf ", ["host"], " neu."],
+  "559fd34749ff5eb2": ["Wenn das nicht hilft, kopiere die Diagnosedaten und suche im Protokoll von T3 Code auf ", ["host"], " nach der Trace-ID."],
+  "8e4a0116a2538d46": [["hidden", "plural", { "one": [["hidden"], " ausgeblendet"], "other": [["hidden"], " ausgeblendet"] }]],
+  "60596eecf48fd5ad": "DevTools ein-/ausblenden"
 }

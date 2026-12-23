@@ -5994,7 +5994,6 @@
   "9d82ebf35bfb4043": "Nothing has happened here yet.",
   "72676bb6ee0259c2": "State",
   "b41dac24853bef0c": "Involvement",
-  "eeb78eea8e8a26a5": [["hidden", "plural", { "other": [["hidden"], " hidden"] }]],
   "e339f34bb2e4ad66": "Any",
   "2b234896c0ffea22": [["count", "plural", { "one": [["count"], " label"], "other": [["count"], " labels"] }]],
   "c6cd4fa0f73cfbee": "Anyone",
@@ -6335,7 +6334,6 @@
   "d6383e4d9c5818ca": "More",
   "9a4b206f464e2a69": "Find on page",
   "ca25cfeda6c731f5": "Hard reload",
-  "7632e576bfdde552": "Open DevTools",
   "a1f05362e8741905": "Appearance",
   "b9bc0e4256a4f6a5": "Zoom",
   "c3f240817daeb15f": ["Profile: ", { "i": 1, "v": "v" }],
@@ -7653,7 +7651,6 @@
   "23f769dd2971059d": "Retry now",
   "0d67a123a8dd869d": "Copy diagnostics",
   "6d8afa770f773281": "Add direct route",
-  "cc02b788b6488cf4": "Turn on Network access to detect Tailscale.",
   "0c2a66276421595f": "Start Tailscale to set up HTTPS access through MagicDNS.",
   "7435b85fbb6eabfe": ["Downloading update ", ["version"]],
   "ebe3d7c09c1fc470": ["Update ", ["version"], " downloaded"],
@@ -12324,5 +12321,10 @@
   "fd0f04f3c634d3a1": "Included with Robot Code. No download needed.",
   "fd336fc349cbaf6d": "Install Robot Code on your phone and sign in to T3 Connect to get push notifications and Live Activities.",
   "fe56a254bebbbaec": "Keep Robot Code open while the relay client is installed.",
-  "ff511b1864bac255": ["Let Robot Code read ", { "i": 1, "v": "v" }, "’s cookies"]
+  "ff511b1864bac255": ["Let Robot Code read ", { "i": 1, "v": "v" }, "’s cookies"],
+  "1c4e7e2f24933ff0": ["T3 Code on ", ["host"], " returned an error"],
+  "4f2ace4d4e73132b": ["Retry. If it keeps failing, restart T3 Code on ", ["host"], "."],
+  "559fd34749ff5eb2": ["If that doesn't help, copy the diagnostics and check T3 Code's log on ", ["host"], " for the trace ID."],
+  "8e4a0116a2538d46": [["hidden", "plural", { "one": [["hidden"], " hidden"], "other": [["hidden"], " hidden"] }]],
+  "60596eecf48fd5ad": "Toggle DevTools"
 }

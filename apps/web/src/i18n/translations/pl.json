@@ -7047,7 +7047,6 @@
   "9d82ebf35bfb4043": "Nic się tutaj jeszcze nie stało.",
   "72676bb6ee0259c2": "Stan",
   "b41dac24853bef0c": "Udział",
-  "eeb78eea8e8a26a5": [["hidden", "plural", { "few": [["hidden"], " ukryte"], "many": [["hidden"], " ukrytych"], "one": [["hidden"], " ukryty"], "other": [["hidden"], " ukrytych"] }]],
   "e339f34bb2e4ad66": "Dowolny",
   "2b234896c0ffea22": [["count", "plural", { "few": [["count"], " etykiety"], "many": [["count"], " etykiet"], "one": [["count"], " etykieta"], "other": [["count"], " etykiet"] }]],
   "c6cd4fa0f73cfbee": "Każdy",
@@ -7399,7 +7398,6 @@
   "d6383e4d9c5818ca": "Więcej",
   "9a4b206f464e2a69": "Znajdź na stronie",
   "ca25cfeda6c731f5": "Wymuszone przeładowanie",
-  "7632e576bfdde552": "Otwórz DevTools",
   "a1f05362e8741905": "Wygląd",
   "b9bc0e4256a4f6a5": "Powiększenie",
   "c3f240817daeb15f": ["Profil: ", { "i": 1, "v": "v" }],
@@ -8801,7 +8799,6 @@
   "23f769dd2971059d": "Ponów teraz",
   "0d67a123a8dd869d": "Skopiuj diagnostykę",
   "6d8afa770f773281": "Dodaj trasę bezpośrednią",
-  "cc02b788b6488cf4": "Włącz dostęp do sieci, aby wykryć Tailscale.",
   "0c2a66276421595f": "Uruchom Tailscale, aby skonfigurować dostęp HTTPS przez MagicDNS.",
   "7435b85fbb6eabfe": ["Pobieranie aktualizacji ", ["version"]],
   "ebe3d7c09c1fc470": ["Pobrano aktualizację ", ["version"]],
@@ -13630,5 +13627,10 @@
   "fd0f04f3c634d3a1": "Included with Robot Code. No download needed.",
   "fd336fc349cbaf6d": "Install Robot Code on your phone and sign in to T3 Connect to get push notifications and Live Activities.",
   "fe56a254bebbbaec": "Keep Robot Code open while the relay client is installed.",
-  "ff511b1864bac255": ["Let Robot Code read ", { "i": 1, "v": "v" }, "’s cookies"]
+  "ff511b1864bac255": ["Let Robot Code read ", { "i": 1, "v": "v" }, "’s cookies"],
+  "1c4e7e2f24933ff0": ["T3 Code na ", ["host"], " zwrócił błąd"],
+  "4f2ace4d4e73132b": ["Spróbuj ponownie. Jeśli nadal się nie udaje, uruchom ponownie T3 Code na ", ["host"], "."],
+  "559fd34749ff5eb2": ["Jeśli to nie pomoże, skopiuj diagnostykę i poszukaj Trace ID w dzienniku T3 Code na ", ["host"], "."],
+  "8e4a0116a2538d46": [["hidden", "plural", { "few": [["hidden"], " ukryte"], "many": [["hidden"], " ukrytych"], "one": [["hidden"], " ukryty"], "other": [["hidden"], " ukrytych"] }]],
+  "60596eecf48fd5ad": "Przełącz DevTools"
 }

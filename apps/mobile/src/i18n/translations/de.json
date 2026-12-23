@@ -7819,5 +7819,8 @@
   "f2e460e3f675f3a9": "Robotikbereich öffnen",
   "f92db28e7cb91b52": "Robot Code ist ein inoffizieller Fork von T3 Code, wird unabhängig gepflegt und ist nicht mit T3 Tools, Inc. verbunden.",
   "f94d66ed3842cfe9": "Der verwaltete Prozess konnte nicht aktualisiert werden.",
-  "fb9ff188e2b3c311": "Prozesse sind in dieser Umgebung nicht verfügbar."
+  "fb9ff188e2b3c311": "Prozesse sind in dieser Umgebung nicht verfügbar.",
+  "1c4e7e2f24933ff0": ["T3 Code auf ", ["host"], " hat einen Fehler zurückgegeben"],
+  "4f2ace4d4e73132b": ["Versuche es erneut. Wenn es weiter fehlschlägt, starte T3 Code auf ", ["host"], " neu."],
+  "559fd34749ff5eb2": ["Wenn das nicht hilft, kopiere die Diagnosedaten und suche im Protokoll von T3 Code auf ", ["host"], " nach der Trace-ID."]
 }

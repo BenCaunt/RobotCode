@@ -7623,5 +7623,8 @@
   "f2e460e3f675f3a9": "Abrir painel de robótica",
   "f92db28e7cb91b52": "O Robot Code é um fork não oficial do T3 Code, mantido de forma independente e sem vínculo com a T3 Tools, Inc.",
   "f94d66ed3842cfe9": "Não foi possível atualizar o processo gerenciado.",
-  "fb9ff188e2b3c311": "Os processos estão indisponíveis neste ambiente."
+  "fb9ff188e2b3c311": "Os processos estão indisponíveis neste ambiente.",
+  "1c4e7e2f24933ff0": ["O T3 Code em ", ["host"], " retornou um erro"],
+  "4f2ace4d4e73132b": ["Tente novamente. Se continuar falhando, reinicie o T3 Code em ", ["host"], "."],
+  "559fd34749ff5eb2": ["Se isso não ajudar, copie o diagnóstico e procure o ID de rastreamento no log do T3 Code em ", ["host"], "."]
 }
