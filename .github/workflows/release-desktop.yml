@@ -988,7 +988,11 @@ jobs:
           function Get-Signer($path) {
             try { [Security.Cryptography.X509Certificates.X509Certificate]::CreateFromSignedFile($path).Subject } catch { 'none' }
           }
-          $publisher = Get-Signer (Get-ChildItem -LiteralPath $app -Filter 'T3 Code*.exe').FullName
+          $executables = @(Get-ChildItem -LiteralPath $app -Filter 'Robot Code*.exe' -File)
+          if ($executables.Count -ne 1) {
+            throw "Expected one Robot Code executable in $app, found $($executables.Count)."
+          }
+          $publisher = Get-Signer $executables[0].FullName
           $bad = @($files | ForEach-Object {
             $signature = Get-AuthenticodeSignature -LiteralPath $_.FullName
             $signer = Get-Signer $_.FullName
