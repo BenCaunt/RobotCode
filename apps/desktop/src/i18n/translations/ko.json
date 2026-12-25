@@ -73,7 +73,7 @@
   "e0b83984bb26f730": "Stable",
   "401d077e95c45668": "최신 버전입니다!",
   "bc180ba81f137d59": "업데이트 사용 가능",
-  "e63b9fa18a099b0c": ["T3 Code ", ["version"], " is available."],
+  "e63b9fa18a099b0c": ["T3 Code ", ["version"], "을(를) 사용할 수 있습니다."],
   "716c7a6c7bba40ad": "다운로드",
   "e821adbeb7085e2f": "나중에",
   "6b1b0f96f8c91702": "업데이트 다운로드 중",
@@ -168,13 +168,13 @@
     ["version"],
     "). 다른 머신의 Robot Code 앱이 SSH로 시작했다면 그 앱이 서버를 다시 시작합니다. 그 앱에서 해당 SSH 환경을 제거하거나 연결을 끊거나, 앱을 종료하세요. 그런 다음 서버를 중지하고 Robot Code를 다시 여세요. 별도의 T3CODE_HOME을 설정하고 실행 중인 서버와 페어링할 수도 있습니다."
   ],
-  "6078fbdbd41a2ff5": ["The Robot Code background service is using this T3 home (PID ", ["pid"], ", port ", ["port"], "). Stop it with `", ["command"], "` and reopen Robot Code. You can also set a separate T3CODE_HOME and pair with the running server."],
+  "6078fbdbd41a2ff5": ["Robot Code 백그라운드 서비스가 이 T3 홈을 사용 중입니다(PID ", ["pid"], ", 포트 ", ["port"], "). `", ["command"], "`로 중지한 후 Robot Code를 다시 여세요. 별도의 T3CODE_HOME을 설정하고 실행 중인 서버와 페어링할 수도 있습니다."],
   "6a74d310d83b5d77": "이번 실행에서는 Robot Code가 Windows 백엔드를 사용하고, 다음에 앱을 시작할 때 WSL을 다시 시도합니다.",
   "6cded65fb6c485f4": ["Robot Code ", ["version"], "을(를) 사용할 수 있습니다."],
   "751acb6a07f27d97": [
-    "Another Robot Code server, such as the background service, is using this data directory, or an older background service is set up for it. Stop that server or try `t3 update`. If the older launcher cannot update, run `t3 service uninstall` and optionally reinstall with `t3 service install` from a current CLI. Use `npx t3@latest` if `t3` is missing or outdated, and pass `",
+    "백그라운드 서비스 같은 다른 Robot Code 서버가 이 데이터 디렉터리를 사용 중이거나, 이 디렉터리에 이전 백그라운드 서비스가 설정되어 있습니다. 해당 서버를 중지하거나 `t3 update`를 실행해 보세요. 이전 실행기를 업데이트할 수 없으면 `t3 service uninstall`을 실행하고, 필요하면 최신 CLI에서 `t3 service install`로 다시 설치하세요. `t3`이 없거나 오래되었으면 `npx t3@latest`를 사용하고, 각 명령에 `",
     ["flag"],
-    "` to each command. Then reopen Robot Code. You can also set a separate T3CODE_HOME and pair with the running server."
+    "`을 전달하세요. 그런 다음 Robot Code를 다시 여세요. 별도의 T3CODE_HOME을 설정하고 실행 중인 서버와 페어링할 수도 있습니다."
   ],
   "7babb891629f4ea2": "새 버전의 Robot Code를 사용할 수 있습니다.",
   "839491ce868c14af": "조직의 관리 정책 때문에 Robot Code를 시작하지 못했습니다. 아래 세부 정보를 IT 관리자에게 보내세요.",
@@ -186,9 +186,12 @@
     ["port"],
     "). 다른 머신의 Robot Code 앱이 SSH로 시작했다면 그 앱이 서버를 다시 시작합니다. 그 앱에서 해당 SSH 환경을 제거하거나 연결을 끊거나, 앱을 종료하세요. 그런 다음 서버를 중지하고 Robot Code를 다시 여세요. 별도의 T3CODE_HOME을 설정하고 실행 중인 서버와 페어링할 수도 있습니다."
   ],
+  "98f22d2462790e6b": "로컬 환경을 끌까요?",
+  "9f90ed45c697c933": "백그라운드 서비스가 이미 실행 중이어서 Robot Code가 자체 서버를 시작할 수 없습니다. 서비스는 계속 실행되며, 설정 → 환경에서 연결할 수 있습니다.",
+  "ef38662af2745542": "끄고 열기",
   "cb412561950a3809": "백그라운드 서비스 같은 다른 Robot Code 서버가 이 데이터 디렉터리를 사용 중이거나, 이 디렉터리에 이전 백그라운드 서비스가 설정되어 있습니다. 해당 서버를 중지하거나 `t3 update`를 실행해 보세요. 이전 실행기를 업데이트할 수 없으면 `t3 service uninstall`을 실행하고, 필요하면 최신 CLI에서 `t3 service install`로 다시 설치하세요. `t3`이 없거나 오래되었으면 `npx t3@latest`를 사용하고, 각 명령에 서비스의 T3 홈과 함께 `--base-dir`을 전달하세요. 그런 다음 Robot Code를 다시 여세요. 별도의 T3CODE_HOME을 설정하고 실행 중인 서버와 페어링할 수도 있습니다.",
   "d88eba6c34f45e8a": "Robot Code를 시작할 수 없습니다",
-  "edd728fe7860e6e6": ["The Robot Code background service is using this T3 home (PID ", ["pid"], ", port ", ["port"], ", version ", ["version"], "). Stop it with `", ["command"], "` and reopen Robot Code. You can also set a separate T3CODE_HOME and pair with the running server."],
+  "edd728fe7860e6e6": ["Robot Code 백그라운드 서비스가 이 T3 홈을 사용 중입니다(PID ", ["pid"], ", 포트 ", ["port"], ", 버전 ", ["version"], "). `", ["command"], "`로 중지한 후 Robot Code를 다시 여세요. 별도의 T3CODE_HOME을 설정하고 실행 중인 서버와 페어링할 수도 있습니다."],
   "f0bef5b9c85c1940": "Robot Code를 시작하지 못했습니다",
   "f32a5f8872f6be1b": ["Robot Code ", ["version"], "을(를) 실행 중입니다."],
   "ff37ccb5d38d98d6": ["버전 ", ["version"], ". Robot Code가 백그라운드에서 다시 시도합니다. 로그: ", ["logDir"]]

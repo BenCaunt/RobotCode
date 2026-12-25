@@ -186,6 +186,9 @@
     ["port"],
     "). If a Robot Code app on another machine started it over SSH, that app restarts it: remove or disconnect that SSH environment there, or quit that app. Then stop the server, and reopen Robot Code. You can also set a separate T3CODE_HOME and pair with the running server."
   ],
+  "98f22d2462790e6b": "Turn off local environment?",
+  "9f90ed45c697c933": "The background service is already running, so Robot Code can't start its own server. The service keeps running, and you can connect to it in Settings → Environments.",
+  "ef38662af2745542": "Turn off and open",
   "cb412561950a3809": "Another Robot Code server, such as the background service, is using this data directory, or an older background service is set up for it. Stop that server or try `t3 update`. If the older launcher cannot update, run `t3 service uninstall` and optionally reinstall with `t3 service install` from a current CLI. Use `npx t3@latest` if `t3` is missing or outdated, and pass `--base-dir` with the service's T3 home to each command. Then reopen Robot Code. You can also set a separate T3CODE_HOME and pair with the running server.",
   "d88eba6c34f45e8a": "Robot Code could not start",
   "edd728fe7860e6e6": ["The Robot Code background service is using this T3 home (PID ", ["pid"], ", port ", ["port"], ", version ", ["version"], "). Stop it with `", ["command"], "` and reopen Robot Code. You can also set a separate T3CODE_HOME and pair with the running server."],

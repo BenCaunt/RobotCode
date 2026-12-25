@@ -17,6 +17,8 @@ vp i
 vp run dev
 ```
 
+Robot Code can use GitHub Copilot and other coding agents installed on your computer. [Provider setup](./docs/user/install.md#providers)
+
 Open the pairing link printed in your terminal. To run the desktop app, use `vp run dev:desktop`. You can also connect from an iPhone or Android device. [Mobile setup](./apps/mobile/README.md)
 
 ## Set up a robot
