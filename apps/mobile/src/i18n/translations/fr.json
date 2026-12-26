@@ -2350,6 +2350,7 @@
   "d373676784a91203": "fermée",
   "24b2406e0c651daa": "fusionnée",
   "4dd0ee6dfdf759be": "Changer de modèle",
+  "a72df438d8c17003": "Ouvrir votre Robot Code Wrapped 2026",
   "d081e3732b61a373": "Ajouter une clé ou un mot de passe, gardé hors du chat",
   "7622fc5f36567f48": "Poser une question annexe dans une nouvelle discussion annexe",
   "fc03ea4f0b8998b7": "Identique à /side",
@@ -7293,7 +7294,6 @@
   "c222cb94d9e147e5": "régénération du titre",
   "2dc9aa6d357cd5bd": "Retirer le message de la file d’attente",
   "da957b042123237f": "Résumer la progression de la session et les résultats des agents",
-  "55bc2646699f71dc": "Ouvrir votre T3 Code Wrapped 2026",
   "8354df41546ca2a0": [
     ["term", "select", { "cr": "Collez l’URL d’une demande de modification, ou saisissez 123 / #123 pour le dépôt de ce fil.", "mr": "Collez l’URL d’une merge request, ou saisissez 123 / #123 pour le dépôt de ce fil.", "other": "Collez l’URL d’une pull request, ou saisissez 123 / #123 pour le dépôt de ce fil." }]
   ],

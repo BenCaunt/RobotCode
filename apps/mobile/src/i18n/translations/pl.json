@@ -2350,6 +2350,7 @@
   "d373676784a91203": "zamknięty",
   "24b2406e0c651daa": "scalony",
   "4dd0ee6dfdf759be": "Przełącz model",
+  "a72df438d8c17003": "Otwórz swoje Robot Code Wrapped 2026",
   "d081e3732b61a373": "Dodaj klucz lub hasło, trzymane poza czatem",
   "7622fc5f36567f48": "Zadaj pytanie poboczne w nowym czacie bocznym",
   "fc03ea4f0b8998b7": "To samo co /side",
@@ -7764,7 +7765,6 @@
   "c222cb94d9e147e5": "ponowne generowanie tytułu",
   "2dc9aa6d357cd5bd": "Usuń wiadomość z kolejki",
   "da957b042123237f": "Summarize session progress and agent results",
-  "55bc2646699f71dc": "Otwórz swoje T3 Code Wrapped 2026",
   "8354df41546ca2a0": [
     ["term", "select", { "cr": "Wklej adres URL zgłoszenia zmiany albo wpisz 123 / #123 dla repozytorium tego wątku.", "mr": "Wklej adres URL merge requesta albo wpisz 123 / #123 dla repozytorium tego wątku.", "other": "Wklej adres URL pull requesta albo wpisz 123 / #123 dla repozytorium tego wątku." }]
   ],
