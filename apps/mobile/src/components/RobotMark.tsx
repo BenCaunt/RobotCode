@@ -1,3 +1,4 @@
+import { ROBOT_MARK, ROBOT_MARK_PATH, ROBOT_MARK_VIEW_BOX } from "@t3tools/shared/robotMark";
 import type { ColorValue } from "react-native";
 import Svg, { Path } from "react-native-svg";
 import { withUniwind } from "uniwind";
@@ -9,16 +10,16 @@ export function RobotMark(props: {
   readonly color?: ColorValue;
   readonly colorClassName?: string;
 }) {
-  const aspectRatio = 27 / 25;
+  const aspectRatio = ROBOT_MARK.width / ROBOT_MARK.height;
   return (
     <Svg
       accessibilityLabel="Robot Code"
       height={props.height}
       width={props.height * aspectRatio}
-      viewBox="2 1 27 25"
+      viewBox={ROBOT_MARK_VIEW_BOX}
     >
       <ThemedPath
-        d="M18 10L23 2H27L22 10ZM5 9H25Q28 9 28 12V22L25 25H6Q3 25 3 22V12Q3 10 5 9ZM8 14V20H13V14ZM18 14V20H23V14Z"
+        d={ROBOT_MARK_PATH}
         fillRule="evenodd"
         color={props.color}
         colorClassName={props.colorClassName}
