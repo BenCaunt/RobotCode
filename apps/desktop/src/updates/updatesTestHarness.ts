@@ -7,6 +7,7 @@ import * as FileSystem from "effect/FileSystem";
 import * as PlatformError from "effect/PlatformError";
 import * as Layer from "effect/Layer";
 import * as Option from "effect/Option";
+import * as ChildProcessSpawner from "effect/process/ChildProcessSpawner";
 
 import * as DesktopAlwaysOn from "../backend/DesktopAlwaysOn.ts";
 import * as DesktopBackendPool from "../backend/DesktopBackendPool.ts";
@@ -42,7 +43,12 @@ export interface UpdatesHarnessOptions {
   readonly env?: Record<string, string | undefined>;
   readonly platform?: NodeJS.Platform;
   readonly packageType?: string | undefined;
+  /** Whether `dpkg --search` finds the running executable. */
+  readonly dpkgSearchFinds?: boolean;
+  /** dpkg's file list for the t3code package. /opt links to /srv/opt, where the app runs. */
+  readonly dpkgFileList?: string;
   readonly extractedAppImage?: boolean;
+  readonly appUpdateYml?: string;
   readonly installRecord?: string | undefined;
   readonly policy?: DesktopUpdatePolicy.UpdatePolicy;
   readonly appVersion?: string;
@@ -268,6 +274,11 @@ export function makeHarness(options: UpdatesHarnessOptions = {}) {
   const updateMarkerContents = new Map<string, string>();
   const installRecords = new Map<string, string>();
   const deletedFiles = new Set<string>();
+  const packageFiles: Record<string, string | undefined> = {
+    "/missing/resources/package-type": options.packageType,
+    "/missing/resources/app-update.yml": options.appUpdateYml,
+    "/var/lib/dpkg/info/t3code.list": options.dpkgFileList,
+  };
   let previousInstallRecord = options.installRecord;
   const isInstallRecord = (path: string) =>
     path.endsWith(DesktopUpdates.DESKTOP_UPDATE_INSTALL_RECORD_FILE);
@@ -286,6 +297,7 @@ export function makeHarness(options: UpdatesHarnessOptions = {}) {
               pathOrDescriptor: path,
             }),
           ),
+    realPath: (path) => Effect.succeed(path.replace(/^\/opt\//, "/srv/opt/")),
     readFileString: (path) => {
       const marker = updateMarkerContents.get(path);
       if (marker !== undefined) return Effect.succeed(marker);
@@ -293,8 +305,8 @@ export function makeHarness(options: UpdatesHarnessOptions = {}) {
         ? (installRecords.get(path) ?? previousInstallRecord)
         : undefined;
       if (installRecord !== undefined) return Effect.succeed(installRecord);
-      return path === "/missing/resources/package-type" && options.packageType !== undefined
-        ? Effect.succeed(options.packageType)
+      return packageFiles[path] !== undefined
+        ? Effect.succeed(packageFiles[path])
         : Effect.fail(
             PlatformError.systemError({
               module: "FileSystem",
@@ -330,7 +342,14 @@ export function makeHarness(options: UpdatesHarnessOptions = {}) {
   });
 
   const layer = DesktopUpdates.layer.pipe(
+    Layer.provide(
+      Layer.mock(ChildProcessSpawner.ChildProcessSpawner, {
+        exitCode: () =>
+          Effect.succeed(ChildProcessSpawner.ExitCode(options.dpkgSearchFinds ? 0 : 1)),
+      }),
+    ),
     Layer.provide(Layer.succeed(HostProcess.UserId, 1000)),
+    Layer.provide(Layer.succeed(HostProcess.ExecutablePath, "/srv/opt/Robot Code (Beta)/t3code")),
     Layer.provide(layerFileSystem),
     Layer.provide(DesktopUpdatePolicy.layerTest(options.policy)),
     Layer.provide(
