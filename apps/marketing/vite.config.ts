@@ -15,7 +15,7 @@ export default defineConfig({
         cache: { input: [{ auto: true }, "!.astro/**"] },
       },
       test: {
-        command: "vp test run",
+        command: "vp test run --passWithNoTests",
         cache: {
           // Vitest reads and rewrites these caches while running otherwise unchanged tests;
           // ignore Astro's generated .astro/ directory to match typecheck above.

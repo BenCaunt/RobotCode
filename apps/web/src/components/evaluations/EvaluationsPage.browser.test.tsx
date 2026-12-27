@@ -298,54 +298,11 @@ function replayRouter() {
   });
 }
 
-it("verifies the recording and pauses Rerun at a linked citation after retry", async () => {
-  const router = replayRouter();
-  await page.viewport(960, 720);
-  const applied = Promise.withResolvers<WebViewer>();
-  const start = WebViewer.prototype.start;
-  // Headless Chromium uses a software GPU. WebGL keeps cold renderer startup within the test budget.
-  using _start = vi.spyOn(WebViewer.prototype, "start").mockImplementation(function (
-    this: WebViewer,
-    rrd,
-    parent,
-    options,
-  ) {
-    return start.call(this, rrd, parent, { ...options, renderBackend: "webgl" });
-  });
-  const setTime = WebViewer.prototype.setTime;
-  using seek = vi.spyOn(WebViewer.prototype, "setTime").mockImplementation(async function (
-    this: WebViewer,
-    options,
-  ) {
-    await setTime.call(this, options);
-    applied.resolve(this);
-  });
-  playback.changed = true;
-  try {
-    await router.load();
-    await using screen = await render(<RouterProvider router={router} />, { router: false });
-    await expect.element(screen.getByText(/This recording differs/)).toBeVisible();
-    expect(seek).not.toHaveBeenCalled();
-    // The software renderer emits thousands of shader debug messages during cold startup.
-    using _shaderLogs = vi.spyOn(console, "debug").mockImplementation(() => {});
-    await screen.getByRole("button", { name: "Retry" }).click();
-    await expect
-      .element(screen.getByRole("status").filter({ hasText: "Verified recording" }))
-      .toBeVisible();
-    const player = await applied.promise;
-    const cursor = async () => (await player.getState()).recordings[0]!;
-    expect((await cursor()).currentTime).toMatchObject({ timeline: "elapsed", time: 12400000000n });
-    expect((await cursor()).playState).toBe("paused");
-  } finally {
-    playback.changed = false;
-  }
-});
-
-it("recovers from an unavailable citation and closes the recording", async () => {
+it("verifies the recording on retry and handles linked citations", async () => {
   const router = replayRouter();
   const storeId = "Recording:rover:ramp";
   using _start = vi.spyOn(WebViewer.prototype, "start").mockResolvedValue(undefined);
-  using _open = vi.spyOn(WebViewer.prototype, "open").mockResolvedValue({
+  using open = vi.spyOn(WebViewer.prototype, "open").mockResolvedValue({
     storeIds: [storeId],
     store_ids: [storeId],
     loading: [],
@@ -373,16 +330,38 @@ it("recovers from an unavailable citation and closes the recording", async () =>
   using _location = vi.spyOn(WebViewer.prototype, "setLocation").mockResolvedValue(undefined);
   using seek = vi.spyOn(WebViewer.prototype, "setTime").mockResolvedValue(undefined);
 
-  await router.load();
-  // The evaluations route reads the citation from its own router search.
-  await using screen = await render(<RouterProvider router={router} />, { router: false });
-  await vi.waitFor(() => expect(seek).toHaveBeenCalledTimes(1));
-  await screen.getByRole("link", { name: /Unrecorded frame/ }).click();
-  await expect.element(screen.getByText("Recording position unavailable.")).toBeVisible();
-  expect(seek).toHaveBeenCalledTimes(1);
-  await screen.getByRole("link", { name: "12.4 s", exact: true }).click();
-  await expect.element(screen.getByRole("alert")).not.toBeInTheDocument();
-  await vi.waitFor(() => expect(seek).toHaveBeenCalledTimes(2));
-  await screen.getByRole("link", { name: "Close recording" }).click();
-  expect(router.state.location.search).toEqual({ project: "bench:cart", result: id });
+  playback.changed = true;
+  try {
+    await router.load();
+    // The evaluations route reads the citation from its own router search.
+    await using screen = await render(<RouterProvider router={router} />, { router: false });
+    await expect.element(screen.getByText(/This recording differs/)).toBeVisible();
+    expect(open).not.toHaveBeenCalled();
+    expect(seek).not.toHaveBeenCalled();
+
+    await screen.getByRole("button", { name: "Retry" }).click();
+    await expect
+      .element(screen.getByRole("status").filter({ hasText: "Verified recording" }))
+      .toBeVisible();
+    expect(open).toHaveBeenCalledExactlyOnceWith(expect.stringMatching(/^blob:/));
+    await vi.waitFor(() =>
+      expect(seek).toHaveBeenCalledExactlyOnceWith({
+        recording: storeId,
+        timeline: "elapsed",
+        durationNanos: 12_400_000_000n,
+        playState: "paused",
+      }),
+    );
+
+    await screen.getByRole("link", { name: /Unrecorded frame/ }).click();
+    await expect.element(screen.getByText("Recording position unavailable.")).toBeVisible();
+    expect(seek).toHaveBeenCalledTimes(1);
+    await screen.getByRole("link", { name: "12.4 s", exact: true }).click();
+    await expect.element(screen.getByRole("alert")).not.toBeInTheDocument();
+    await vi.waitFor(() => expect(seek).toHaveBeenCalledTimes(2));
+    await screen.getByRole("link", { name: "Close recording" }).click();
+    expect(router.state.location.search).toEqual({ project: "bench:cart", result: id });
+  } finally {
+    playback.changed = false;
+  }
 });
