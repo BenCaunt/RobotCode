@@ -1096,6 +1096,7 @@ function OpenCommandPaletteDialog(props: {
   const openingOrderThreadItems = useOrderWhileOpen(
     buildNewThreadInProjectItems({
       entries: projectPickerEntries,
+      searchScope: "group",
       isScratch: (project) =>
         isScratchProject(project, scratchWorkspaceRootFor(project.environmentId)),
       currentProjectKey: currentProjectEntry
