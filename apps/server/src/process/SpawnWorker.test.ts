@@ -1,4 +1,4 @@
-// oxlint-disable effecttsgo/node-builtin-import, effecttsgo/process-env-in-effect -- fixtures need real paths, the process resource list and the live environment.
+// oxlint-disable effecttsgo/node-builtin-import -- fixtures need the real temporary directory and its canonical path.
 import * as NodeFS from "node:fs";
 import * as NodeOS from "node:os";
 import * as NodeServices from "@effect/platform-node/NodeServices";
