@@ -1,5 +1,4 @@
-// oxlint-disable effecttsgo/node-builtin-import -- FIFO gates must be released with a synchronous
-// open on the main thread, because the Effect FileSystem queues behind the pinned libuv pool.
+// oxlint-disable effecttsgo/node-builtin-import -- FIFO gates use a synchronous nonblocking open to bypass the pinned libuv pool.
 import * as NodeServices from "@effect/platform-node/NodeServices";
 import * as NodeChildProcess from "node:child_process";
 import * as NodeFS from "node:fs";
@@ -925,13 +924,13 @@ it.layer(NodeServices.layer)("AgentSessionScanner", (it) => {
       "imports a whitespace-ending worktree apart from its trimmed sibling",
       () =>
         Effect.gen(function* () {
-          const path = yield* Path.Path;
           const fileSystem = yield* FileSystem.FileSystem;
+          const path = yield* Path.Path;
           const nowMs = Date.parse("2026-08-24T12:00:00.000Z");
           yield* TestClock.setTime(nowMs);
           const claudeHomePath = yield* makeTempDir("t3code-claude-home-");
           const codexHomePath = yield* makeTempDir("t3code-codex-home-");
-          const repo = yield* makeTempDir("t3code-workspace-repo-");
+          const repo = yield* fileSystem.realPath(yield* makeTempDir("t3code-workspace-repo-"));
           const worktree = path.join(repo, ".claude", "worktrees", "feature");
           yield* Effect.sync(() => {
             const git = (...args: string[]) =>
