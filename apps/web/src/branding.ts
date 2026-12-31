@@ -1,4 +1,5 @@
 import type { DesktopAppBranding } from "@t3tools/contracts/ipc";
+import { releaseChannelOf } from "@t3tools/shared/releaseResource";
 import {
   formatAppDisplayName,
   resolveHostedAppChannelLabel,
@@ -33,3 +34,11 @@ export const APP_VERSION = import.meta.env.APP_VERSION || "0.0.0";
 export const SOURCE_BUILD_URL = "https://github.com/BenCaunt/RobotCode#run-from-source";
 export const MOBILE_BUILD_URL =
   "https://github.com/BenCaunt/RobotCode/blob/HEAD/apps/mobile/README.md";
+
+// PR previews can't mark themselves in APP_VERSION without breaking the version-skew check against the server.
+export const RELEASE_CHANNEL =
+  import.meta.env.DEV || import.meta.env.VITE_RELEASE_CHANNEL === "dev"
+    ? "dev"
+    : import.meta.env.VITE_RELEASE_CHANNEL === "preview"
+      ? "preview"
+      : releaseChannelOf(APP_VERSION);
